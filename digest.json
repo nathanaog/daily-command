@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T17:38:05.457Z",
+ "generated": "2026-11-28T23:44:55.332Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 105,
+  "items": 103,
   "duplicatesMerged": 0,
-  "lengthsKnown": 105,
-  "lengthLookups": 73,
+  "lengthsKnown": 103,
+  "lengthLookups": 5,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -135,7 +135,7 @@
    "name": "Last Week Tonight",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UC3XTzVzaHQEd30rQbuvCtTQ",
     "title": "LastWeekTonight",
@@ -486,7 +486,7 @@
    "name": "History Marche",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "resolved": {
     "channelId": "UC8MX9ECowgDMTOnFTE8EUJw",
     "title": "HistoryMarche",
@@ -631,7 +631,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
@@ -640,16 +640,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-gaming",
    "name": "r/gaming",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,12 +705,114 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
   {
-   "title": "A $1 Trillion Phone Call Saved Nvidia's CEO",
+   "title": "tagesthemen 23:31 Uhr, 28.11.2026",
+   "url": "https://www.youtube.com/watch?v=lIgAQFa8XHA",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-28T23:20:20.000Z",
+   "summary": "tagesthemen 23:31 Uhr Beim BSW-Parteitag stimmt Mehrheit gegen schärfere Abgrenzung von der AfD, Jusos sprechen sich beim Bundeskongress für eine Frau an der Spitze der SPD aus, Bergwacht in Freiburg übt Gondel-Evakuierung, Razzia gegen Ultras von \"Dynamo Dresden\" wegen des…",
+   "thumb": "https://i1.ytimg.com/vi/lIgAQFa8XHA/hqdefault.jpg",
+   "id": "89722078bd5e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1210,
+   "duration": "20:10"
+  },
+  {
+   "title": "OH DAMN",
+   "url": "https://www.youtube.com/watch?v=SZyXYNhnhp8",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-28T20:30:08.000Z",
+   "summary": "Luke discusses Tucker Carlson on The Brandon Straka Show. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i4.ytimg.com/vi/SZyXYNhnhp8/hqdefault.jpg",
+   "id": "c14ea7d5a542",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1055,
+   "duration": "17:35"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 28.11.2026",
+   "url": "https://www.youtube.com/watch?v=86MXyXWX_eY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-28T19:34:41.000Z",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:22 BSW will keine stärkere Abgrenzung zur AfD 02:23 Gemischte Reaktionen auf Gesetzesentwurf zur Rentenreform 04:29…",
+   "thumb": "https://i1.ytimg.com/vi/86MXyXWX_eY/hqdefault.jpg",
+   "id": "d07616c909ff",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 883,
+   "duration": "14:43"
+  },
+  {
+   "title": "Tirana: Schwere Ausschreitungen bei Protesten gegen Regierung in Albanien",
+   "url": "https://www.youtube.com/watch?v=BdRmxjQRRd0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-28T18:09:52.000Z",
+   "summary": "In Albaniens Hauptstadt Tirana haben sich regierungskritische Demonstrant:innen heftige Straßenschlachten mit der Polizei geliefert. Elf Menschen wurden dabei verletzt, davon mussten acht ins Krankenhaus gebracht werden, wie das Gesundheitsministerium mitteilte. Der Unmut…",
+   "thumb": "https://i3.ytimg.com/vi/BdRmxjQRRd0/hqdefault.jpg",
+   "id": "5097a1ac5905",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 273,
+   "duration": "4:33"
+  },
+  {
+   "title": "20 Ridiculous Secret Endings 99% of Players NEVER Saw",
+   "url": "https://www.youtube.com/watch?v=oHEIETAsuV0",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-11-28T17:44:44.000Z",
+   "summary": "Some video game endings are so weird or hidden that the majority of players will NEVER see them. Here are some of our favorite examples. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:28 Number 20 1:57 Number 19 3:34 Number 18 5:00 Number…",
+   "thumb": "https://i4.ytimg.com/vi/oHEIETAsuV0/hqdefault.jpg",
+   "id": "38f70eee1b06",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1853,
+   "duration": "30:53"
+  },
+  {
+   "title": "The Resurrection of Jensen Huang",
    "url": "https://www.youtube.com/watch?v=bUG55deqDXE",
    "source": "Patrick Boyle",
    "feedId": "yt-patrick-boyle",
@@ -752,7 +854,7 @@
    "duration": "4:54"
   },
   {
-   "title": "Why Trump's team is making a huge mistake over Putin and Ukraine",
+   "title": "'Played like a violin': How Putin has got Trump and his team where he wants them",
    "url": "https://www.youtube.com/watch?v=xnTftM6NA4E",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -823,7 +925,7 @@
     "listen"
    ],
    "published": "2026-11-28T15:30:09.000Z",
-   "summary": "James Hanson goes head-to-head with some of his callers over migration to the UK. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jameshanson #debate #migration #manchesterunited #football #immigration #ukpolitics #uknews #LBC LBC is…",
+   "summary": "James Hanson goes head-to-head with some of his callers over migration to the UK. 0:00 Immigration debate overview 1:48 The case for zero immigration 6:39 Addressing the boats crisis 9:29 Managing legal migration 11:59 Economic impact and citizenship 17:31 Public concerns and…",
    "thumb": "https://i4.ytimg.com/vi/_SK7xXAs34M/hqdefault.jpg",
    "id": "748c07df382a",
    "score": 1,
@@ -851,48 +953,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 607,
    "duration": "10:07"
-  },
-  {
-   "title": "Parteiaustritte beim BSW: So tief ist der Riss nach dem Parteitag",
-   "url": "https://www.youtube.com/watch?v=aN207v1GrW4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T15:22:45.000Z",
-   "summary": "Der BSW-Bundesparteitag hat sich hinter eine Zusammenarbeit mit der AfD gestellt. Die Mehrheit der rund 600 Delegierten stimmte gegen einen Antrag mehrerer Gründungsmitglieder zur schärferen Abgrenzung von der in Teilen als gesichert rechtsextremen eingestuften Partei, wie das…",
-   "thumb": "https://i2.ytimg.com/vi/aN207v1GrW4/hqdefault.jpg",
-   "id": "573cbf6ccfea",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 364,
-   "duration": "6:04"
-  },
-  {
-   "title": "Explosion nahe Schule in Afghanistan: Hintergründe zum Unglück",
-   "url": "https://www.youtube.com/watch?v=-SRxop3wDd4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T15:08:02.000Z",
-   "summary": "Alle aktuellen Informationen, weitere Nachrichten und tagesschau24 im Livestream: https://www.tagesschau.de/ Erneut hat es nahe einer Schule in Afghanistan eine Explosion gegeben. Durch die Detonation im Osten des Landes sind offenbar mehrere Schüler getötet worden. Die…",
-   "thumb": "https://i2.ytimg.com/vi/-SRxop3wDd4/hqdefault.jpg",
-   "id": "451760bf4e3c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 294,
-   "duration": "4:54"
   },
   {
    "title": "Why Your Train Is Always Delayed",
@@ -973,27 +1033,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1471,
    "duration": "24:31"
-  },
-  {
-   "title": "Gewalt in Partnerschaften: Mehr als 20 Prozent der Opfer sind Männer",
-   "url": "https://www.youtube.com/watch?v=EMevYUzPIdI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T12:00:17.000Z",
-   "summary": "Alle drei Tage wird eine Frau durch ihren Partner oder Expartner getötet, alle zehn Minuten wird sie Opfer einer Sexualstraftat. Das geht aus Zahlen des Bundeskriminalamts für 2025 hervor, die die Bundesregierung veröffentlicht hat – in zwei Berichten, in denen es einmal um…",
-   "thumb": "https://i2.ytimg.com/vi/EMevYUzPIdI/hqdefault.jpg",
-   "id": "5f547431c13b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 174,
-   "duration": "2:54"
   },
   {
    "title": "'I've never heard anything like it' | Simon Marks' American Week",
@@ -1629,26 +1668,6 @@
    "duration": "8:03"
   },
   {
-   "title": "OH SH*T: Elon Completely FORGETS HOW TO TALK, PANICS in Front of LIVE AUDIENCE!",
-   "url": "https://www.youtube.com/watch?v=kDaGVTB5Kpk",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-25T04:35:35.000Z",
-   "summary": "Luke discusses Elon's disastrous call into Tesla's Argentina launch. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i4.ytimg.com/vi/kDaGVTB5Kpk/hqdefault.jpg",
-   "id": "8e2ec673efe4",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 775,
-   "duration": "12:55"
-  },
-  {
    "title": "I Was Wrong.",
    "url": "https://www.youtube.com/watch?v=vF4VSb78l3k",
    "source": "Aberrant preach",
@@ -1763,25 +1782,6 @@
    "why": "0",
    "durationSec": 8102,
    "duration": "2:15:02"
-  },
-  {
-   "title": "Elder Scrolls 6 Sentinel: 10 Things We DON'T WANT",
-   "url": "https://www.youtube.com/watch?v=FTchJ8Swn8Q",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-11-23T17:47:39.000Z",
-   "summary": "Elder Scrolls 6: Sentinel is still years away, but players already have strong opinions. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:55 Number 10 3:59 Number 9 5:57 Number 8 7:17 Number 7 9:08 Number 6 10:19 Number 5 11:46 Number 4…",
-   "thumb": "https://i3.ytimg.com/vi/FTchJ8Swn8Q/hqdefault.jpg",
-   "id": "ad9a03ea27a8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1062,
-   "duration": "17:42"
   },
   {
    "title": "Does taxing the rich actually work? | The Economist",
@@ -2763,47 +2763,7 @@
    "why": "0",
    "durationSec": 576,
    "duration": "9:36"
-  },
-  {
-   "title": "Sean Duffy: Last Week Tonight with John Oliver (HBO)",
-   "url": "https://www.youtube.com/watch?v=GC0dAsRl0ao",
-   "source": "Last Week Tonight",
-   "feedId": "yt-last-week-tonight",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "politics"
-   ],
-   "published": "2026-11-14T18:32:30.000Z",
-   "summary": "August 23rd, 2026. John Oliver discusses Transportation Secretary Sean Duffy’s latest and strangest attempt at becoming a reality TV star. Subscribe to the #lastweektonight YouTube channel for more almost news as it almost happens: www.youtube.com/lastweektonight Or find us on…",
-   "thumb": "https://i4.ytimg.com/vi/GC0dAsRl0ao/hqdefault.jpg",
-   "id": "43285ed314cd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 736,
-   "duration": "12:16"
-  },
-  {
-   "title": "The Edge of Ruin: Battle of Denain, 1712",
-   "url": "https://www.youtube.com/watch?v=2kNm8Vza9cE",
-   "source": "History Marche",
-   "feedId": "yt-history-marche",
-   "type": "video",
-   "tags": [
-    "education",
-    "history"
-   ],
-   "published": "2026-11-14T17:57:36.000Z",
-   "summary": "🚩 Go to https://buyraycon.com/HISTORYMARCHEBC to get up to 50% off sitewide. Thanks to Raycon for sponsoring! 🚩 War of the Spanish Succession Playlist: https://www.youtube.com/watch?v=nQv_-l-lCAY&list=PLWwyDn76LiH01E8d9rl77WhuWJXnY-pMo 🔔 Subscribe for more history 📢…",
-   "thumb": "https://i3.ytimg.com/vi/2kNm8Vza9cE/hqdefault.jpg",
-   "id": "8ba38bbaaa0b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2641,
-   "duration": "44:01"
   }
  ],
- "contentHash": "4615a6d8387b"
+ "contentHash": "7177ee899dab"
 }
