@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-28T23:44:55.332Z",
+ "generated": "2026-11-29T07:39:45.327Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 103,
+  "items": 102,
   "duplicatesMerged": 0,
-  "lengthsKnown": 103,
-  "lengthLookups": 5,
+  "lengthsKnown": 102,
+  "lengthLookups": 0,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -356,7 +356,7 @@
    "name": "Modern-Day Debate",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UC_cd4oF2phaIBD3WsU3f7Xg",
     "title": "Modern-Day Debate",
@@ -631,7 +631,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
@@ -640,27 +640,27 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
    "name": "r/gaming",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-xbox",
@@ -669,7 +669,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -765,9 +765,9 @@
    "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:22 BSW will keine stärkere Abgrenzung zur AfD 02:23 Gemischte Reaktionen auf Gesetzesentwurf zur Rentenreform 04:29…",
    "thumb": "https://i1.ytimg.com/vi/86MXyXWX_eY/hqdefault.jpg",
    "id": "d07616c909ff",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 883,
    "duration": "14:43"
   },
@@ -786,9 +786,9 @@
    "summary": "In Albaniens Hauptstadt Tirana haben sich regierungskritische Demonstrant:innen heftige Straßenschlachten mit der Polizei geliefert. Elf Menschen wurden dabei verletzt, davon mussten acht ins Krankenhaus gebracht werden, wie das Gesundheitsministerium mitteilte. Der Unmut…",
    "thumb": "https://i3.ytimg.com/vi/BdRmxjQRRd0/hqdefault.jpg",
    "id": "5097a1ac5905",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 273,
    "duration": "4:33"
   },
@@ -805,9 +805,9 @@
    "summary": "Some video game endings are so weird or hidden that the majority of players will NEVER see them. Here are some of our favorite examples. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:28 Number 20 1:57 Number 19 3:34 Number 18 5:00 Number…",
    "thumb": "https://i4.ytimg.com/vi/oHEIETAsuV0/hqdefault.jpg",
    "id": "38f70eee1b06",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1853,
    "duration": "30:53"
   },
@@ -826,9 +826,9 @@
    "summary": "They can't harm you, if they can't find you! Use code boyle at the link below and get 60% off an annual plan: https://incogni.com/boyle Jensen Huang is back as Nvidia's CEO, just eleven days after resigning over a spy scandal, and Nvidia's stock jumped 31% in a single day,…",
    "thumb": "https://i3.ytimg.com/vi/bUG55deqDXE/hqdefault.jpg",
    "id": "94ba8ab1848e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2659,
    "duration": "44:19"
   },
@@ -847,9 +847,9 @@
    "summary": "Regieren und gleichzeitig die Partei führen: Das passt für die Jusos nicht mehr zusammen. Auf seinem Bundeskongress fordert der SPD-Nachwuchs eine klare Trennung der Ämter und eine Frau an der Spitze. Weitere Informationen:…",
    "thumb": "https://i1.ytimg.com/vi/X9OfbI0txmM/hqdefault.jpg",
    "id": "5511e0360710",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 294,
    "duration": "4:54"
   },
@@ -867,9 +867,9 @@
    "summary": "Has Vladimir Putin managed to get Donald Trump and his inner circle exactly where he wants them? Jared Kushner has praised the Russian president as a 'grand master of politics', describing him as thoughtful, organised and well prepared. But Simon Marks says the comments reveal…",
    "thumb": "https://i1.ytimg.com/vi/xnTftM6NA4E/hqdefault.jpg",
    "id": "43a308ecb571",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 647,
    "duration": "10:47"
   },
@@ -887,9 +887,9 @@
    "summary": "Julian and David enter the Tank seeking $200,000 for 5% of McMiller Party Games, their company behind a collection of hilarious, screen-free games designed to bring people of all ages together. From Season 17 Episode 7 Watch Shark Tank US Now:…",
    "thumb": "https://i1.ytimg.com/vi/xPkFY7lVXM8/hqdefault.jpg",
    "id": "0d31e19e7499",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 575,
    "duration": "9:35"
   },
@@ -908,14 +908,14 @@
    "summary": "In Spanien wird ein neues Parlament gewählt. Laut Umfragen könnte eine rechte Koalition die linksgerichtete Regierung von Ministerpräsident Sánchez ablösen. Den Wahlkampf dominierten Themen wie bezahlbarer Wohnraum und Migration. Sánchez hatte die Wahl angesetzt, weil seine…",
    "thumb": "https://i2.ytimg.com/vi/E5BPhNHdz9E/hqdefault.jpg",
    "id": "a702dd2b3d8e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 194,
    "duration": "3:14"
   },
   {
-   "title": "'You're deluded!': James Hanson's heated debate over migration figures",
+   "title": "'You'd deport the Man United squad?!': LBC caller's extreme take on migration",
    "url": "https://www.youtube.com/watch?v=_SK7xXAs34M",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -928,9 +928,9 @@
    "summary": "James Hanson goes head-to-head with some of his callers over migration to the UK. 0:00 Immigration debate overview 1:48 The case for zero immigration 6:39 Addressing the boats crisis 9:29 Managing legal migration 11:59 Economic impact and citizenship 17:31 Public concerns and…",
    "thumb": "https://i4.ytimg.com/vi/_SK7xXAs34M/hqdefault.jpg",
    "id": "748c07df382a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1640,
    "duration": "27:20"
   },
@@ -948,9 +948,9 @@
    "summary": "Are you sure your favorite singers aren't AI?? Take your personal data back with Incogni! Use code PLEASANTGREEN at the link below and get 60% off an annual plan: https://incogni.com/pleasantgreen Email scam tips to pleasantgreentips@gmail.com",
    "thumb": "https://i1.ytimg.com/vi/L3tctggL1fA/hqdefault.jpg",
    "id": "67d4c2b3c680",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 607,
    "duration": "10:07"
   },
@@ -967,9 +967,9 @@
    "summary": "From the NYC subway to Amtrak, every transit complaint posted online has a business reason behind it. Joshua Schank, former Chief Innovation Office at the La Metro, breaks down why public transportation can be so frustrating. *Analyze Any Market Like An Expert*:…",
    "thumb": "https://i3.ytimg.com/vi/rd2zOa9wZl4/hqdefault.jpg",
    "id": "5512b1993863",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1358,
    "duration": "22:38"
   },
@@ -987,9 +987,9 @@
    "summary": "Matt Frei is joined by Russian investigative journalist Andrei Soldatov to discuss the ongoing war in Ukraine as Zelenskyy condemns Trump's 'friendship' with Putin. Donald Trump has said he wants Vladimir Putin to \"pull back\" military aggression across Europe in the hope of…",
    "thumb": "https://i3.ytimg.com/vi/F6XHft5kno8/hqdefault.jpg",
    "id": "486004713f16",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 598,
    "duration": "9:58"
   },
@@ -1007,9 +1007,9 @@
    "summary": "Nine months into the war with Iran, has Donald Trump achieved anything he set out to do? Dr Sanam Vakil, Director of the Middle East and North Africa Programme at Chatham House, joins Matt Frei to assess the conflict and its consequences for Iran and the wider Middle East.…",
    "thumb": "https://i3.ytimg.com/vi/RLzNyIu1Sc0/hqdefault.jpg",
    "id": "e659f3e93f14",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 552,
    "duration": "9:12"
   },
@@ -1025,12 +1025,12 @@
     "listen"
    ],
    "published": "2026-11-28T12:38:43.000Z",
-   "summary": "Try Mammouth now at http://mammouth.ai Xbox went from an industry giant to struggling for survival. How did such a collapse happen and what is the division doing to turn its fortunes around? ColdFusion Music: https://www.youtube.com/@coldfusionmusic…",
+   "summary": "Try Mammouth now at http://mammouth.ai Xbox went from an industry giant to struggling for survival. How did such a collapse happen and what is the division doing to turn its fortunes around? Correction at 6:34 I accidentally said 2022 instead of 2002, apologies for that.…",
    "thumb": "https://i2.ytimg.com/vi/qV-JDd4V41k/hqdefault.jpg",
    "id": "5030cf5db678",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1471,
    "duration": "24:31"
   },
@@ -1048,9 +1048,9 @@
    "summary": "In this edition of American Week, Simon Marks runs through the fallout from Trump's love-in with Putin and analyses the roller-coaster of events over in Silicon Valley. 0:00 | Kushner under fire for praising Putin 2:58 | Trump doubles down on ‘friend’ Putin 3:43 | Rutte…",
    "thumb": "https://i2.ytimg.com/vi/EnZSj6Ue12k/hqdefault.jpg",
    "id": "14ee74810548",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 690,
    "duration": "11:30"
   },
@@ -1076,7 +1076,7 @@
    "duration": "1:01:55"
   },
   {
-   "title": "Was Jensen Just The First AI Bailout?",
+   "title": "Why The Market (actually) Cared So Much About Jensen Huang's Return",
    "url": "https://www.youtube.com/watch?v=Twk1VhXwxRI",
    "source": "How Money Works",
    "feedId": "yt-how-money-works",
@@ -2398,7 +2398,7 @@
    "duration": "31:51"
   },
   {
-   "title": "The complete history of video games & politics, '70s to present",
+   "title": "Why are politicians posting cringe GTA memes?",
    "url": "https://www.youtube.com/watch?v=ncmx5Pmn-4I",
    "source": "J.J. McCullough",
    "feedId": "yt-j-j-mccullough",
@@ -2742,28 +2742,7 @@
    "why": "0",
    "durationSec": 2269,
    "duration": "37:49"
-  },
-  {
-   "title": "What Gospel Is the Quran Talking About? — GodLogicApologetics vs Dr. Javad Hashmi",
-   "url": "https://www.youtube.com/watch?v=ogvGfMjQZN0",
-   "source": "Modern-Day Debate",
-   "feedId": "yt-modern-day-debate",
-   "type": "video",
-   "tags": [
-    "debates",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-15T01:00:03.000Z",
-   "summary": "Huge thank you to our DEBATECON 9 sponsors including: Revival of the Anointed's Rule: https://revivingtheroar.org/ Apologetics Ark: https://www.apologeticsark.com/links @UncensoredAmerica Yonaguni International Cuisine (Aguadilla, Puerto Rico):…",
-   "thumb": "https://i4.ytimg.com/vi/ogvGfMjQZN0/hqdefault.jpg",
-   "id": "85df749737a4",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 576,
-   "duration": "9:36"
   }
  ],
- "contentHash": "7177ee899dab"
+ "contentHash": "19057b4d8a21"
 }
