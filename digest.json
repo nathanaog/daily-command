@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T07:39:45.327Z",
+ "generated": "2026-11-29T17:57:41.465Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 102,
+  "items": 101,
   "duplicatesMerged": 0,
-  "lengthsKnown": 102,
-  "lengthLookups": 0,
+  "lengthsKnown": 101,
+  "lengthLookups": 10,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -122,7 +122,7 @@
    "name": "Patrick Boyle",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCASM0cgfkJxQ1ICmRilfHLw",
     "title": "Patrick Boyle",
@@ -187,7 +187,7 @@
    "name": "ColdFusion",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UC4QZ_LsYcvcq7qOsOhpAX4A",
     "title": "ColdFusion",
@@ -590,7 +590,7 @@
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
@@ -655,12 +655,10 @@
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -669,7 +667,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,211 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "The Fastest Growing Economy in the World Has a Bit of a Problem",
+   "url": "https://www.youtube.com/watch?v=Z-rVf-35xZA",
+   "source": "Economics Explained",
+   "feedId": "yt-economics-explained",
+   "type": "video",
+   "tags": [
+    "finance",
+    "listen"
+   ],
+   "published": "2026-11-29T17:10:56.000Z",
+   "summary": "They can't harm you, if they can't find you! Use code ECONOMICS at the link below and get 60% off an annual plan: https://incogni.com/economics 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This…",
+   "thumb": "https://i3.ytimg.com/vi/Z-rVf-35xZA/hqdefault.jpg",
+   "id": "e4995f7811d7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1137,
+   "duration": "18:57"
+  },
+  {
+   "title": "1 Leftist vs 20 Conservative Christians (ft. Tilly Middlehurst) | Surrounded",
+   "url": "https://www.youtube.com/watch?v=gUbK7WH-bbQ",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-11-29T17:00:16.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i4.ytimg.com/vi/gUbK7WH-bbQ/hqdefault.jpg",
+   "id": "e90f310cd7e7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 6391,
+   "duration": "1:46:31"
+  },
+  {
+   "title": "HYPD Footwear Lands a Huge Offer from Barbara Corcoran | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=mSQ9uxgrQt0",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-11-29T16:59:59.000Z",
+   "summary": "Marc Herzberger and Cheng Kue enter the Tank seeking $125,000 for 5% of HYPD Footwear, a brand of customizable slides with interchangeable straps. After facing tough questions and four rejections, the founders secure an unexpected offer from Barbara Corcoran worth $350,000 for…",
+   "thumb": "https://i2.ytimg.com/vi/mSQ9uxgrQt0/hqdefault.jpg",
+   "id": "3d8781836610",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 521,
+   "duration": "8:41"
+  },
+  {
+   "title": "‘Why are we giving Huw Edwards a platform?’ James Hanson calls for documentary to be cancelled",
+   "url": "https://www.youtube.com/watch?v=aYdKQ2uYf-o",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-29T16:39:50.000Z",
+   "summary": "Should Channel 4 pull its documentary featuring convicted former BBC newsreader Huw Edwards? The programme has faced criticism from abuse survivors, charities and politicians, with former safeguarding minister Jess Phillips describing the coverage as a “pity party for a…",
+   "thumb": "https://i2.ytimg.com/vi/aYdKQ2uYf-o/hqdefault.jpg",
+   "id": "1bad9022477f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1188,
+   "duration": "19:48"
+  },
+  {
+   "title": "10 New 2026 Games We’re NEVER Uninstalling",
+   "url": "https://www.youtube.com/watch?v=n80WackVF0A",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-11-29T16:30:42.000Z",
+   "summary": "Here are some great 2026 games worth keeping around for an extended period of time. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:32 Voidbreaker 1:58 Valheim 4:00 Saros 5:30 Vampire Crawlers 7:24 Probably Stolen: Cyberpunk shopkeeping…",
+   "thumb": "https://i3.ytimg.com/vi/n80WackVF0A/hqdefault.jpg",
+   "id": "a68cf18e96ab",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1090,
+   "duration": "18:10"
+  },
+  {
+   "title": "Coding is solved: Now what do we do? | Simon Willison",
+   "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
+   "type": "video",
+   "tags": [
+    "product",
+    "business",
+    "listen"
+   ],
+   "published": "2026-11-29T13:30:28.000Z",
+   "summary": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it…",
+   "thumb": "https://i2.ytimg.com/vi/izuAcwXLDso/hqdefault.jpg",
+   "id": "133074c7b9a6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 4434,
+   "duration": "1:13:54"
+  },
+  {
+   "title": "Huw Edwards: I wish I hadn't pleaded guilty",
+   "url": "https://www.youtube.com/watch?v=oUB0U8yrXYo",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-29T13:00:23.000Z",
+   "summary": "Jess Phillips joins Lewis Goodall to react to revelations from an upcoming Channel 4 documentary with Huw Edwards, in which he expresses regret at pleading guilty. In a year-long series of interviews, Edwards spoke about his indecent images arrest and charge which saw him…",
+   "thumb": "https://i4.ytimg.com/vi/oUB0U8yrXYo/hqdefault.jpg",
+   "id": "5abe8e4c87c6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 627,
+   "duration": "10:27"
+  },
+  {
+   "title": "'Is immigration low enough yet?': Lewis Goodall debates net migration",
+   "url": "https://www.youtube.com/watch?v=2wkUA0qUSpY",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-29T11:28:18.000Z",
+   "summary": "Lewis Goodall puts the latest net migration figures to Tory MP, Chris Philp. Net migration to the UK has fallen to its lowest level since 1997. The figure– the difference between the number of people moving long-term to the country and the number leaving – has been falling for…",
+   "thumb": "https://i3.ytimg.com/vi/2wkUA0qUSpY/hqdefault.jpg",
+   "id": "432e0fe1da3f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 425,
+   "duration": "7:05"
+  },
+  {
+   "title": "Fünfzehn Meter in der Luft: Wie die Bergwacht eine Gondel-Rettung übt",
+   "url": "https://www.youtube.com/watch?v=J_JESg172_g",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-29T11:22:46.000Z",
+   "summary": "An mehreren Orten in Deutschland ist die Ski-Saison bereits eröffnet worden. Bei Freiburg im Breisgau hat die Bergwacht vorsorglich schon einmal den Notfall geprobt. Bei einer Übung wurden Fahrgäste aus stehengebliebenen Gondeln befreit und zum Boden abgeseilt. Alle aktuellen…",
+   "thumb": "https://i3.ytimg.com/vi/J_JESg172_g/hqdefault.jpg",
+   "id": "9b3659622bed",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 159,
+   "duration": "2:39"
+  },
+  {
+   "title": "Huw Edwards documentary to be pulled?",
+   "url": "https://www.youtube.com/watch?v=-78xXO4cv_o",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-29T08:15:07.000Z",
+   "summary": "Channel 4 has doubled down on its decision to air a documentary about disgraced news presenter Huw Edwards despite growing backlash. 00:00 Columnist Zoe Williams, fresh off her interview with the director of the Channel 4 Documentary. 04:11 Former editor at the BBC, Roger…",
+   "thumb": "https://i2.ytimg.com/vi/-78xXO4cv_o/hqdefault.jpg",
+   "id": "cb1efcb99bae",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 511,
+   "duration": "8:31"
+  },
   {
    "title": "tagesthemen 23:31 Uhr, 28.11.2026",
    "url": "https://www.youtube.com/watch?v=lIgAQFa8XHA",
@@ -724,9 +925,9 @@
    "summary": "tagesthemen 23:31 Uhr Beim BSW-Parteitag stimmt Mehrheit gegen schärfere Abgrenzung von der AfD, Jusos sprechen sich beim Bundeskongress für eine Frau an der Spitze der SPD aus, Bergwacht in Freiburg übt Gondel-Evakuierung, Razzia gegen Ultras von \"Dynamo Dresden\" wegen des…",
    "thumb": "https://i1.ytimg.com/vi/lIgAQFa8XHA/hqdefault.jpg",
    "id": "89722078bd5e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1210,
    "duration": "20:10"
   },
@@ -744,9 +945,9 @@
    "summary": "Luke discusses Tucker Carlson on The Brandon Straka Show. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i4.ytimg.com/vi/SZyXYNhnhp8/hqdefault.jpg",
    "id": "c14ea7d5a542",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1055,
    "duration": "17:35"
   },
@@ -812,7 +1013,7 @@
    "duration": "30:53"
   },
   {
-   "title": "The Resurrection of Jensen Huang",
+   "title": "\"We May Have Just Nationalized Nvidia\"",
    "url": "https://www.youtube.com/watch?v=bUG55deqDXE",
    "source": "Patrick Boyle",
    "feedId": "yt-patrick-boyle",
@@ -894,47 +1095,6 @@
    "duration": "9:35"
   },
   {
-   "title": "Wahl in Spanien: Steht das Land vor einem Rechtsruck?",
-   "url": "https://www.youtube.com/watch?v=E5BPhNHdz9E",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T15:59:58.000Z",
-   "summary": "In Spanien wird ein neues Parlament gewählt. Laut Umfragen könnte eine rechte Koalition die linksgerichtete Regierung von Ministerpräsident Sánchez ablösen. Den Wahlkampf dominierten Themen wie bezahlbarer Wohnraum und Migration. Sánchez hatte die Wahl angesetzt, weil seine…",
-   "thumb": "https://i2.ytimg.com/vi/E5BPhNHdz9E/hqdefault.jpg",
-   "id": "a702dd2b3d8e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 194,
-   "duration": "3:14"
-  },
-  {
-   "title": "'You'd deport the Man United squad?!': LBC caller's extreme take on migration",
-   "url": "https://www.youtube.com/watch?v=_SK7xXAs34M",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-28T15:30:09.000Z",
-   "summary": "James Hanson goes head-to-head with some of his callers over migration to the UK. 0:00 Immigration debate overview 1:48 The case for zero immigration 6:39 Addressing the boats crisis 9:29 Managing legal migration 11:59 Economic impact and citizenship 17:31 Public concerns and…",
-   "thumb": "https://i4.ytimg.com/vi/_SK7xXAs34M/hqdefault.jpg",
-   "id": "748c07df382a",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1640,
-   "duration": "27:20"
-  },
-  {
    "title": "Your Favorite Musicians Aren't Real!",
    "url": "https://www.youtube.com/watch?v=L3tctggL1fA",
    "source": "Pleasant Green",
@@ -974,46 +1134,6 @@
    "duration": "22:38"
   },
   {
-   "title": "The 'dramatic developments' between Russia and Ukraine",
-   "url": "https://www.youtube.com/watch?v=F6XHft5kno8",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-28T14:00:18.000Z",
-   "summary": "Matt Frei is joined by Russian investigative journalist Andrei Soldatov to discuss the ongoing war in Ukraine as Zelenskyy condemns Trump's 'friendship' with Putin. Donald Trump has said he wants Vladimir Putin to \"pull back\" military aggression across Europe in the hope of…",
-   "thumb": "https://i3.ytimg.com/vi/F6XHft5kno8/hqdefault.jpg",
-   "id": "486004713f16",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 598,
-   "duration": "9:58"
-  },
-  {
-   "title": "'Trump's Iran war has reached a stalemate', says Chatham House expert",
-   "url": "https://www.youtube.com/watch?v=RLzNyIu1Sc0",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-28T13:00:06.000Z",
-   "summary": "Nine months into the war with Iran, has Donald Trump achieved anything he set out to do? Dr Sanam Vakil, Director of the Middle East and North Africa Programme at Chatham House, joins Matt Frei to assess the conflict and its consequences for Iran and the wider Middle East.…",
-   "thumb": "https://i3.ytimg.com/vi/RLzNyIu1Sc0/hqdefault.jpg",
-   "id": "e659f3e93f14",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 552,
-   "duration": "9:12"
-  },
-  {
    "title": "Why Xbox is Dying",
    "url": "https://www.youtube.com/watch?v=qV-JDd4V41k",
    "source": "ColdFusion",
@@ -1033,26 +1153,6 @@
    "why": "0",
    "durationSec": 1471,
    "duration": "24:31"
-  },
-  {
-   "title": "'I've never heard anything like it' | Simon Marks' American Week",
-   "url": "https://www.youtube.com/watch?v=EnZSj6Ue12k",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-28T12:00:11.000Z",
-   "summary": "In this edition of American Week, Simon Marks runs through the fallout from Trump's love-in with Putin and analyses the roller-coaster of events over in Silicon Valley. 0:00 | Kushner under fire for praising Putin 2:58 | Trump doubles down on ‘friend’ Putin 3:43 | Rutte…",
-   "thumb": "https://i2.ytimg.com/vi/EnZSj6Ue12k/hqdefault.jpg",
-   "id": "14ee74810548",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 690,
-   "duration": "11:30"
   },
   {
    "title": "KT: Behind the Tape (Ep: 795 Roseanne Barr + Christina Pazsitzky)",
@@ -1744,25 +1844,6 @@
    "duration": "4:15"
   },
   {
-   "title": "GTA 6: 10 Secret Locations You NEED TO VISIT",
-   "url": "https://www.youtube.com/watch?v=as4GFUWe9cs",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-11-24T17:47:48.000Z",
-   "summary": "GTA6 has lots of hidden secrets within areas you'd completely miss. Here are some cool places to get started. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:39 Number 10 2:53 Number 9 5:47 Number 8 7:51 Number 7 9:39 Number 6 11:18 Number…",
-   "thumb": "https://i2.ytimg.com/vi/as4GFUWe9cs/hqdefault.jpg",
-   "id": "98dd51240e1d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1430,
-   "duration": "23:50"
-  },
-  {
    "title": "KT #795 - ROSEANNE BARR + CHRISTINA PAZSITZKY",
    "url": "https://www.youtube.com/watch?v=-SHT3ebi_rk",
    "source": "Kill Tony",
@@ -1941,26 +2022,6 @@
    "why": "0",
    "durationSec": 6308,
    "duration": "1:45:08"
-  },
-  {
-   "title": "FurZapper Promises Fur-Free Laundry With Every Wash | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=tDqwB0KKZZU",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-11-22T16:59:59.000Z",
-   "summary": "Harry, an 11-year-old entrepreneur, and inventor Michael Swigert enter the Tank seeking $600,000 for 10% of FurZapper, a reusable pet hair remover designed to tackle stubborn fur in both washing machines and dryers. From Season 12 Episode 20 Watch Shark Tank US Now:…",
-   "thumb": "https://i1.ytimg.com/vi/tDqwB0KKZZU/hqdefault.jpg",
-   "id": "d62030f0616e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 646,
-   "duration": "10:46"
   },
   {
    "title": "Why “everyone becoming a builder” isn't working",
@@ -2378,26 +2439,6 @@
    "duration": "17:49"
   },
   {
-   "title": "Andrew Yang Reacts to His Viral Debates on Artificial Intelligence | Surrounded Follow-Up",
-   "url": "https://www.youtube.com/watch?v=nbscGy5jcc0",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-11-18T17:00:25.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i3.ytimg.com/vi/nbscGy5jcc0/hqdefault.jpg",
-   "id": "b45169e06c52",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1911,
-   "duration": "31:51"
-  },
-  {
    "title": "Why are politicians posting cringe GTA memes?",
    "url": "https://www.youtube.com/watch?v=ncmx5Pmn-4I",
    "source": "J.J. McCullough",
@@ -2679,70 +2720,7 @@
    "why": "0",
    "durationSec": 929,
    "duration": "15:29"
-  },
-  {
-   "title": "The NVIDIA Scandal Goes Deeper than You Think",
-   "url": "https://www.youtube.com/watch?v=PptRrzYY61w",
-   "source": "ColdFusion",
-   "feedId": "yt-coldfusion",
-   "type": "video",
-   "tags": [
-    "finance",
-    "tech",
-    "listen"
-   ],
-   "published": "2026-11-15T16:06:25.000Z",
-   "summary": "Jensen Huang took Nvidia from a GPU company to one of the largest companies on the planet, only to have everything crash and burn overnight. What's been reported in the news may not be the full story. In this episode we explore the Nvidia saga from top to bottom. ColdFusion…",
-   "thumb": "https://i1.ytimg.com/vi/PptRrzYY61w/hqdefault.jpg",
-   "id": "fe57481a788a",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1583,
-   "duration": "26:23"
-  },
-  {
-   "title": "Meta’s Muse: Inside the launch of the most successful consumer product this year | Mona Sarantakos",
-   "url": "https://www.youtube.com/watch?v=WY0cdD4gNoQ",
-   "source": "Lenny's Podcast",
-   "feedId": "yt-lenny-s-podcast",
-   "type": "video",
-   "tags": [
-    "product",
-    "business",
-    "listen"
-   ],
-   "published": "2026-11-15T13:30:37.000Z",
-   "summary": "Muse is the #1 app in the App Store and arguably the fastest-growing AI consumer product of all time. Mona Sarantakos has led product on it since day one. She’s VP of Product at Meta Superintelligence Labs and a 10-year Meta veteran with over 20 years of experience as a PM.…",
-   "thumb": "https://i4.ytimg.com/vi/WY0cdD4gNoQ/hqdefault.jpg",
-   "id": "3037fcefbfb3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 5236,
-   "duration": "1:27:16"
-  },
-  {
-   "title": "Nvidia Had No Plan B",
-   "url": "https://www.youtube.com/watch?v=6dOFQHTVzEg",
-   "source": "Patrick Boyle",
-   "feedId": "yt-patrick-boyle",
-   "type": "video",
-   "tags": [
-    "finance",
-    "education",
-    "listen"
-   ],
-   "published": "2026-11-15T11:23:26.000Z",
-   "summary": "Note Pro：https://bit.ly/4c9s3bC NotePin S：https://bit.ly/46IANlt 22% discount code: PBOYLE Plaud AMZ: https://amzn.to/4xFP79Q 22% discount code: PBOYLE22 Jensen Huang, the only boss Nvidia has ever had, resigned last week after reports that US intelligence suspected Alice…",
-   "thumb": "https://i3.ytimg.com/vi/6dOFQHTVzEg/hqdefault.jpg",
-   "id": "ba07522ecb0e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2269,
-   "duration": "37:49"
   }
  ],
- "contentHash": "19057b4d8a21"
+ "contentHash": "e520097dafd0"
 }
