@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:57:41.465Z",
+ "generated": "2026-11-30T00:25:54.532Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 101,
   "duplicatesMerged": 0,
   "lengthsKnown": 101,
-  "lengthLookups": 10,
+  "lengthLookups": 7,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,7 +631,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
@@ -640,16 +640,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-gaming",
    "name": "r/gaming",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,153 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Fox Host HUMILIATES Trump Live On Air",
+   "url": "https://www.youtube.com/watch?v=htgFZZcnG38",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-30T00:15:22.000Z",
+   "summary": "Luke discusses Trump's recent rage at Fox News over AI. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i1.ytimg.com/vi/htgFZZcnG38/hqdefault.jpg",
+   "id": "0e3a8e9526a5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 603,
+   "duration": "10:03"
+  },
+  {
+   "title": "Warum fehlt der Regierung der Wille zum Sparen? | Caren Miosga",
+   "url": "https://www.youtube.com/watch?v=02l5OgZeZnM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-29T22:43:21.000Z",
+   "summary": "644 Milliarden Euro Gesamtausgabepotenzial, davon rund 210 Milliarden Euro neue Schulden – damit wird knapp jeder dritte Euro über Kredite finanziert. Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Gleichzeitig kündigt die Regierung Einsparungen und Reformen an. Doch…",
+   "thumb": "https://i1.ytimg.com/vi/02l5OgZeZnM/hqdefault.jpg",
+   "id": "340c1f17ce0f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1260,
+   "duration": "21:00"
+  },
+  {
+   "title": "tagesthemen 22:45 Uhr, 29.11.2026",
+   "url": "https://www.youtube.com/watch?v=T8uonvrssws",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-29T22:22:06.000Z",
+   "summary": "tagesthemen 22:45 Uhr Vorgezogene Parlamentswahlen in Spanien, Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer, Freiwillige \"Trash Heroes\" sammeln als Teil einer internationalen Umweltbewegung Müll in der Öffentlichkeit, Der Sport, Das Wetter…",
+   "thumb": "https://i1.ytimg.com/vi/T8uonvrssws/hqdefault.jpg",
+   "id": "9b92fbc8b113",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1231,
+   "duration": "20:31"
+  },
+  {
+   "title": "OF Model vs 20-Anti OF Activists",
+   "url": "https://www.youtube.com/watch?v=DZ6sPzuFuWA",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-11-29T21:17:43.000Z",
+   "summary": "Jubilee did another OF model vs anti-OF advocates and this was an actual intersting debate to watch. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas…",
+   "thumb": "https://i1.ytimg.com/vi/DZ6sPzuFuWA/hqdefault.jpg",
+   "id": "3a957389c630",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1637,
+   "duration": "27:17"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 29.11.2026",
+   "url": "https://www.youtube.com/watch?v=SdBoXvGnHIM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-29T19:27:01.000Z",
+   "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:22 Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform 2:43 Hohe Wahlbeteiligung bei Parlamentswahl in Spanien 6:28 Gegenseitige Angriffe in russischen Krieg gegen die Ukraine 7:02 Referenden in der…",
+   "thumb": "https://i4.ytimg.com/vi/SdBoXvGnHIM/hqdefault.jpg",
+   "id": "745371147059",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 959,
+   "duration": "15:59"
+  },
+  {
+   "title": "Zentralrat der Juden: Präsident Schuster über Bedrohungen und die Demokratie",
+   "url": "https://www.youtube.com/watch?v=UnSRY1Ox9FU",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-29T18:57:31.000Z",
+   "summary": "Josef Schuster bleibt Präsident des Zentralrats der Juden in Deutschland. Nach zwölf Jahren im Amt wurde er am Sonntag in Frankfurt bei der Ratsversammlung des Zentralrats für vier weitere Jahre wiedergewählt, wie der Zentralrat mitteilte. Es ist seine vierte Amtszeit. Schuster…",
+   "thumb": "https://i2.ytimg.com/vi/UnSRY1Ox9FU/hqdefault.jpg",
+   "id": "1db749eda92b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 287,
+   "duration": "4:47"
+  },
+  {
+   "title": "We Visited Germany's Bicycle Capital",
+   "url": "https://www.youtube.com/watch?v=EyZhg_o6V84",
+   "source": "Easy German",
+   "feedId": "yt-easy-german",
+   "type": "video",
+   "tags": [
+    "german",
+    "listen"
+   ],
+   "published": "2026-11-29T18:00:37.000Z",
+   "summary": "Practice speaking German with us in our Conversation Membership: https://easygerman.link/membership_eg689 Download the PDF transcript (German & English) of this video for free: https://easygerman.link/lm-pdf-006-free-video-transcript --- LEARN MORE GERMAN WITH US: 🎧 LISTEN TO…",
+   "thumb": "https://i2.ytimg.com/vi/EyZhg_o6V84/hqdefault.jpg",
+   "id": "7644bf730ecf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1485,
+   "duration": "24:45"
+  },
   {
    "title": "The Fastest Growing Economy in the World Has a Bit of a Problem",
    "url": "https://www.youtube.com/watch?v=Z-rVf-35xZA",
@@ -863,9 +1006,9 @@
    "summary": "Lewis Goodall puts the latest net migration figures to Tory MP, Chris Philp. Net migration to the UK has fallen to its lowest level since 1997. The figure– the difference between the number of people moving long-term to the country and the number leaving – has been falling for…",
    "thumb": "https://i3.ytimg.com/vi/2wkUA0qUSpY/hqdefault.jpg",
    "id": "432e0fe1da3f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 425,
    "duration": "7:05"
   },
@@ -884,9 +1027,9 @@
    "summary": "An mehreren Orten in Deutschland ist die Ski-Saison bereits eröffnet worden. Bei Freiburg im Breisgau hat die Bergwacht vorsorglich schon einmal den Notfall geprobt. Bei einer Übung wurden Fahrgäste aus stehengebliebenen Gondeln befreit und zum Boden abgeseilt. Alle aktuellen…",
    "thumb": "https://i3.ytimg.com/vi/J_JESg172_g/hqdefault.jpg",
    "id": "9b3659622bed",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 159,
    "duration": "2:39"
   },
@@ -904,32 +1047,11 @@
    "summary": "Channel 4 has doubled down on its decision to air a documentary about disgraced news presenter Huw Edwards despite growing backlash. 00:00 Columnist Zoe Williams, fresh off her interview with the director of the Channel 4 Documentary. 04:11 Former editor at the BBC, Roger…",
    "thumb": "https://i2.ytimg.com/vi/-78xXO4cv_o/hqdefault.jpg",
    "id": "cb1efcb99bae",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 511,
-   "duration": "8:31"
-  },
-  {
-   "title": "tagesthemen 23:31 Uhr, 28.11.2026",
-   "url": "https://www.youtube.com/watch?v=lIgAQFa8XHA",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T23:20:20.000Z",
-   "summary": "tagesthemen 23:31 Uhr Beim BSW-Parteitag stimmt Mehrheit gegen schärfere Abgrenzung von der AfD, Jusos sprechen sich beim Bundeskongress für eine Frau an der Spitze der SPD aus, Bergwacht in Freiburg übt Gondel-Evakuierung, Razzia gegen Ultras von \"Dynamo Dresden\" wegen des…",
-   "thumb": "https://i1.ytimg.com/vi/lIgAQFa8XHA/hqdefault.jpg",
-   "id": "89722078bd5e",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 1210,
-   "duration": "20:10"
+   "durationSec": 511,
+   "duration": "8:31"
   },
   {
    "title": "OH DAMN",
@@ -950,48 +1072,6 @@
    "why": "0",
    "durationSec": 1055,
    "duration": "17:35"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 28.11.2026",
-   "url": "https://www.youtube.com/watch?v=86MXyXWX_eY",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T19:34:41.000Z",
-   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:22 BSW will keine stärkere Abgrenzung zur AfD 02:23 Gemischte Reaktionen auf Gesetzesentwurf zur Rentenreform 04:29…",
-   "thumb": "https://i1.ytimg.com/vi/86MXyXWX_eY/hqdefault.jpg",
-   "id": "d07616c909ff",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 883,
-   "duration": "14:43"
-  },
-  {
-   "title": "Tirana: Schwere Ausschreitungen bei Protesten gegen Regierung in Albanien",
-   "url": "https://www.youtube.com/watch?v=BdRmxjQRRd0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T18:09:52.000Z",
-   "summary": "In Albaniens Hauptstadt Tirana haben sich regierungskritische Demonstrant:innen heftige Straßenschlachten mit der Polizei geliefert. Elf Menschen wurden dabei verletzt, davon mussten acht ins Krankenhaus gebracht werden, wie das Gesundheitsministerium mitteilte. Der Unmut…",
-   "thumb": "https://i3.ytimg.com/vi/BdRmxjQRRd0/hqdefault.jpg",
-   "id": "5097a1ac5905",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 273,
-   "duration": "4:33"
   },
   {
    "title": "20 Ridiculous Secret Endings 99% of Players NEVER Saw",
@@ -1032,27 +1112,6 @@
    "why": "0",
    "durationSec": 2659,
    "duration": "44:19"
-  },
-  {
-   "title": "Juso-Bundeskongress: Scharfe Kritik an SPD-Führung und Kurs der Mitte",
-   "url": "https://www.youtube.com/watch?v=X9OfbI0txmM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-28T17:16:36.000Z",
-   "summary": "Regieren und gleichzeitig die Partei führen: Das passt für die Jusos nicht mehr zusammen. Auf seinem Bundeskongress fordert der SPD-Nachwuchs eine klare Trennung der Ämter und eine Frau an der Spitze. Weitere Informationen:…",
-   "thumb": "https://i1.ytimg.com/vi/X9OfbI0txmM/hqdefault.jpg",
-   "id": "5511e0360710",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 294,
-   "duration": "4:54"
   },
   {
    "title": "'Played like a violin': How Putin has got Trump and his team where he wants them",
@@ -1688,26 +1747,6 @@
    "duration": "18:53"
   },
   {
-   "title": "OH DAMN: Chris Cuomo DESTROYS Right Wing Caller Live On Air!",
-   "url": "https://www.youtube.com/watch?v=4NIV-uhdOQI",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-25T16:00:27.000Z",
-   "summary": "Luke discusses the recent ICE incident in Seattle. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i1.ytimg.com/vi/4NIV-uhdOQI/hqdefault.jpg",
-   "id": "139c96539445",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 572,
-   "duration": "9:32"
-  },
-  {
    "title": "AI Is Speedrunning India's Economic Demise",
    "url": "https://www.youtube.com/watch?v=4hPRHFTY08I",
    "source": "Economics Explained",
@@ -1963,25 +2002,6 @@
    "why": "0",
    "durationSec": 489,
    "duration": "8:09"
-  },
-  {
-   "title": "The Man Erasing Gangs In Haiti",
-   "url": "https://www.youtube.com/watch?v=W5fAv2p5GV4",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-11-22T20:42:09.000Z",
-   "summary": "El Salvador has initiated military intervention against haitian gangs after 4 salvadorians were seemingly ambushed. Haiti's people seem to be praising this intervention as godsent. Will this be a turning point for the country? Nayib Bukele In Haiti ———————————— Spotify:…",
-   "thumb": "https://i4.ytimg.com/vi/W5fAv2p5GV4/hqdefault.jpg",
-   "id": "27fed708d789",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1334,
-   "duration": "22:14"
   },
   {
    "title": "Is Stuttgart a Good Place to Live?",
@@ -2700,27 +2720,7 @@
    "why": "0",
    "durationSec": 2611,
    "duration": "43:31"
-  },
-  {
-   "title": "Learn German from the Streets of 🇦🇹 Bregenz",
-   "url": "https://www.youtube.com/watch?v=MN5GQvHMA5Y",
-   "source": "Easy German",
-   "feedId": "yt-easy-german",
-   "type": "video",
-   "tags": [
-    "german",
-    "listen"
-   ],
-   "published": "2026-11-15T18:00:01.000Z",
-   "summary": "Practice your spoken German with us as an Easy German Conversation Member: https://easygerman.link/membership_eg687 --- LEARN MORE GERMAN WITH US: 🎧 LISTEN TO OUR PODCAST: http://www.easygerman.fm 📬 SUBSCRIBE TO OUR NEWSLETTER: https://www.easygerman.org/newsletter WATCH…",
-   "thumb": "https://i2.ytimg.com/vi/MN5GQvHMA5Y/hqdefault.jpg",
-   "id": "d95961aae507",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 929,
-   "duration": "15:29"
   }
  ],
- "contentHash": "e520097dafd0"
+ "contentHash": "f5f947573af4"
 }
