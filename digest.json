@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T00:25:54.532Z",
+ "generated": "2026-11-30T13:56:14.328Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 101,
+  "items": 100,
   "duplicatesMerged": 0,
-  "lengthsKnown": 101,
-  "lengthLookups": 7,
+  "lengthsKnown": 100,
+  "lengthLookups": 9,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -135,7 +135,7 @@
    "name": "Last Week Tonight",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 0,
    "resolved": {
     "channelId": "UC3XTzVzaHQEd30rQbuvCtTQ",
     "title": "LastWeekTonight",
@@ -512,7 +512,7 @@
    "name": "How Money Works",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UCkCGANrihzExmu9QiqZpPlQ",
     "title": "How Money Works",
@@ -631,7 +631,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
@@ -640,18 +640,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
    "name": "r/gaming",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +710,193 @@
  ],
  "items": [
   {
+   "title": "The Only Economic Variable That Matters (to most people)",
+   "url": "https://www.youtube.com/watch?v=-3FrLOvXHY8",
+   "source": "How Money Works",
+   "feedId": "yt-how-money-works",
+   "type": "video",
+   "tags": [
+    "finance",
+    "business",
+    "listen"
+   ],
+   "published": "2026-11-30T13:49:10.000Z",
+   "summary": "Taking care of your health just got easier – start here with Zocdoc: https://zocdoc.com/hmw ----- Sign up for our FREE newsletter! - https://thiscouldhavebeenan.email/ Books we recommend - https://www.howmoneyworkslibrary.com/ Listen on Spotify -…",
+   "thumb": "https://i2.ytimg.com/vi/-3FrLOvXHY8/hqdefault.jpg",
+   "id": "d80dcfb75140",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 815,
+   "duration": "13:35"
+  },
+  {
+   "title": "Hannover: Brand in Studierendenwohnheim – Schaden in Millionenhöhe",
+   "url": "https://www.youtube.com/watch?v=JMrsMHRKpe8",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-30T13:18:27.000Z",
+   "summary": "Nach einem Feuer in einem Studierendenwohnheim in Hannover sind zwölf Menschen in Krankenhäuser gebracht worden. Viele weitere wurden vor Ort medizinisch untersucht, wie die Feuerwehr mitteilte. Die Polizei verdächtigt einen 26 Jahre alten Bewohner: Er soll den Brand am späten…",
+   "thumb": "https://i3.ytimg.com/vi/JMrsMHRKpe8/hqdefault.jpg",
+   "id": "123294f47aa1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 77,
+   "duration": "1:17"
+  },
+  {
+   "title": "„Erschreckend“: Sammler verzweifelt am Müll im Lübecker Hafen",
+   "url": "https://www.youtube.com/watch?v=_MbPGG8hMWw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-30T12:56:54.000Z",
+   "summary": "Die Trash-Heroes, zu deutsch Müllhelden, sind eine internationale Umweltbewegung, die regelmäßig nicht nur den Dreck, den andere in der Öffentlichkeit hinterlassen, wegräumen – sondern auch vor gefährlichem Mikroplastik im Meer warnen. Eine Lübecker Heroes-Gruppe sammelte in…",
+   "thumb": "https://i4.ytimg.com/vi/_MbPGG8hMWw/hqdefault.jpg",
+   "id": "41573a96e0b4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 128,
+   "duration": "2:08"
+  },
+  {
+   "title": "Papst Leo und Meloni: So läuft Merz‘ Rom-Reise ab",
+   "url": "https://www.youtube.com/watch?v=laIjoFzhYtw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-30T12:19:54.000Z",
+   "summary": "Friedrich Merz hat Papst Leo XIV. im Rahmen einer Privataudienz in Rom getroffen. Es ist der erste Besuch eines katholischen Kanzlers beim Papst seit fast 30 Jahren. In dem Gespräch verteidigte Merz die deutsche Unterstützung für die Ukraine. Im Anschluss trifft er sich mit…",
+   "thumb": "https://i1.ytimg.com/vi/laIjoFzhYtw/hqdefault.jpg",
+   "id": "393e5d86f58a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 442,
+   "duration": "7:22"
+  },
+  {
+   "title": "Rechtsruck nach Wahl in Spanien: Wie die rechte VOX-Partei die Politik prägen will",
+   "url": "https://www.youtube.com/watch?v=NIKZDrVi58M",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-30T12:08:12.000Z",
+   "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Um im Parlament zum neuen Regierungschef gewählt zu werden, muss sich der konservative Spitzenkandidat Feijóo erst mit VOX-Chef Abascal auf die…",
+   "thumb": "https://i3.ytimg.com/vi/NIKZDrVi58M/hqdefault.jpg",
+   "id": "7198c165d332",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 344,
+   "duration": "5:44"
+  },
+  {
+   "title": "Pokémon-Karten als Geldanlage: Wie viel sind alte Karten heute wert?",
+   "url": "https://www.youtube.com/watch?v=udQJByZEBo4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-11-30T11:41:56.000Z",
+   "summary": "Briefmarken, Postkarten, Fußballer-Portraits: Das Tauschen und Handeln von Sammelbildern hat die Zeit überdauert, die Motive aber sind andere geworden. Viele Kärtchen kommen jetzt auch aus der Welt der Comic- und Mangaszene. Und wie vor hundert Jahren sucht man leidenschaftlich…",
+   "thumb": "https://i2.ytimg.com/vi/udQJByZEBo4/hqdefault.jpg",
+   "id": "202b63f8eb8f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 228,
+   "duration": "3:48"
+  },
+  {
+   "title": "How Britain’s 5G Network Became the Worst in Europe",
+   "url": "https://www.youtube.com/watch?v=zB_fp7f-P3c",
+   "source": "TLDR News",
+   "feedId": "yt-tldr-news",
+   "type": "video",
+   "tags": [
+    "news",
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-30T10:00:21.000Z",
+   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Pre-order a copy of Too Long: https://toolong.news/TL010 Why is it that 5G phone signal in the UK is so bad? How have we got to…",
+   "thumb": "https://i3.ytimg.com/vi/zB_fp7f-P3c/hqdefault.jpg",
+   "id": "188d8000d666",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 514,
+   "duration": "8:34"
+  },
+  {
+   "title": "Tucker’s 2028 Plan Just Leaked",
+   "url": "https://www.youtube.com/watch?v=UE0eC1kiL0s",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-30T04:15:16.000Z",
+   "summary": "Luke discusses new reporting of Tucker Carlson's 2028 plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i2.ytimg.com/vi/UE0eC1kiL0s/hqdefault.jpg",
+   "id": "56c525bd9a74",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 887,
+   "duration": "14:47"
+  },
+  {
+   "title": "WATCH MELANIA’S FACE as Trump F***S Up With Troops!",
+   "url": "https://www.youtube.com/watch?v=LT6yMrPBlAU",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-11-30T02:15:00.000Z",
+   "summary": "Luke discusses Thanksgiving phone calls with troops. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
+   "thumb": "https://i1.ytimg.com/vi/LT6yMrPBlAU/hqdefault.jpg",
+   "id": "ab7fd41de2dd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 802,
+   "duration": "13:22"
+  },
+  {
    "title": "Fox Host HUMILIATES Trump Live On Air",
    "url": "https://www.youtube.com/watch?v=htgFZZcnG38",
    "source": "Luke Beasley",
@@ -723,53 +910,11 @@
    "summary": "Luke discusses Trump's recent rage at Fox News over AI. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i1.ytimg.com/vi/htgFZZcnG38/hqdefault.jpg",
    "id": "0e3a8e9526a5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 603,
    "duration": "10:03"
-  },
-  {
-   "title": "Warum fehlt der Regierung der Wille zum Sparen? | Caren Miosga",
-   "url": "https://www.youtube.com/watch?v=02l5OgZeZnM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-29T22:43:21.000Z",
-   "summary": "644 Milliarden Euro Gesamtausgabepotenzial, davon rund 210 Milliarden Euro neue Schulden – damit wird knapp jeder dritte Euro über Kredite finanziert. Der Bundestag hat den Bundeshaushalt 2027 verabschiedet. Gleichzeitig kündigt die Regierung Einsparungen und Reformen an. Doch…",
-   "thumb": "https://i1.ytimg.com/vi/02l5OgZeZnM/hqdefault.jpg",
-   "id": "340c1f17ce0f",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1260,
-   "duration": "21:00"
-  },
-  {
-   "title": "tagesthemen 22:45 Uhr, 29.11.2026",
-   "url": "https://www.youtube.com/watch?v=T8uonvrssws",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-29T22:22:06.000Z",
-   "summary": "tagesthemen 22:45 Uhr Vorgezogene Parlamentswahlen in Spanien, Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer, Freiwillige \"Trash Heroes\" sammeln als Teil einer internationalen Umweltbewegung Müll in der Öffentlichkeit, Der Sport, Das Wetter…",
-   "thumb": "https://i1.ytimg.com/vi/T8uonvrssws/hqdefault.jpg",
-   "id": "9b92fbc8b113",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1231,
-   "duration": "20:31"
   },
   {
    "title": "OF Model vs 20-Anti OF Activists",
@@ -784,53 +929,11 @@
    "summary": "Jubilee did another OF model vs anti-OF advocates and this was an actual intersting debate to watch. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas…",
    "thumb": "https://i1.ytimg.com/vi/DZ6sPzuFuWA/hqdefault.jpg",
    "id": "3a957389c630",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1637,
    "duration": "27:17"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 29.11.2026",
-   "url": "https://www.youtube.com/watch?v=SdBoXvGnHIM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-29T19:27:01.000Z",
-   "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:22 Weiterhin keine Annäherung in der Regierungskoalition bei Diskussion um Rentenreform 2:43 Hohe Wahlbeteiligung bei Parlamentswahl in Spanien 6:28 Gegenseitige Angriffe in russischen Krieg gegen die Ukraine 7:02 Referenden in der…",
-   "thumb": "https://i4.ytimg.com/vi/SdBoXvGnHIM/hqdefault.jpg",
-   "id": "745371147059",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 959,
-   "duration": "15:59"
-  },
-  {
-   "title": "Zentralrat der Juden: Präsident Schuster über Bedrohungen und die Demokratie",
-   "url": "https://www.youtube.com/watch?v=UnSRY1Ox9FU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-29T18:57:31.000Z",
-   "summary": "Josef Schuster bleibt Präsident des Zentralrats der Juden in Deutschland. Nach zwölf Jahren im Amt wurde er am Sonntag in Frankfurt bei der Ratsversammlung des Zentralrats für vier weitere Jahre wiedergewählt, wie der Zentralrat mitteilte. Es ist seine vierte Amtszeit. Schuster…",
-   "thumb": "https://i2.ytimg.com/vi/UnSRY1Ox9FU/hqdefault.jpg",
-   "id": "1db749eda92b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 287,
-   "duration": "4:47"
   },
   {
    "title": "We Visited Germany's Bicycle Capital",
@@ -846,14 +949,14 @@
    "summary": "Practice speaking German with us in our Conversation Membership: https://easygerman.link/membership_eg689 Download the PDF transcript (German & English) of this video for free: https://easygerman.link/lm-pdf-006-free-video-transcript --- LEARN MORE GERMAN WITH US: 🎧 LISTEN TO…",
    "thumb": "https://i2.ytimg.com/vi/EyZhg_o6V84/hqdefault.jpg",
    "id": "7644bf730ecf",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1485,
    "duration": "24:45"
   },
   {
-   "title": "The Fastest Growing Economy in the World Has a Bit of a Problem",
+   "title": "The World's Fastest-Growing Economy Is Really Weird",
    "url": "https://www.youtube.com/watch?v=Z-rVf-35xZA",
    "source": "Economics Explained",
    "feedId": "yt-economics-explained",
@@ -866,9 +969,9 @@
    "summary": "They can't harm you, if they can't find you! Use code ECONOMICS at the link below and get 60% off an annual plan: https://incogni.com/economics 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This…",
    "thumb": "https://i3.ytimg.com/vi/Z-rVf-35xZA/hqdefault.jpg",
    "id": "e4995f7811d7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1137,
    "duration": "18:57"
   },
@@ -886,9 +989,9 @@
    "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
    "thumb": "https://i4.ytimg.com/vi/gUbK7WH-bbQ/hqdefault.jpg",
    "id": "e90f310cd7e7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 6391,
    "duration": "1:46:31"
   },
@@ -906,9 +1009,9 @@
    "summary": "Marc Herzberger and Cheng Kue enter the Tank seeking $125,000 for 5% of HYPD Footwear, a brand of customizable slides with interchangeable straps. After facing tough questions and four rejections, the founders secure an unexpected offer from Barbara Corcoran worth $350,000 for…",
    "thumb": "https://i2.ytimg.com/vi/mSQ9uxgrQt0/hqdefault.jpg",
    "id": "3d8781836610",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 521,
    "duration": "8:41"
   },
@@ -926,9 +1029,9 @@
    "summary": "Should Channel 4 pull its documentary featuring convicted former BBC newsreader Huw Edwards? The programme has faced criticism from abuse survivors, charities and politicians, with former safeguarding minister Jess Phillips describing the coverage as a “pity party for a…",
    "thumb": "https://i2.ytimg.com/vi/aYdKQ2uYf-o/hqdefault.jpg",
    "id": "1bad9022477f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1188,
    "duration": "19:48"
   },
@@ -945,9 +1048,9 @@
    "summary": "Here are some great 2026 games worth keeping around for an extended period of time. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:32 Voidbreaker 1:58 Valheim 4:00 Saros 5:30 Vampire Crawlers 7:24 Probably Stolen: Cyberpunk shopkeeping…",
    "thumb": "https://i3.ytimg.com/vi/n80WackVF0A/hqdefault.jpg",
    "id": "a68cf18e96ab",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1090,
    "duration": "18:10"
   },
@@ -966,9 +1069,9 @@
    "summary": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it…",
    "thumb": "https://i2.ytimg.com/vi/izuAcwXLDso/hqdefault.jpg",
    "id": "133074c7b9a6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 4434,
    "duration": "1:13:54"
   },
@@ -986,9 +1089,9 @@
    "summary": "Jess Phillips joins Lewis Goodall to react to revelations from an upcoming Channel 4 documentary with Huw Edwards, in which he expresses regret at pleading guilty. In a year-long series of interviews, Edwards spoke about his indecent images arrest and charge which saw him…",
    "thumb": "https://i4.ytimg.com/vi/oUB0U8yrXYo/hqdefault.jpg",
    "id": "5abe8e4c87c6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 627,
    "duration": "10:27"
   },
@@ -1011,27 +1114,6 @@
    "why": "0",
    "durationSec": 425,
    "duration": "7:05"
-  },
-  {
-   "title": "Fünfzehn Meter in der Luft: Wie die Bergwacht eine Gondel-Rettung übt",
-   "url": "https://www.youtube.com/watch?v=J_JESg172_g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-29T11:22:46.000Z",
-   "summary": "An mehreren Orten in Deutschland ist die Ski-Saison bereits eröffnet worden. Bei Freiburg im Breisgau hat die Bergwacht vorsorglich schon einmal den Notfall geprobt. Bei einer Übung wurden Fahrgäste aus stehengebliebenen Gondeln befreit und zum Boden abgeseilt. Alle aktuellen…",
-   "thumb": "https://i3.ytimg.com/vi/J_JESg172_g/hqdefault.jpg",
-   "id": "9b3659622bed",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 159,
-   "duration": "2:39"
   },
   {
    "title": "Huw Edwards documentary to be pulled?",
@@ -1433,26 +1515,6 @@
    "duration": "27:07"
   },
   {
-   "title": "Watch his face when he realizes HE’S F***ED",
-   "url": "https://www.youtube.com/watch?v=c6i2KceWhzE",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-26T20:30:22.000Z",
-   "summary": "Luke discusses Don Jr. during a recent Axios panel. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i4.ytimg.com/vi/c6i2KceWhzE/hqdefault.jpg",
-   "id": "1b95b3181610",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 915,
-   "duration": "15:15"
-  },
-  {
    "title": "GTA 6: 20 Things We NEVER Expected to Do",
    "url": "https://www.youtube.com/watch?v=2TX-P0OVzV4",
    "source": "GameRanx",
@@ -1587,26 +1649,6 @@
    "why": "0",
    "durationSec": 1284,
    "duration": "21:24"
-  },
-  {
-   "title": "I’m sorry. I f***ed up on this.",
-   "url": "https://www.youtube.com/watch?v=RUWcH-Np5X0",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-26T02:00:00.000Z",
-   "summary": "Luke discusses the lead azide detonation in Iowa. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i3.ytimg.com/vi/RUWcH-Np5X0/hqdefault.jpg",
-   "id": "478ffb475cd7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1095,
-   "duration": "18:15"
   },
   {
    "title": "GTA Has Broken Brains",
@@ -2560,27 +2602,6 @@
    "duration": "29:24"
   },
   {
-   "title": "Is Burnham A Radical PM?",
-   "url": "https://www.youtube.com/watch?v=XaLeXBge9Ks",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-17T10:00:05.000Z",
-   "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr Andymonium podcast: youtube.com/@TLDRpodcasts In this video, we’re going to explore the case that Burnham is a radical, before moving onto the counter point that he might actually fall down the…",
-   "thumb": "https://i1.ytimg.com/vi/XaLeXBge9Ks/hqdefault.jpg",
-   "id": "30c50e97f8f9",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 482,
-   "duration": "8:02"
-  },
-  {
    "title": "KT #794 - CHRIS O'CONNOR + TOMMY POPE (DALLAS)",
    "url": "https://www.youtube.com/watch?v=1rJeSuXEiBk",
    "source": "Kill Tony",
@@ -2680,47 +2701,7 @@
    "why": "0",
    "durationSec": 778,
    "duration": "12:58"
-  },
-  {
-   "title": "Alligator Alcatraz: Last Week Tonight with John Oliver (HBO)",
-   "url": "https://www.youtube.com/watch?v=dtKt6BiTfFk",
-   "source": "Last Week Tonight",
-   "feedId": "yt-last-week-tonight",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "politics"
-   ],
-   "published": "2026-11-16T07:30:23.000Z",
-   "summary": "John Oliver discusses the former detention center in the Everglades that somehow wasn’t named by Lin-Manuel Miranda: Alligator Alcatraz. Oliver covers what it was like inside, why the people who built it should be held to account, and why it’s probably not a place that should…",
-   "thumb": "https://i1.ytimg.com/vi/dtKt6BiTfFk/hqdefault.jpg",
-   "id": "48f7b6bbc784",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1311,
-   "duration": "21:51"
-  },
-  {
-   "title": "S13 E30: The FAA, Alligator Alcatraz & Season Finale: 11/15/26: Last Week Tonight with John Oliver",
-   "url": "https://www.youtube.com/watch?v=EPCJ4i3bmBY",
-   "source": "Last Week Tonight",
-   "feedId": "yt-last-week-tonight",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "politics"
-   ],
-   "published": "2026-11-16T04:00:18.000Z",
-   "summary": "John Oliver closes out season 13 by covering the tech CEO having an affair with an alleged Chinese spy, why we shouldn’t let the detention center known as “Alligator Alcatraz” be swept under the rug, and – of course – some closing thoughts on Buc-ee’s. Subscribe to the…",
-   "thumb": "https://i2.ytimg.com/vi/EPCJ4i3bmBY/hqdefault.jpg",
-   "id": "7b66bb6c2ae0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2611,
-   "duration": "43:31"
   }
  ],
- "contentHash": "f5f947573af4"
+ "contentHash": "46a5527aa85c"
 }
