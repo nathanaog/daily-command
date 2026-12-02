@@ -1,16 +1,18 @@
 {
- "generated": "2026-12-01T05:52:19.758Z",
+ "generated": "2026-12-02T02:57:21.432Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 99,
+  "items": 96,
   "duplicatesMerged": 0,
-  "lengthsKnown": 99,
-  "lengthLookups": 22,
-  "lengthFailures": 0,
+  "lengthsKnown": 95,
+  "lengthLookups": 23,
+  "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {}
+  "lengthFailReasons": {
+   "not returned by API (live/private?)": 1
+  }
  },
  "feeds": [
   {
@@ -382,7 +384,7 @@
    "name": "The Onion",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
@@ -512,7 +514,7 @@
    "name": "How Money Works",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCkCGANrihzExmu9QiqZpPlQ",
     "title": "How Money Works",
@@ -590,7 +592,7 @@
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
@@ -631,16 +633,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +653,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +689,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,55 +707,13 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
   {
-   "title": "Präsident und Aktionär: Bereichert sich Trump im Amt?",
-   "url": "https://www.youtube.com/watch?v=PaDKBMipWWA",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-01T05:09:23.000Z",
-   "summary": "Donald Trump hat nach eigener Aussage dafür gesorgt, dass der Nvidia-CEO Jensen Huang wieder zurück auf seinen Chefposten zurückkehren darf. Präsident Trump ist auch Aktionär von Nvidia. Im Gespräch mit 11KM-Host Kevin Ebert erklärt Samuel Jackisch, ARD-Korrespondent im Studio…",
-   "thumb": "https://i1.ytimg.com/vi/PaDKBMipWWA/hqdefault.jpg",
-   "id": "be379ea8e32c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1492,
-   "duration": "24:52"
-  },
-  {
-   "title": "Update zum Großalarm in Trier / Neues Altersvorsorgedepot / Travel-Tuesday | \"15 Minuten\"",
-   "url": "https://www.youtube.com/watch?v=aSDPO9I0fL0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-01T04:56:21.000Z",
-   "summary": "(00:00:48) Gefährdungslage in Trier Große Aufregung in Trier: Die Polizei hat wegen Hinweisen auf eine Gefährdungslage den Weihnachtsmarkt vorübergehend geschlossen. Die Sicherheitsbehörden empfahlen außerdem, die Innenstadt und Menschenansammlungen zu meiden. Auch Ämter,…",
-   "thumb": "https://i2.ytimg.com/vi/aSDPO9I0fL0/hqdefault.jpg",
-   "id": "c110d3b5cd4e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 930,
-   "duration": "15:30"
-  },
-  {
-   "title": "LOL: They're CANCELING HIS AWARD?!",
-   "url": "https://www.youtube.com/watch?v=_cS8RRmn47E",
+   "title": "Megyn Kelly SHOUTS About Her “Legendary Booty” in BIZARRE RANT!",
+   "url": "https://www.youtube.com/watch?v=VBWbs9W2Uwk",
    "source": "Luke Beasley",
    "feedId": "yt-luke-beasley",
    "type": "video",
@@ -761,15 +721,438 @@
     "politics",
     "listen"
    ],
-   "published": "2026-12-01T03:55:04.000Z",
-   "summary": "Luke discusses FIFA discontinuing the FIFA Nobel Peace Prize. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i4.ytimg.com/vi/_cS8RRmn47E/hqdefault.jpg",
-   "id": "3e71e88135b1",
+   "published": "2026-12-02T02:50:03.000Z",
+   "summary": "Luke discusses Megyn Kelly's strange Jennifer Lopez rant. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i3.ytimg.com/vi/VBWbs9W2Uwk/hqdefault.jpg",
+   "id": "a109b5bc3604",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 657,
-   "duration": "10:57"
+   "durationSec": 1129,
+   "duration": "18:49"
+  },
+  {
+   "title": "Visibly F***ED UP Don Jr. Posts CONCERNING VIDEO as Everything CRUMBLES!",
+   "url": "https://www.youtube.com/watch?v=UwrBXFf_vws",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-02T00:50:33.000Z",
+   "summary": "Luke discusses the latest episode of Donald Trump Jr.'s podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/UwrBXFf_vws/hqdefault.jpg",
+   "id": "ce52fa815bee",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1007,
+   "duration": "16:47"
+  },
+  {
+   "title": "tagesthemen 23:15 Uhr, 01.12.2026",
+   "url": "https://www.youtube.com/watch?v=Af6rEHtQXtE",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-01T22:54:56.000Z",
+   "summary": "tagesthemen 23:15 Uhr Ford beendet Produktion von Autos in Köln, Anhörung im US-Kongress: Nvidia-Chef Huang bestreitet Weitergabe von Firmendaten nach China, Verteidigungsminister Pistorius besucht Soldaten an neuem Standort in Litauen, Weitere Meldungen im Überblick,…",
+   "thumb": "https://i2.ytimg.com/vi/Af6rEHtQXtE/hqdefault.jpg",
+   "id": "5436360bff57",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1224,
+   "duration": "20:24"
+  },
+  {
+   "title": "OMG: Trump Abruptly ENDS PRESSER as He SHOUTS THIS!",
+   "url": "https://www.youtube.com/watch?v=2iaQAXriDhg",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T22:50:11.000Z",
+   "summary": "Luke discusses Trump's Oval Office presser. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i3.ytimg.com/vi/2iaQAXriDhg/hqdefault.jpg",
+   "id": "ba58e1b4fc0b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1205,
+   "duration": "20:05"
+  },
+  {
+   "title": "'I've seen the Huw Edwards documentary... it's disgraceful'",
+   "url": "https://www.youtube.com/watch?v=S56PXo3lQc8",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T22:47:07.000Z",
+   "summary": "Channel 4 may have axed its Huw Edwards documentary following backlash, but James Hanson was able to view a press preview copy. He reveals the “disgraceful journalism” that the broadcaster was just hours from airing. Listen to the full show on the all-new LBC App:…",
+   "thumb": "https://i4.ytimg.com/vi/S56PXo3lQc8/hqdefault.jpg",
+   "id": "9fb788f5f365",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 829,
+   "duration": "13:49"
+  },
+  {
+   "title": "Jasleen Accuses Shane Gillis Of Abu$e",
+   "url": "https://www.youtube.com/watch?v=Lx5JBSjLIGE",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-01T22:26:50.000Z",
+   "summary": "After Shane gillis Ex girlfriend, Grace Brassel came out with an article alledging a great many things. Jasleen, Akaash Singh's wife had much to say. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
+   "thumb": "https://i1.ytimg.com/vi/Lx5JBSjLIGE/hqdefault.jpg",
+   "id": "8e9f9248a1b2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2201,
+   "duration": "36:41"
+  },
+  {
+   "title": "I have no interest in watching the Huw Edwards documentary | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=jPHV5weg2hE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T22:00:08.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 1st of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
+   "thumb": "https://i3.ytimg.com/vi/jPHV5weg2hE/hqdefault.jpg",
+   "id": "8cd7ef398856",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 8671,
+   "duration": "2:24:31"
+  },
+  {
+   "title": "Jensen Huang says he doesn't believe he gave sensitive information to alleged China spy",
+   "url": "https://www.youtube.com/watch?v=VNej82c7mbg",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T21:46:07.000Z",
+   "summary": "Shelagh Fogarty is joined by broadcaster Tom Rivers as Jensen Huang gives evidence to US Congress over his 'Chinese spy' affair. The Nvidia CEO told US lawmakers that he did not believe he had provided \"sensitive or confidential information\" to a woman with whom he had a…",
+   "thumb": "https://i3.ytimg.com/vi/VNej82c7mbg/hqdefault.jpg",
+   "id": "78e29623af53",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 699,
+   "duration": "11:39"
+  },
+  {
+   "title": "Huw Edwards documentary axed in 'unprecedented' move",
+   "url": "https://www.youtube.com/watch?v=6VeyHl7gOlE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T20:47:57.000Z",
+   "summary": "Channel 4 has pulled its Huw Edwards documentary following backlash over the decision to broadcast the film about the disgraced news presenter. In a statement, Channel 4's chief executive Priya Dogra, said: \"In light of the unprecedented representations made by survivors,…",
+   "thumb": "https://i3.ytimg.com/vi/6VeyHl7gOlE/hqdefault.jpg",
+   "id": "5b48ced09b12",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1388,
+   "duration": "23:08"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 01.12.2026",
+   "url": "https://www.youtube.com/watch?v=DnzYP6JHXWg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-01T19:29:31.000Z",
+   "summary": "tagesschau 20:00 Uhr US-Autohersteller Ford kündigt Schließung der Produktion in Köln an bis Mitte 2028, Autoindustrie in der Krise, Koalition einigt sich offenbar auf Kompromiss über die abschlagsfreie Rente nach 45 Beitragsjahren, Terrorverdacht in Trier: Tatverdächtigter…",
+   "thumb": "https://i1.ytimg.com/vi/DnzYP6JHXWg/hqdefault.jpg",
+   "id": "8f8bb1110536",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 967,
+   "duration": "16:07"
+  },
+  {
+   "title": "How did these things become iconic breakfast foods?",
+   "url": "https://www.youtube.com/watch?v=XGVvx5t145s",
+   "source": "J.J. McCullough",
+   "feedId": "yt-j-j-mccullough",
+   "type": "video",
+   "tags": [
+    "politics",
+    "culture",
+    "entertainment"
+   ],
+   "published": "2026-12-01T19:12:37.000Z",
+   "summary": "A complete history of American breakfast foods. SUBSCRIBE: https://www.youtube.com/jjmccullough?sub_confirmation=1 FOLLOW ME: ✋🏻 Support me on PATREON! https://www.patreon.com/jjmccullough 📷 Follow me on INSTAGRAM! https://www.instagram.com/jjmccullough/ ✏️ Read my SUBSTACK:…",
+   "thumb": "https://i1.ytimg.com/vi/XGVvx5t145s/hqdefault.jpg",
+   "id": "a1f51ea837f5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1651,
+   "duration": "27:31"
+  },
+  {
+   "title": "Why the White House is making AI regulation ‘impossible’",
+   "url": "https://www.youtube.com/watch?v=MCE1-hl7TJU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T19:10:45.000Z",
+   "summary": "Andrew Marr is joined by journalist Casey Michel and CEO of UKAI Tim Flagg to react as Andy Burnham calls for global action on AI to prevent 'significant harm'. AI could soon reach a “tipping point” where it causes more harm than good without new guardrails, the Prime Minister…",
+   "thumb": "https://i2.ytimg.com/vi/MCE1-hl7TJU/hqdefault.jpg",
+   "id": "9d13baa1f69a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 705,
+   "duration": "11:45"
+  },
+  {
+   "title": "Which Type of French Fry Is the Best? | Smartyshorts",
+   "url": "https://www.youtube.com/watch?v=DIzC9XlYPtE",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-01T18:30:21.000Z",
+   "summary": "Welcome to Smartyshorts, the mini-show where the Smartypants Society discusses hot topics and debates common controversies. In this episode, the Smartypants Society debates what is the superior form of the french fry. You can watch more Smartyshorts as well as full episodes of…",
+   "thumb": "https://i1.ytimg.com/vi/DIzC9XlYPtE/hqdefault.jpg",
+   "id": "2b433d5247ce",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 437,
+   "duration": "7:17"
+  },
+  {
+   "title": "10 Weird Gaming Stories of November 2026",
+   "url": "https://www.youtube.com/watch?v=DHriysrlJeM",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-01T18:15:28.000Z",
+   "summary": "November 2026 brought us lots of crazy gaming news stories involving AI, game ownership, and, of course, GTA 6. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 2:41 Number 9 4:08 Number 8 5:05 Number 7 6:49 Number 6 7:50 Number 5 8:55 Number…",
+   "thumb": "https://i1.ytimg.com/vi/DHriysrlJeM/hqdefault.jpg",
+   "id": "40c65877815e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 853,
+   "duration": "14:13"
+  },
+  {
+   "title": "Hansa: Wie das Darknet infiltriert wurde",
+   "url": "https://www.youtube.com/watch?v=4Pb4fk6oWrE",
+   "source": "Simplicissimus",
+   "feedId": "yt-simplicissimus",
+   "type": "video",
+   "tags": [
+    "german",
+    "education"
+   ],
+   "published": "2026-12-01T17:32:51.000Z",
+   "summary": "Mit HOLY Originals kannst du dir jetzt den Geschmack von Raspberry Raptor, Fruity Frog und Apple Alligator ohne Koffein gönnen! Und mit dem Code SIMPLI gibt’s wie gehabt 10% Rabatt auf deine gesamte Bestellung: https://simpli.deals/holy126 (Werbung) Das ist die Geschichte einer…",
+   "thumb": "https://i1.ytimg.com/vi/4Pb4fk6oWrE/hqdefault.jpg",
+   "id": "727e428a80d4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1594,
+   "duration": "26:34"
+  },
+  {
+   "title": "Waren deine Ahnen bei der NSDAP? Neues Tool hilft bei der Spurensuche",
+   "url": "https://www.youtube.com/watch?v=P0XQh56Jck8",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-01T17:23:17.000Z",
+   "summary": "Waren die Großeltern Mitglieder der NSDAP? Die Vergangenheit der eigenen Vorfahren treibt viele Menschen um. Suchmaschinen mehrerer Medienhäuser, die Karteikarten aus der NS-Zeit durchforsten, wurden seit ihrer Veröffentlichung im Frühjahr millionenfach geklickt. Doch die Suche…",
+   "thumb": "https://i1.ytimg.com/vi/P0XQh56Jck8/hqdefault.jpg",
+   "id": "4b9fa98e37e8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 88,
+   "duration": "1:28"
+  },
+  {
+   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 01.12.2026",
+   "url": "https://www.youtube.com/watch?v=J71uUf0TjOc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-01T16:44:46.000Z",
+   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Welt-Aids-Tag: Mehr Ansteckungen mit HIV, Köln: Ford beendet Bau von Autos, Kinder weg: Gericht verurteilt Russland, Estland: Grenze zu Russland geschlossen , Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag…",
+   "thumb": "https://i3.ytimg.com/vi/J71uUf0TjOc/hqdefault.jpg",
+   "id": "dce45bc1ffeb",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 483,
+   "duration": "8:03"
+  },
+  {
+   "title": "30 Best PS5 Games of 2026",
+   "url": "https://www.youtube.com/watch?v=qo2z2mXetoc",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-01T16:21:12.000Z",
+   "summary": "Looking for new 2026 PS5 games? We've got you covered with the best PS5 games released throughout 2026. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:42 Reanimal 1:22 Queen's Domain 1:58 DOOM Dark Ages - Revelations 2:43 The Witcher 3:…",
+   "thumb": "https://i2.ytimg.com/vi/qo2z2mXetoc/hqdefault.jpg",
+   "id": "7ff7888b3ef0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1173,
+   "duration": "19:33"
+  },
+  {
+   "title": "Warum stoppt Ford die Autoproduktion in Köln?",
+   "url": "https://www.youtube.com/watch?v=Xr1m4Q-uMDo",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-01T15:56:04.000Z",
+   "summary": "Der US-Autobauer Ford stellt die Fahrzeugproduktion in Köln Mitte 2028 ein. Von dem Schritt seien etwa 2.300 Arbeitsplätze betroffen, erklärte das Unternehmen. Die Verwaltungszentrale, die Ersatzteilproduktion und der Entwicklungsstandort - laut WDR etwa 5.000 Stellen - blieben…",
+   "thumb": "https://i1.ytimg.com/vi/Xr1m4Q-uMDo/hqdefault.jpg",
+   "id": "8c48acca2ba3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 114,
+   "duration": "1:54"
+  },
+  {
+   "title": "MAGA Rap!st’s Wife Posts BIZARRE VIDEO after Husband GOES TO PRISON!",
+   "url": "https://www.youtube.com/watch?v=aeEEf5m5GDs",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T14:00:16.000Z",
+   "summary": "Luke discusses Russell Brand's sister giving an update on his time in prison. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/aeEEf5m5GDs/hqdefault.jpg",
+   "id": "8eba86e19ac8",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 512,
+   "duration": "8:32"
+  },
+  {
+   "title": "Can the UK End New HIV Cases by 2030?",
+   "url": "https://www.youtube.com/watch?v=6AwKJUTx1eM",
+   "source": "TLDR News",
+   "feedId": "yt-tldr-news",
+   "type": "video",
+   "tags": [
+    "news",
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T11:04:45.000Z",
+   "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required Order Too Long: Winter 2026: https://toolong.news/TL010 The government recently released its latest data on reported new HIV diagnoses in the last year. We go through the history of HIV in the UK and…",
+   "thumb": "https://i3.ytimg.com/vi/6AwKJUTx1eM/hqdefault.jpg",
+   "id": "682d217a2f9e",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 499,
+   "duration": "8:19"
+  },
+  {
+   "title": "Melania’s SWEARING LEAKED AUDIO Just Went VIRAL!",
+   "url": "https://www.youtube.com/watch?v=yNY7EiDJytc",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-01T05:55:15.000Z",
+   "summary": "Luke discusses Melania's famous Christmas audio that leaked. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i2.ytimg.com/vi/yNY7EiDJytc/hqdefault.jpg",
+   "id": "52cef56f1c86",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 809,
+   "duration": "13:29"
   },
   {
    "title": "KT #796 - MIKE FEENEY + TIM BUTTERLY",
@@ -786,153 +1169,11 @@
    "summary": "Mike Feeney, Tim Butterly, Adam Ray, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban -…",
    "thumb": "https://i1.ytimg.com/vi/H1NLpZm5zXA/hqdefault.jpg",
    "id": "7e93a38a3a62",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 8772,
    "duration": "2:26:12"
-  },
-  {
-   "title": "DeSantis Aides LEAK THIS On Him as Presidential Run ENDS Before it BEGINS!",
-   "url": "https://www.youtube.com/watch?v=TY7i9dIoWuM",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-01T01:55:25.000Z",
-   "summary": "Luke discusses behind-the-scenes reporting of DeSantis' 2028 ambitions. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i1.ytimg.com/vi/TY7i9dIoWuM/hqdefault.jpg",
-   "id": "a8e32abdb4c0",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 634,
-   "duration": "10:34"
-  },
-  {
-   "title": "OH DAMN: Michael Cohen DESTROYED ON AIR by Viewers OVER AND OVER!",
-   "url": "https://www.youtube.com/watch?v=37ebV45z8tU",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T23:55:19.000Z",
-   "summary": "Luke discusses Michael Cohen's recent video reviewing hate comments. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i4.ytimg.com/vi/37ebV45z8tU/hqdefault.jpg",
-   "id": "7558c68e8389",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1062,
-   "duration": "17:42"
-  },
-  {
-   "title": "tagesthemen 22:15 Uhr, 30.11.2026",
-   "url": "https://www.youtube.com/watch?v=43ADx4fosis",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-30T22:16:44.000Z",
-   "summary": "tagesthemen 22:15 Uhr Mögliche Regierungsbeteiligung der extremen Rechten nach Parlamentswahlen in Spanien, Koalition ringt um Einigung bei Ökostromförderung und Netzpaket, Fertigstellung des ersten Rumpfmittelteils des US-Tarnkappen-Jets F35 bei Rheinmetall in Weeze, Festnahme…",
-   "thumb": "https://i1.ytimg.com/vi/43ADx4fosis/hqdefault.jpg",
-   "id": "28b77498e615",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 2077,
-   "duration": "34:37"
-  },
-  {
-   "title": "Dave Rubin HUMILIATES Himself for MINUTES On End",
-   "url": "https://www.youtube.com/watch?v=Yurmf_IeQKo",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T21:55:24.000Z",
-   "summary": "Luke discusses the latest episode of Dave Rubin's podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/Yurmf_IeQKo/hqdefault.jpg",
-   "id": "9d32e2423cef",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1125,
-   "duration": "18:45"
-  },
-  {
-   "title": "What do you wish you'd been taught in school? | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=nnZ--zDhjeQ",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T20:45:31.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 30th of November 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
-   "thumb": "https://i3.ytimg.com/vi/nnZ--zDhjeQ/hqdefault.jpg",
-   "id": "6602cc6760c7",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 9021,
-   "duration": "2:30:21"
-  },
-  {
-   "title": "'What will happen to poorer households this winter?' | Martin Lewis and Andrew Marr",
-   "url": "https://www.youtube.com/watch?v=CozNeVjSHV4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T19:37:22.000Z",
-   "summary": "Chancellor John Healey to tell households to consider fixing their energy bills before prices rise in January due to the Ofgem energy price cap hike. According to the Times, Mr Healey will write to millions of families in the coming weeks to suggest that a fixed tariff could…",
-   "thumb": "https://i4.ytimg.com/vi/CozNeVjSHV4/hqdefault.jpg",
-   "id": "c3fe35348762",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 752,
-   "duration": "12:32"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 30.11.2026",
-   "url": "https://www.youtube.com/watch?v=vA2UQ1dICjs",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-30T19:35:54.000Z",
-   "summary": "tagesschau 20:00 Uhr Konservative Volkspartei PP und die rechtsnationale Vox erringen bei Parlamentswahlen Mehrheit, Offenbar doch keine Einigung beim Ringen in der Koalition um künftige Ökostrom-Förderung, Prozess gegen den früheren philippinischen Präsidenten Duterte am…",
-   "thumb": "https://i3.ytimg.com/vi/vA2UQ1dICjs/hqdefault.jpg",
-   "id": "ea82c8409133",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 981,
-   "duration": "16:21"
   },
   {
    "title": "GTA 6: Top 20 Secrets & Easter Eggs",
@@ -947,32 +1188,11 @@
    "summary": "Grand Theft Auto 6 (PS5, Xbox Series X/S) is filled with tons of weird Easter Eggs, secrets, and hidden sequences. Here are the best. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:38 Number 20 4:00 Number 19 4:56 Number 18 6:17 Number 17…",
    "thumb": "https://i2.ytimg.com/vi/Qcs8zj9NPlA/hqdefault.jpg",
    "id": "d491aff0cc6d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1731,
    "duration": "28:51"
-  },
-  {
-   "title": "Friedenstruppe für Gaza: Bringen internationale Soldaten die Wende?",
-   "url": "https://www.youtube.com/watch?v=abVks-yod6A",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-11-30T18:39:50.000Z",
-   "summary": "US-Präsident Trump und sein „Friedensrat“ wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt. Mehr Informationen:…",
-   "thumb": "https://i2.ytimg.com/vi/abVks-yod6A/hqdefault.jpg",
-   "id": "fae64cb8eacc",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 99,
-   "duration": "1:39"
   },
   {
    "title": "Mad At School For Not Raising Her Kids",
@@ -987,31 +1207,11 @@
    "summary": "Mom goes on rant over how useless her son's elementary teachers thinking the internet would side with her. It did not. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM…",
    "thumb": "https://i3.ytimg.com/vi/BegSF7aOW6k/hqdefault.jpg",
    "id": "114243ab058d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 629,
    "duration": "10:29"
-  },
-  {
-   "title": "Burnham warns AI could cause ‘significant harm’ without new rules",
-   "url": "https://www.youtube.com/watch?v=CfJy7Se6CCs",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T18:04:08.000Z",
-   "summary": "AI could soon reach a “tipping point” where it causes more harm than good without new guardrails, the Prime Minister has warned, as he shared expert advice which suggested the technology could advance more quickly than it can be controlled. Andy Burnham also revealed that a…",
-   "thumb": "https://i4.ytimg.com/vi/CfJy7Se6CCs/hqdefault.jpg",
-   "id": "09f6716733e7",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1076,
-   "duration": "17:56"
   },
   {
    "title": "WATCH: Andy Burnham issues Serious AI Warning at Liaison Committe",
@@ -1053,26 +1253,6 @@
    "duration": "10:11"
   },
   {
-   "title": "'He used it for himself!' | Shelagh Fogarty reacts to Huw Edwards' documentary",
-   "url": "https://www.youtube.com/watch?v=xdmz1ApdaR4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T16:41:04.000Z",
-   "summary": "Huw Edwards, who pleaded guilty in 2024 to making indecent images of children, has been given the chance to tell his side of events by Channel 4. But the documentary has drawn massive criticism and calls for it to be pulled. Did the documentary do him any favours? 00:00 Shelagh…",
-   "thumb": "https://i1.ytimg.com/vi/xdmz1ApdaR4/hqdefault.jpg",
-   "id": "5bc5b9025eb2",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 951,
-   "duration": "15:51"
-  },
-  {
    "title": "Ego, Arrogance, and Ruin: Battle of Muret (1213)",
    "url": "https://www.youtube.com/watch?v=gvCZPp5-jek",
    "source": "History Marche",
@@ -1091,26 +1271,6 @@
    "why": "0",
    "durationSec": 2606,
    "duration": "43:26"
-  },
-  {
-   "title": "OH SH*T: Scott Jennings Just DEVASTATED Trump",
-   "url": "https://www.youtube.com/watch?v=KntD60dICSw",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T16:00:23.000Z",
-   "summary": "Luke discusses Scott Jennings' latest take on the 2028 presidential election. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i4.ytimg.com/vi/KntD60dICSw/hqdefault.jpg",
-   "id": "870099983c53",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 586,
-   "duration": "9:46"
   },
   {
    "title": "There's lithium in those English hills.",
@@ -1132,7 +1292,7 @@
    "duration": "17:20"
   },
   {
-   "title": "Volkswagen is in Crisis",
+   "title": "Volkswagen is in Serious Crisis",
    "url": "https://www.youtube.com/watch?v=HogW-SBsYE4",
    "source": "ColdFusion",
    "feedId": "yt-coldfusion",
@@ -1294,26 +1454,6 @@
    "duration": "8:41"
   },
   {
-   "title": "‘Why are we giving Huw Edwards a platform?’ James Hanson calls for documentary to be cancelled",
-   "url": "https://www.youtube.com/watch?v=aYdKQ2uYf-o",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-29T16:39:50.000Z",
-   "summary": "Should Channel 4 pull its documentary featuring convicted former BBC newsreader Huw Edwards? The programme has faced criticism from abuse survivors, charities and politicians, with former safeguarding minister Jess Phillips describing the coverage as a “pity party for a…",
-   "thumb": "https://i2.ytimg.com/vi/aYdKQ2uYf-o/hqdefault.jpg",
-   "id": "1bad9022477f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1188,
-   "duration": "19:48"
-  },
-  {
    "title": "10 New 2026 Games We’re NEVER Uninstalling",
    "url": "https://www.youtube.com/watch?v=n80WackVF0A",
    "source": "GameRanx",
@@ -1434,7 +1574,7 @@
    "duration": "10:07"
   },
   {
-   "title": "Why Your Train Is Always Delayed",
+   "title": "Why Billions of Dollars Still Can't Fix Public Transportation",
    "url": "https://www.youtube.com/watch?v=rd2zOa9wZl4",
    "source": "The Hustle",
    "feedId": "yt-the-hustle",
@@ -1514,25 +1654,6 @@
    "why": "0",
    "durationSec": 874,
    "duration": "14:34"
-  },
-  {
-   "title": "ROCKSTAR'S NEXT GAME LEAKED? WITCHER 4 AIMS AT GTA6 & MORE",
-   "url": "https://www.youtube.com/watch?v=k6SGaeTUy5o",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-11-27T19:10:53.000Z",
-   "summary": "Thanks to boot.dev for sponsoring. Click this link https://boot.dev/?promo=GAMERANXBFCM and use my code GAMERANXBFCM to get 45% off your first payment for boot.dev. ~~SOURCES~~ BLACK FRIDAY https://youtu.be/si9AyooZ6y8?si=9_2V7JySzqXoSr6z Rockstar’s next game…",
-   "thumb": "https://i4.ytimg.com/vi/k6SGaeTUy5o/hqdefault.jpg",
-   "id": "5072fee7cb25",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 954,
-   "duration": "15:54"
   },
   {
    "title": "What a Marine Le Pen presidency would mean for Europe",
@@ -1673,25 +1794,6 @@
    "duration": "27:07"
   },
   {
-   "title": "GTA 6: 20 Things We NEVER Expected to Do",
-   "url": "https://www.youtube.com/watch?v=2TX-P0OVzV4",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-11-26T17:37:02.000Z",
-   "summary": "GTA 6 is a massive game world and there's a lot of crazy stuff you can do. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:55 Number 20 2:22 Number 19 3:47 Number 18 5:47 Number 17 6:44 Number 16 8:05 Number 15 8:46 Number 14 10:25 Number…",
-   "thumb": "https://i3.ytimg.com/vi/2TX-P0OVzV4/hqdefault.jpg",
-   "id": "a3372268709f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1643,
-   "duration": "27:23"
-  },
-  {
    "title": "They Can't Read.",
    "url": "https://www.youtube.com/watch?v=yv4oZCtYlBc",
    "source": "Aberrant preach",
@@ -1731,7 +1833,7 @@
    "duration": "9:59"
   },
   {
-   "title": "Der Größte Hack, von dem du noch nie gehört hast",
+   "title": "Der größte Hack, von dem du noch nie gehört hast",
    "url": "https://www.youtube.com/watch?v=1YBf36c77aA",
    "source": "Simplicissimus",
    "feedId": "yt-simplicissimus",
@@ -1907,7 +2009,7 @@
    "duration": "57:15"
   },
   {
-   "title": "The Real Reason NVIDIA’s Board Folded",
+   "title": "Something Strange is Going on With NVIDIA",
    "url": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
    "source": "ColdFusion",
    "feedId": "yt-coldfusion",
@@ -1988,23 +2090,21 @@
    "duration": "8:03"
   },
   {
-   "title": "I Was Wrong.",
-   "url": "https://www.youtube.com/watch?v=vF4VSb78l3k",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
+   "title": "I Don't Know the Real You by Every Place I Cry (Official Music Video) | MP3 [New Dropout Series]",
+   "url": "https://www.youtube.com/watch?v=LD2hzP8CNCE",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
    "type": "video",
    "tags": [
-    "trash"
+    "comedy"
    ],
-   "published": "2026-11-24T19:55:31.000Z",
-   "summary": "We've previously covered the story of Javits Frimpong, a ghanian teen living in NY for about a year who was tragically taken away too soon from this world. But we discussed it in a perhaps rushed way. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH…",
-   "thumb": "https://i3.ytimg.com/vi/vF4VSb78l3k/hqdefault.jpg",
-   "id": "901b554fca5a",
+   "published": "2026-11-24T21:32:00.000Z",
+   "summary": "Here's the official music video for I Don't Know the Real You by Every Place I Cry (Zach Reino, Jess McKenna, Ross Bryant, and Nick Mandernach) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Get ready for MP3- Music Presentation 3! Your new favorite music video…",
+   "thumb": "https://i1.ytimg.com/vi/LD2hzP8CNCE/hqdefault.jpg",
+   "id": "a94a6dd87e66",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 643,
-   "duration": "10:43"
+   "why": "0"
   },
   {
    "title": "Young Spencer Goes to School | Toonout [Animated Shorts]",
@@ -2267,27 +2367,6 @@
    "duration": "37:12"
   },
   {
-   "title": "The New UK-EU Deal Explained",
-   "url": "https://www.youtube.com/watch?v=P78a76ZVuoc",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-21T10:00:31.000Z",
-   "summary": "Take back your privacy - start using Proton Mail for free: https://proton.me/tldr Order the Too Long 2026 Bundle: https://toolong.news/products/too-long-2026-bundle On Friday, Andy Burnham met with the EU representatives to negotiate yet another deal. In this video, we're…",
-   "thumb": "https://i1.ytimg.com/vi/P78a76ZVuoc/hqdefault.jpg",
-   "id": "27b347f2f2f8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 522,
-   "duration": "8:42"
-  },
-  {
    "title": "KT: Behind the Tape (Ep: 794 Chris O'Connor + Tommy Pope)",
    "url": "https://www.youtube.com/watch?v=mZZW-Ol2DyU",
    "source": "Kill Tony",
@@ -2444,25 +2523,6 @@
    "duration": "7:47"
   },
   {
-   "title": "ASMR by Sheepish (Official Music Video) | MP3 [New Dropout Series]",
-   "url": "https://www.youtube.com/watch?v=gH7TCvC5hHw",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-19T18:30:05.000Z",
-   "summary": "Here's the official music video for ASMR by Sheepish (Gianmarco Soresi) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"ASMR\" 🟢Spotify: https://open.spotify.com/track/70Egvod09G3ZNOn9YfoYhj?si=6e724e72bc6e484f 🍎Apple Music:…",
-   "thumb": "https://i4.ytimg.com/vi/gH7TCvC5hHw/hqdefault.jpg",
-   "id": "cb825b081d99",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 181,
-   "duration": "3:01"
-  },
-  {
    "title": "Why AI engineers are scared of self-building artificial intelligence | The Economist",
    "url": "https://www.youtube.com/watch?v=rE-sazAVQVU",
    "source": "The Economist",
@@ -2513,7 +2573,7 @@
     "business"
    ],
    "published": "2026-11-19T16:31:19.000Z",
-   "summary": "Check out Air Dog's air purifiers with reusable, washable filters here: https://airdogusa.com/products/airdog-x8-home-air-purifier-1000-sq-ft?utm_source=ig&utm_medium=influencer&utm_campaign=levi Subscribe!…",
+   "summary": "Check out Airdog's air purifiers with reusable, washable filters here: https://airdogusa.com/products/airdog-x8-home-air-purifier-1000-sq-ft?utm_source=ig&utm_medium=influencer&utm_campaign=levi Subscribe!…",
    "thumb": "https://i4.ytimg.com/vi/gZ5FENXQCi8/hqdefault.jpg",
    "id": "cc51d70115c7",
    "score": 0,
@@ -2543,25 +2603,6 @@
    "duration": "8:15"
   },
   {
-   "title": "Fluent in Your Love Language by Boys Who Read (Official Music Video) | MP3 [New Dropout Series]",
-   "url": "https://www.youtube.com/watch?v=74QNqyXUh_c",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-18T18:30:10.000Z",
-   "summary": "Here's the official music video for Fluent in Your Love Language by Boys Who Read (Zach Reino, James Tolbert, Jon Matteson, Angela Giarratana, and Paul Robalino) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"Fluent in Your Love Language\" 🟢Spotify:…",
-   "thumb": "https://i4.ytimg.com/vi/74QNqyXUh_c/hqdefault.jpg",
-   "id": "5e04a8304c30",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 203,
-   "duration": "3:23"
-  },
-  {
    "title": "Driving Lesson in Slow German",
    "url": "https://www.youtube.com/watch?v=svtSFmcX9fo",
    "source": "Easy German",
@@ -2580,108 +2621,7 @@
    "why": "0",
    "durationSec": 1069,
    "duration": "17:49"
-  },
-  {
-   "title": "Why are politicians posting cringe GTA memes?",
-   "url": "https://www.youtube.com/watch?v=ncmx5Pmn-4I",
-   "source": "J.J. McCullough",
-   "feedId": "yt-j-j-mccullough",
-   "type": "video",
-   "tags": [
-    "politics",
-    "culture",
-    "entertainment"
-   ],
-   "published": "2026-11-17T22:46:10.000Z",
-   "summary": "The controversial full story of video games and American politics. Thank you Helix Sleep for sponsoring! Visit https://helixsleep.com/jjmc to take advantage of their Black Friday Sale and save up to 30% off on select mattresses! SUBSCRIBE:…",
-   "thumb": "https://i3.ytimg.com/vi/ncmx5Pmn-4I/hqdefault.jpg",
-   "id": "5706156109d9",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1766,
-   "duration": "29:26"
-  },
-  {
-   "title": "Is Anyone Watching This?",
-   "url": "https://www.youtube.com/watch?v=82l9C6miBq0",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-17T18:00:06.000Z",
-   "summary": "With cable news viewership at an all-time low, our In The Know panelists debate: Is anyone still watching this? Become an Onion member while it's still optional: https://membership.theonion.com/?campaign=701a500001geULHAA2 Powered By Forge Virtual Studios",
-   "thumb": "https://i1.ytimg.com/vi/82l9C6miBq0/hqdefault.jpg",
-   "id": "86b025e265ea",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 221,
-   "duration": "3:41"
-  },
-  {
-   "title": "Something Strange Is Happening In America",
-   "url": "https://www.youtube.com/watch?v=Brh3jhy04TQ",
-   "source": "Economics Explained",
-   "feedId": "yt-economics-explained",
-   "type": "video",
-   "tags": [
-    "finance",
-    "listen"
-   ],
-   "published": "2026-11-17T17:20:41.000Z",
-   "summary": "Get 22% off Plaud with code Economics22: https://bit.ly/4AnmjnI | Shopping on Amazon? Here’s your link: https://amzn.to/3X1e6Hw #Plaud 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This video…",
-   "thumb": "https://i3.ytimg.com/vi/Brh3jhy04TQ/hqdefault.jpg",
-   "id": "c299eafb20fd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 5739,
-   "duration": "1:35:39"
-  },
-  {
-   "title": "Der Preis der japanischen Pünktlichkeit",
-   "url": "https://www.youtube.com/watch?v=0bYOsIvRGAs",
-   "source": "Simplicissimus",
-   "feedId": "yt-simplicissimus",
-   "type": "video",
-   "tags": [
-    "german",
-    "education"
-   ],
-   "published": "2026-11-17T16:19:35.000Z",
-   "summary": "Mit den Sprachduschen von Jicki könnt ihr Sprachen ganz nebenbei lernen, ohne viel extra Zeit einzuplanen. Bis zum 30.11.26 bekommst du mit dem Code BLACK50 satte 50% Rabatt auf deine erste Buchung: https://simpli.deals/jicki116 (Werbung) Incogni hilft dir dabei, die Kontrolle…",
-   "thumb": "https://i1.ytimg.com/vi/0bYOsIvRGAs/hqdefault.jpg",
-   "id": "f6e00018ba46",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1694,
-   "duration": "28:14"
-  },
-  {
-   "title": "Why is Anthropic's Business Model So... Strange?",
-   "url": "https://www.youtube.com/watch?v=FhVbxweMaWM",
-   "source": "How Money Works",
-   "feedId": "yt-how-money-works",
-   "type": "video",
-   "tags": [
-    "finance",
-    "business",
-    "listen"
-   ],
-   "published": "2026-11-17T14:09:12.000Z",
-   "summary": "Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/PsGtQbk or code hmw50 for 50% Off Monarch Core tier. ----- Plain Bagel's Analysis of Anthropic S1:…",
-   "thumb": "https://i3.ytimg.com/vi/FhVbxweMaWM/hqdefault.jpg",
-   "id": "51e4364b3be5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1764,
-   "duration": "29:24"
   }
  ],
- "contentHash": "faa4b21c99a2"
+ "contentHash": "3e4d81280a3a"
 }
