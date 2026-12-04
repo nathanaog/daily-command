@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:31:13.124Z",
+ "generated": "2026-12-04T15:00:33.828Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 97,
   "duplicatesMerged": 0,
   "lengthsKnown": 97,
-  "lengthLookups": 25,
+  "lengthLookups": 12,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -628,10 +628,12 @@
    "id": "rd-productmanagement",
    "name": "r/productmanagement",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-tech",
@@ -640,7 +642,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -682,12 +684,10 @@
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
@@ -696,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,253 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Is Labour’s great education shake-up really 'evil'? | Nick Ferrari's big story",
+   "url": "https://www.youtube.com/watch?v=-Rr7qQpmOoY",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T14:00:38.000Z",
+   "summary": "Cheat the week with Nick Ferrari as he runs you through the biggest story from the last five days: Is Labour's great education shake-up really 'evil'? Labour has been accused of 'dumbing down' the curriculum after announcing plans to rebrand 'fail' grades in GCSE exams and…",
+   "thumb": "https://i2.ytimg.com/vi/-Rr7qQpmOoY/hqdefault.jpg",
+   "id": "6396a1053a7f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 621,
+   "duration": "10:21"
+  },
+  {
+   "title": "What. The. ******************",
+   "url": "https://www.youtube.com/watch?v=Qr44jx279QQ",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T14:00:19.000Z",
+   "summary": "Luke and David flashback to one of Trump's wildest press conferences. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i2.ytimg.com/vi/Qr44jx279QQ/hqdefault.jpg",
+   "id": "863780a8753b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 302,
+   "duration": "5:02"
+  },
+  {
+   "title": "Oxford Students Take to the Streets against Race Scientist Nathan Cofnas | On the Ground",
+   "url": "https://www.youtube.com/watch?v=x3hgGhNObnQ",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-04T14:00:03.000Z",
+   "summary": "Oxford University becomes the scene of a furious confrontation as students, activists and anti-fascist protesters gather to oppose a talk by Nathan Cofnas, the self-described race realist whose reporting on the late Cambridge professor Jason Arday sparked a major controversy.…",
+   "thumb": "https://i1.ytimg.com/vi/x3hgGhNObnQ/hqdefault.jpg",
+   "id": "85eba5eec5d1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 773,
+   "duration": "12:53"
+  },
+  {
+   "title": "Deutsche Botschaft bei Drohnenschlag beschädigt – auch in der Nacht erneut Angriffe auf Kiew",
+   "url": "https://www.youtube.com/watch?v=KkuVs5HRaBk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T13:07:47.000Z",
+   "summary": "Russland attackiert Kiew zunehmend am Tag. Expert:innen sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Der Donnerstag war der zweite Tag in Folge, an dem Russland…",
+   "thumb": "https://i4.ytimg.com/vi/KkuVs5HRaBk/hqdefault.jpg",
+   "id": "77024d5e0cca",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 114,
+   "duration": "1:54"
+  },
+  {
+   "title": "Has social media made it impossible to tell what’s true?",
+   "url": "https://www.youtube.com/watch?v=UAjM0lZlpCU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T13:00:29.000Z",
+   "summary": "James O'Brien wants to know how untraceable internet gossip can hijack public discourse. Sir David Jason has hit out at 'nasty and false' social media rumours accusing him of sexual abuse. The Only Fools and Horses star has said he's been subjected to 'trial by internet.' No…",
+   "thumb": "https://i2.ytimg.com/vi/UAjM0lZlpCU/hqdefault.jpg",
+   "id": "53121780f356",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1092,
+   "duration": "18:12"
+  },
+  {
+   "title": "Former RAF base in Essex could house 1,700 asylum seekers",
+   "url": "https://www.youtube.com/watch?v=Whzq4nirNTk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T11:51:58.000Z",
+   "summary": "The Home Office insists that plans to house up to 1,700 people at the site in Braintree, Essex, are \"nationally important and urgent\". Hundreds more asylum seekers could be housed in MDP Wethersfield, which has been housing single male migrants since July 2023. Residents told…",
+   "thumb": "https://i4.ytimg.com/vi/Whzq4nirNTk/hqdefault.jpg",
+   "id": "8559368dc4d7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 505,
+   "duration": "8:25"
+  },
+  {
+   "title": "„Ein Tschernobyl 2.0 hat man nicht“ – Experte über Vorfall in Sarow",
+   "url": "https://www.youtube.com/watch?v=kvVrE2Xfkhg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T11:03:07.000Z",
+   "summary": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht keine Gefahr für Mensch und Umwelt. Heinz Smital ist Greenpeace-Experte für nukleare Sicherheit.…",
+   "thumb": "https://i4.ytimg.com/vi/kvVrE2Xfkhg/hqdefault.jpg",
+   "id": "4802ad731569",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 305,
+   "duration": "5:05"
+  },
+  {
+   "title": "FURIOUS Senators Embarrass Jensen Huang in Nvidia Committee Grilling",
+   "url": "https://www.youtube.com/watch?v=SYoPTplJ2_A",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-04T10:45:46.000Z",
+   "summary": "Nvidia CEO Jensen Huang faces a grilling over the company's business dealings with China, allegations of chip smuggling and his relationship with Donald Trump. In a heated congressional hearing, Huang is challenged over claims that Nvidia chips have been diverted to China…",
+   "thumb": "https://i4.ytimg.com/vi/SYoPTplJ2_A/hqdefault.jpg",
+   "id": "b73a5a063afd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 923,
+   "duration": "15:23"
+  },
+  {
+   "title": "Tote in Atomzentrum: Was über den Brand in Russland bekannt ist",
+   "url": "https://www.youtube.com/watch?v=NGx34KiSeic",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T10:19:46.000Z",
+   "summary": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht nach dem Vorfall im Atomzentrum keine Gefahr für Mensch und Umwelt. Am russischen…",
+   "thumb": "https://i3.ytimg.com/vi/NGx34KiSeic/hqdefault.jpg",
+   "id": "8694e5566d85",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 216,
+   "duration": "3:36"
+  },
+  {
+   "title": "Die Arbeit der Gleisbauer auf der ICE-Strecke Berlin – Hannover | tagesthemen mittendrin",
+   "url": "https://www.youtube.com/watch?v=LasDPxUIaUM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T10:09:43.000Z",
+   "summary": "Es ist eines der größten derzeit laufenden Infrastrukturprojekte Deutschlands. Die Korridor- oder auch Generalsanierung des Bahn-Schienen-Netzes. Bis zum Jahr 2031 sollen Strecke um Strecke, Schiene um Schiene, die wichtigsten Routen erneuert werden – vieles gleichzeitig und…",
+   "thumb": "https://i1.ytimg.com/vi/LasDPxUIaUM/hqdefault.jpg",
+   "id": "d0cf834f2d14",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 204,
+   "duration": "3:24"
+  },
+  {
+   "title": "„Es gibt eine Alternative“: Wahlkrimi um AfD-Sieg in Sachsen-Anhalt",
+   "url": "https://www.youtube.com/watch?v=4fi3r9K3SXU",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T09:42:09.000Z",
+   "summary": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne, dass Sozialministerin Grimm-Benne Ministerpräsidentin wird. Bei Teilen der CDU stößt der Vorschlag auf Ablehnung. Für die Ministerpräsidentenwahl in…",
+   "thumb": "https://i1.ytimg.com/vi/4fi3r9K3SXU/hqdefault.jpg",
+   "id": "a83d977f2b00",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 99,
+   "duration": "1:39"
+  },
+  {
+   "title": "Britain's biggest asylum camp is about to double in size",
+   "url": "https://www.youtube.com/watch?v=Vt6hk3O7jcE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T08:00:08.000Z",
+   "summary": "LBC’s Helen Hoddinott is in Essex to speak to Braintree residents about plans to expand the Wethersfield asylum camp. It's already Britain’s largest asylum accommodation site, and Home Office has applied to increase its capacity from around 920 to 1,700 people... and extend its…",
+   "thumb": "https://i3.ytimg.com/vi/Vt6hk3O7jcE/hqdefault.jpg",
+   "id": "36c854c1865f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 755,
+   "duration": "12:35"
+  },
   {
    "title": "He f***ing lost it",
    "url": "https://www.youtube.com/watch?v=2sFO-g1vHII",
@@ -743,9 +986,9 @@
    "summary": "Luke and David discuss Haley Stevens' disturbing TMZ interview. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i2.ytimg.com/vi/5lyk9ztNb1k/hqdefault.jpg",
    "id": "e082bd4efa29",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1004,
    "duration": "16:44"
   },
@@ -763,9 +1006,9 @@
    "summary": "Luke and David discuss Jensen Huang's Senate hearing. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i4.ytimg.com/vi/s0S5bHseJF8/hqdefault.jpg",
    "id": "db31a654e4b4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1503,
    "duration": "25:03"
   },
@@ -782,32 +1025,11 @@
    "summary": "Rayman Legends Retold (PC, PS5, Xbox Series X/S, Nintendo Switch 2) is a remake/re-release of the classic 2013 platformer. Let's talk.",
    "thumb": "https://i1.ytimg.com/vi/Ps1SxFLp2qM/hqdefault.jpg",
    "id": "bca26d3cd49d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 722,
    "duration": "12:02"
-  },
-  {
-   "title": "tagesthemen 22:15 Uhr, 03.12.2026",
-   "url": "https://www.youtube.com/watch?v=nxQWkENwBeo",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-03T23:08:07.000Z",
-   "summary": "tagesthemen 22:15 Uhr SPD und Grüne schlagen gemeinsame Kandidatin für Ministerpräsidentenwahl in Sachsen-Anhalt vor, Regierung ringt um schnelle Einigung bei der Diskussion um die Rentenreform, Deutsche Reaktionen auf russischen Drohnenangriff nahe der deutschen Botschaft in…",
-   "thumb": "https://i3.ytimg.com/vi/nxQWkENwBeo/hqdefault.jpg",
-   "id": "f8061c8a3eeb",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 2102,
-   "duration": "35:02"
   },
   {
    "title": "Jesse Watters Abruptly ENDS INTERVIEW as Host EXPOSES TRUMP!",
@@ -823,9 +1045,9 @@
    "summary": "Luke and David discuss Adam Friedland's interview with Jesse Watters. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i3.ytimg.com/vi/NTx9GaqPyCc/hqdefault.jpg",
    "id": "242836902e3a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 808,
    "duration": "13:28"
   },
@@ -843,72 +1065,11 @@
    "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 3rd of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
    "thumb": "https://i2.ytimg.com/vi/i5z3m2WeoOU/hqdefault.jpg",
    "id": "61b1f5030162",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 8696,
    "duration": "2:24:56"
-  },
-  {
-   "title": "Betrug mit KI-Videos: EU erhöht Druck auf Meta",
-   "url": "https://www.youtube.com/watch?v=oBroC6mNY_Y",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-03T21:58:47.000Z",
-   "summary": "Fake-Videos, die sich auf Tik Tok und Co. millionenfach verbreiten. Laut Digital Services Act, kurz DSA, müssten die Social-Media-Plattformen die Verbreitung solcher Fakes unterbinden. Das tun sie aber nicht effektiv genug, sagt die EU-Kommission und droht jetzt mit Strafen.…",
-   "thumb": "https://i4.ytimg.com/vi/oBroC6mNY_Y/hqdefault.jpg",
-   "id": "221d61e19ff5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 100,
-   "duration": "1:40"
-  },
-  {
-   "title": "Andrew Marr reacts as Jensen Huang 'skewered' by US Senate",
-   "url": "https://www.youtube.com/watch?v=UNWjEqzeNew",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T21:00:21.000Z",
-   "summary": "Nvidia CEO Jensen Huang has told Congress that his affair with a suspected Chinese spy brought \"turmoil\" to the company. The boss appeared before Congress in Washington to answer questions about his relationship with Alice Huang and the company’s links to China. The public…",
-   "thumb": "https://i2.ytimg.com/vi/UNWjEqzeNew/hqdefault.jpg",
-   "id": "7b87531398b8",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 576,
-   "duration": "9:36"
-  },
-  {
-   "title": "'Nasty and false': Sir David Jason hits out at sexual abuse rumours",
-   "url": "https://www.youtube.com/watch?v=TUxXaogbm0E",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T20:00:38.000Z",
-   "summary": "Sir David Jason has blasted \"nasty and false\" social media rumours accusing him of sexual abuse. The Only Fools and Horses star, 86, has broken his silence, confirming that he was the entertainer referred to in reports about a household name preparing to speak out after what…",
-   "thumb": "https://i1.ytimg.com/vi/TUxXaogbm0E/hqdefault.jpg",
-   "id": "d16ec23ee0ec",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 345,
-   "duration": "5:45"
   },
   {
    "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
@@ -923,32 +1084,11 @@
    "summary": "Become an Onion member while it's still optional: https://onionmembership.com/sports",
    "thumb": "https://i2.ytimg.com/vi/Yv5SAWrIxWQ/hqdefault.jpg",
    "id": "b76c818ca147",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 31,
    "duration": "0:31"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 03.12.2026",
-   "url": "https://www.youtube.com/watch?v=6Y_le7lUsR8",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-03T19:52:50.000Z",
-   "summary": "tagesschau 20:00 Uhr Russischer Drohnenangriff nahe der Deutschen Botschaft in Kiew sorgt für Spannungen, Bundesgesundheitsminister Linnemann plant in dringenden Fällen eine Sieben-Tage-Garantie bei Facharztterminen, Bundesverwaltungsgericht in Leipzig bestätigt Nachweispflicht…",
-   "thumb": "https://i3.ytimg.com/vi/6Y_le7lUsR8/hqdefault.jpg",
-   "id": "df8515860fbd",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 949,
-   "duration": "15:49"
   },
   {
    "title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist",
@@ -964,31 +1104,11 @@
    "summary": "Bill Gates warns that AI-powered bioterrorism could kill tens of thousands, and that cyber attacks on hospitals, power and water suppliers will happen “at a level never seen before”. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Gates, the co-founder of…",
    "thumb": "https://i3.ytimg.com/vi/6Qyp2vygWo4/hqdefault.jpg",
    "id": "ec2e02e92bdb",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 538,
    "duration": "8:58"
-  },
-  {
-   "title": "'We're in a dire place': Ex-Google chief sends a stark AI warning",
-   "url": "https://www.youtube.com/watch?v=ufOThMImoB4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T19:06:38.000Z",
-   "summary": "Andrew Marr is joined by former Google chief Mo Gadwat as US tech giants call for tighter security against AI threats. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement on Thursday urging organisations to adopt new encryption…",
-   "thumb": "https://i2.ytimg.com/vi/ufOThMImoB4/hqdefault.jpg",
-   "id": "b4dc17849812",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 796,
-   "duration": "13:16"
   },
   {
    "title": "I Deducted That by Jame-E (Official Music Video) | MP3 [New Dropout Series]",
@@ -1003,9 +1123,9 @@
    "summary": "Here's the official music video for I Deducted That by Jame-E (Demi Adejuyigbe) Content Warning: Photosensitive Epilepsy Warning (Flashing) - [2:47-2:58] Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"I Deducted That\" 🟢Spotify:…",
    "thumb": "https://i1.ytimg.com/vi/pNHX2KNq2BE/hqdefault.jpg",
    "id": "267ce7ecbe03",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 249,
    "duration": "4:09"
   },
@@ -1023,53 +1143,11 @@
    "summary": "Cynthia Wong and John David Harmon enter the Tank seeking $250,000 for 5% of Life Raft Treats, the company behind the viral Not Fried Chicken ice cream From Season 16, Episode 2 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now:…",
    "thumb": "https://i3.ytimg.com/vi/fJWhVLWCRwI/hqdefault.jpg",
    "id": "48e7a91455fd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 523,
    "duration": "8:43"
-  },
-  {
-   "title": "20 ÖRR-Kritiker gegen SWR-Intendant Kai Gniffke I Hart aber fair 360",
-   "url": "https://www.youtube.com/watch?v=62i8IYcIBM4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-03T17:00:00.000Z",
-   "summary": "Zu teuer? Einseitig? Unreformierbar? Die Kritik am öffentlich-rechtlichen Rundfunk ist groß und vielfältig. In einer neuen Folge von Hart aber fair 360 stellt sich Kai Gniffke, ehemaliger Chef der Tagesschau und heutiger Intendant des SWR, bei Louis Klamroth 20 Menschen, die…",
-   "thumb": "https://i3.ytimg.com/vi/62i8IYcIBM4/hqdefault.jpg",
-   "id": "ba42e09dcb9e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 3611,
-   "duration": "1:00:11"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 03.12.2026",
-   "url": "https://www.youtube.com/watch?v=PtQqPrpc9kA",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-03T16:59:47.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Angriff auf Botschaft: Deutschland reagiert, Ukraine: Russland greift weiter an, Facharzt: Termin in sieben Tagen, Aktionstag: Menschen mit Behinderung, Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um…",
-   "thumb": "https://i1.ytimg.com/vi/PtQqPrpc9kA/hqdefault.jpg",
-   "id": "69343622deaa",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 487,
-   "duration": "8:07"
   },
   {
    "title": "WATCH: Nvidia Boss Jensen Huang Testifies on China Spy Scandal",
@@ -1084,9 +1162,9 @@
    "summary": "Nvidia CEO Jensen Huang faces questions from US lawmakers over the company's relationship with China, the export of advanced AI chips and allegations that restricted technology could have been diverted to Chinese buyers. In his opening statement, Huang insists that Nvidia is…",
    "thumb": "https://i2.ytimg.com/vi/5-05TjUGq3w/hqdefault.jpg",
    "id": "8f1255dc5697",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 488,
    "duration": "8:08"
   },
@@ -1112,26 +1190,6 @@
    "duration": "15:05"
   },
   {
-   "title": "OMG: Scott Jennings VISIBLY NERVOUS as Kaitlan Collins EXPOSES BOMBSHELL!",
-   "url": "https://www.youtube.com/watch?v=k_dM4kd5qHQ",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T16:00:10.000Z",
-   "summary": "Luke and David discuss Scott Jennings' latest appearance on CNN. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i4.ytimg.com/vi/k_dM4kd5qHQ/hqdefault.jpg",
-   "id": "af93590c6a8e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 603,
-   "duration": "10:03"
-  },
-  {
    "title": "Why Is Niagara Falls, CA So Much Nicer Than Niagara Falls, USA?",
    "url": "https://www.youtube.com/watch?v=mbrcqU1mkqs",
    "source": "Half as Interesting",
@@ -1150,26 +1208,6 @@
    "why": "0",
    "durationSec": 428,
    "duration": "7:08"
-  },
-  {
-   "title": "Harry and Meghan denied extra police protection",
-   "url": "https://www.youtube.com/watch?v=CucQrWg2sys",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T15:30:03.000Z",
-   "summary": "The Duke and Duchess of Sussex have been denied extra police protection despite their return to the UK, reports claim. The royals will not receive additional publicly funded security after a decision that their current protection is proportionate to their needs. LBC callers…",
-   "thumb": "https://i4.ytimg.com/vi/CucQrWg2sys/hqdefault.jpg",
-   "id": "c54b7fb6abe8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1092,
-   "duration": "18:12"
   },
   {
    "title": "Black Friday was a NIGHTMARE",
@@ -1464,7 +1502,7 @@
    "duration": "14:13"
   },
   {
-   "title": "Der genialste Polizeitrick der Darknet Geschichte",
+   "title": "Der genialste Polizeitrick der Darknet-Geschichte",
    "url": "https://www.youtube.com/watch?v=4Pb4fk6oWrE",
    "source": "Simplicissimus",
    "feedId": "yt-simplicissimus",
@@ -1581,25 +1619,6 @@
    "why": "0",
    "durationSec": 629,
    "duration": "10:29"
-  },
-  {
-   "title": "WATCH: Andy Burnham issues Serious AI Warning at Liaison Committe",
-   "url": "https://www.youtube.com/watch?v=C7t0V_9xsC8",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-30T17:31:14.000Z",
-   "summary": "Andy Burnham has issued a stark warning about the future of artificial intelligence, saying the technology is approaching a tipping point where it could cause significant harm if governments fail to act. Speaking at the Liaison Committee, the Prime Minister revealed that he had…",
-   "thumb": "https://i4.ytimg.com/vi/C7t0V_9xsC8/hqdefault.jpg",
-   "id": "ea5014bd516d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1194,
-   "duration": "19:54"
   },
   {
    "title": "9 STRAP Gets All Four Sharks on Board | Shark Tank US | Shark Tank Global",
@@ -2064,25 +2083,6 @@
    "why": "0",
    "durationSec": 3884,
    "duration": "1:04:44"
-  },
-  {
-   "title": "Save the NHS from Palantir | Martin Wrigley interview",
-   "url": "https://www.youtube.com/watch?v=YK1FJ9-asBA",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-27T13:00:12.000Z",
-   "summary": "Is Palantir failing to deliver on its promises to the NHS and police, and why is the UK government so determined to keep using the controversial American tech company? Martin Wrigley, Lib Dem MP and a long-standing campaigner against Palantir, joins PoliticsJOE to examine the…",
-   "thumb": "https://i2.ytimg.com/vi/YK1FJ9-asBA/hqdefault.jpg",
-   "id": "212718462bcd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1597,
-   "duration": "26:37"
   },
   {
    "title": "Why Net Migration has Plummeted",
@@ -2644,5 +2644,5 @@
    "duration": "15:37"
   }
  ],
- "contentHash": "b5b5620819cd"
+ "contentHash": "2c8adcdec1a8"
 }
