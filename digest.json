@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:00:33.828Z",
+ "generated": "2026-12-04T22:35:16.909Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 97,
   "duplicatesMerged": 0,
   "lengthsKnown": 97,
-  "lengthLookups": 12,
+  "lengthLookups": 15,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -330,7 +330,7 @@
    "name": "The NK guys",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UCTi5i5m-Xm-o7sALcVKiKjg",
     "title": "The NK Guys",
@@ -382,7 +382,7 @@
    "name": "The Onion",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
@@ -473,7 +473,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -590,7 +590,7 @@
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
@@ -628,12 +628,10 @@
    "id": "rd-productmanagement",
    "name": "r/productmanagement",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
@@ -642,7 +640,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +709,307 @@
   }
  ],
  "items": [
+  {
+   "title": "GTA 6 LIBERTY CITY DLC DISCOVERED? ROCKSTAR FOUNDER'S NEW GAME & MORE",
+   "url": "https://www.youtube.com/watch?v=ihUDSyaR5PA",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-04T21:59:57.000Z",
+   "summary": "Go to https://buyraycon.com/gameranxCLIP to get up to 50% off! Thanks to Raycon for sponsoring! ~~SOURCES~~ Rockstar Liberty City? https://x.com/Speclizer_/status/2128613848026620187?a=1QxwwLba9Brxlr6lSpk&s=20\\…",
+   "thumb": "https://i2.ytimg.com/vi/ihUDSyaR5PA/hqdefault.jpg",
+   "id": "b789b4f434f6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1007,
+   "duration": "16:47"
+  },
+  {
+   "title": "tagesthemen 21:45 Uhr, 04.12.2026",
+   "url": "https://www.youtube.com/watch?v=zB5n87vGKv0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T21:49:52.000Z",
+   "summary": "tagesthemen 21:45 Uhr Laut russischen Angaben fünf Tote bei Unfall in Atomforschungszentrum, Symbolische Einweihung von Gleichstromleitung \"Ultranet\", Reportage zur Lage in Venezuela, Weitere Meldungen im Überblick, Autor Wladimir Kaminer liest in einem Landgasthof in Gülpe,…",
+   "thumb": "https://i3.ytimg.com/vi/zB5n87vGKv0/hqdefault.jpg",
+   "id": "52fd49d996bd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1218,
+   "duration": "20:18"
+  },
+  {
+   "title": "The sewers of social media are boiling brains to oblivion | James O'Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=zhwZztFLEzQ",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T20:16:10.000Z",
+   "summary": "How do you respond when rumours about you spread online? After Sir David Jason spoke publicly about what he described as an internet smear campaign, James asks whether addressing the claims helps put them to rest or brings them to a wider audience. Callers discuss the damage…",
+   "thumb": "https://i3.ytimg.com/vi/zhwZztFLEzQ/hqdefault.jpg",
+   "id": "6282edeba381",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 8753,
+   "duration": "2:25:53"
+  },
+  {
+   "title": "Manager Of The Year",
+   "url": "https://www.youtube.com/watch?v=3MykrcWxIJ4",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-04T20:03:43.000Z",
+   "summary": "Rude customer expects a replacement meal when her meal is already gone... ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach Discord:…",
+   "thumb": "https://i4.ytimg.com/vi/3MykrcWxIJ4/hqdefault.jpg",
+   "id": "f77c6f43659b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 689,
+   "duration": "11:29"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 04.12.2026",
+   "url": "https://www.youtube.com/watch?v=ab4cigSqzac",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T19:50:37.000Z",
+   "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:21 Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen 4:15 Grüne stecken auf Bundesparteitag zukünftigen Kurs ab 6:09 Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform 6:40…",
+   "thumb": "https://i2.ytimg.com/vi/ab4cigSqzac/hqdefault.jpg",
+   "id": "776d0bd7229c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 948,
+   "duration": "15:48"
+  },
+  {
+   "title": "Chicken Cutlet by Puce ft. Brent Montez (Official Music Video) | MP3 [New Dropout Series]",
+   "url": "https://www.youtube.com/watch?v=F0YHaYWoepc",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-04T18:30:01.000Z",
+   "summary": "Here's the official music video for Chicken Cutlet by Puce ft. Brent Montez (Katie Marovitch and Gabe Gibbs) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"Chicken Cutlet\" 🟢Spotify: https://open.spotify.com/track/1LLrlda6078zg9iUl35hEI?si=7da917963aa6472d…",
+   "thumb": "https://i3.ytimg.com/vi/F0YHaYWoepc/hqdefault.jpg",
+   "id": "c728382d8b94",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 255,
+   "duration": "4:15"
+  },
+  {
+   "title": "Sanktionen: Härteres Durchgreifen gegen Russlands Schattenflotte",
+   "url": "https://www.youtube.com/watch?v=3wP7vraAxUg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T18:11:01.000Z",
+   "summary": "Trotz der Sanktionen nutzt Russland eine Flotte von schätzungsweise zwischen 600 und 3.000 Schiffen für den Erdöl-Export. Frankreich und Großbritannien wollen nun stärker gegen die russische Schattenflotte vorgehen. In Paris werden dafür auf einer internationalen Konferenz neue…",
+   "thumb": "https://i4.ytimg.com/vi/3wP7vraAxUg/hqdefault.jpg",
+   "id": "a6605b816db7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 299,
+   "duration": "4:59"
+  },
+  {
+   "title": "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)",
+   "url": "https://www.youtube.com/watch?v=su7u4Ign1H8",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-04T17:00:30.000Z",
+   "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee - no fees unless you win! Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
+   "thumb": "https://i4.ytimg.com/vi/su7u4Ign1H8/hqdefault.jpg",
+   "id": "9472b65a1078",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 3857,
+   "duration": "1:04:17"
+  },
+  {
+   "title": "Partei-Chef Luigi Pantisano gegen 20 Linken-Kritiker I Hart aber fair 360",
+   "url": "https://www.youtube.com/watch?v=jzcEqRIz3Ak",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T17:00:13.000Z",
+   "summary": "Ist die Linke zu extrem? Der Linken-Chef Luigi Pantisano stellt sich in einer neuen Folge \"hart aber fair 360\" bei Louis Klamroth 20 Menschen, die mit seiner Politik und der Linken nichts anfangen können. Kapitel: 00:00:00 Einstieg 00:00:49 Meltem Seker 00:03:48 Tim Vollert…",
+   "thumb": "https://i3.ytimg.com/vi/jzcEqRIz3Ak/hqdefault.jpg",
+   "id": "714a70d5c8f4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2695,
+   "duration": "44:55"
+  },
+  {
+   "title": "Winter Products To Keep You Warm | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=RJFYQTE_1sg",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-04T16:59:50.000Z",
+   "summary": "From clever cold-weather clothing to innovative ways of staying cozy, these entrepreneurs bring the Sharks products designed to make surviving winter a whole lot easier. But will the Sharks warm up to these ideas and see an investment opportunity? 00:00 - The Comfy 10:35 -…",
+   "thumb": "https://i3.ytimg.com/vi/RJFYQTE_1sg/hqdefault.jpg",
+   "id": "2428bcc7485c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 3640,
+   "duration": "1:00:40"
+  },
+  {
+   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 04.12.2026",
+   "url": "https://www.youtube.com/watch?v=p3DaU4AqJmw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-04T16:54:12.000Z",
+   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Russland: Unfall in Atomanlage, Nvidia-Chef Huang: Befragung im Parlament, Die Grünen: Parteitag in Berlin, Chanukka: Größter Leuchter in Europa, Das Wetter https://www.tagesschau.de",
+   "thumb": "https://i1.ytimg.com/vi/p3DaU4AqJmw/hqdefault.jpg",
+   "id": "b0512e27fe56",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 411,
+   "duration": "6:51"
+  },
+  {
+   "title": "‘Keep your nose out of Britain’s business, Trump’",
+   "url": "https://www.youtube.com/watch?v=0QgOmZzKtwA",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T16:37:10.000Z",
+   "summary": "The US State Department has said it is “concerned” by reported plans to change the BBC licence fee, which could require people who only use streaming services to pay it. Under the plans, viewers who use Netflix but do not watch BBC programmes could be required to pay the TV…",
+   "thumb": "https://i1.ytimg.com/vi/0QgOmZzKtwA/hqdefault.jpg",
+   "id": "c9af98aedc53",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1570,
+   "duration": "26:10"
+  },
+  {
+   "title": "Inside the Cult of Casey’s Pizza | Cult Country",
+   "url": "https://www.youtube.com/watch?v=tiLi_7tT4MA",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
+   "type": "video",
+   "tags": [
+    "business"
+   ],
+   "published": "2026-12-04T16:00:28.000Z",
+   "summary": "Casey's started in a three-bay garage in Boone, Iowa, and now sells more pizza than almost anyone in America. It has nearly 3,000 stores, a spot in the S&P 500, and a reputation that has people in the Midwest flocking to a gas station every morning for breakfast pizza. *Find…",
+   "thumb": "https://i1.ytimg.com/vi/tiLi_7tT4MA/hqdefault.jpg",
+   "id": "87385a2b1e41",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 734,
+   "duration": "12:14"
+  },
+  {
+   "title": "Japan's $63 Billion Plan to Hide Inflation",
+   "url": "https://www.youtube.com/watch?v=T0RtxzsT9j8",
+   "source": "Economics Explained",
+   "feedId": "yt-economics-explained",
+   "type": "video",
+   "tags": [
+    "finance",
+    "listen"
+   ],
+   "published": "2026-12-04T15:22:48.000Z",
+   "summary": "Use Code EE5 To get 75% off Merlin AI- https://www.getmerlin.in/pricing?ref=m2y2mtc&coupon=EE5&tm_economics+explained=EE5 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This video was made…",
+   "thumb": "https://i1.ytimg.com/vi/T0RtxzsT9j8/hqdefault.jpg",
+   "id": "63626d0d848d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 981,
+   "duration": "16:21"
+  },
+  {
+   "title": "Hunting down the dealers flooding Liverpool with drugs",
+   "url": "https://www.youtube.com/watch?v=LgrEtmJsmgw",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T15:00:27.000Z",
+   "summary": "As the sun comes up in the Anfield area of Liverpool, a convoy of unmarked cars pull up outside a residential block, a team of undercover police officers run inside, and the reinforced front door of a first-floor flat is removed from its hinges with unwavering force by an…",
+   "thumb": "https://i1.ytimg.com/vi/LgrEtmJsmgw/hqdefault.jpg",
+   "id": "fcb3d9cabdea",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1290,
+   "duration": "21:30"
+  },
   {
    "title": "Is Labour’s great education shake-up really 'evil'? | Nick Ferrari's big story",
    "url": "https://www.youtube.com/watch?v=-Rr7qQpmOoY",
@@ -769,28 +1070,7 @@
    "duration": "12:53"
   },
   {
-   "title": "Deutsche Botschaft bei Drohnenschlag beschädigt – auch in der Nacht erneut Angriffe auf Kiew",
-   "url": "https://www.youtube.com/watch?v=KkuVs5HRaBk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-04T13:07:47.000Z",
-   "summary": "Russland attackiert Kiew zunehmend am Tag. Expert:innen sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Der Donnerstag war der zweite Tag in Folge, an dem Russland…",
-   "thumb": "https://i4.ytimg.com/vi/KkuVs5HRaBk/hqdefault.jpg",
-   "id": "77024d5e0cca",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 114,
-   "duration": "1:54"
-  },
-  {
-   "title": "Has social media made it impossible to tell what’s true?",
+   "title": "Has David Jason made it better or worse by addressing online rumours?",
    "url": "https://www.youtube.com/watch?v=UAjM0lZlpCU",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -808,47 +1088,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1092,
    "duration": "18:12"
-  },
-  {
-   "title": "Former RAF base in Essex could house 1,700 asylum seekers",
-   "url": "https://www.youtube.com/watch?v=Whzq4nirNTk",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-04T11:51:58.000Z",
-   "summary": "The Home Office insists that plans to house up to 1,700 people at the site in Braintree, Essex, are \"nationally important and urgent\". Hundreds more asylum seekers could be housed in MDP Wethersfield, which has been housing single male migrants since July 2023. Residents told…",
-   "thumb": "https://i4.ytimg.com/vi/Whzq4nirNTk/hqdefault.jpg",
-   "id": "8559368dc4d7",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 505,
-   "duration": "8:25"
-  },
-  {
-   "title": "„Ein Tschernobyl 2.0 hat man nicht“ – Experte über Vorfall in Sarow",
-   "url": "https://www.youtube.com/watch?v=kvVrE2Xfkhg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-04T11:03:07.000Z",
-   "summary": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht keine Gefahr für Mensch und Umwelt. Heinz Smital ist Greenpeace-Experte für nukleare Sicherheit.…",
-   "thumb": "https://i4.ytimg.com/vi/kvVrE2Xfkhg/hqdefault.jpg",
-   "id": "4802ad731569",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 305,
-   "duration": "5:05"
   },
   {
    "title": "FURIOUS Senators Embarrass Jensen Huang in Nvidia Committee Grilling",
@@ -870,89 +1109,6 @@
    "duration": "15:23"
   },
   {
-   "title": "Tote in Atomzentrum: Was über den Brand in Russland bekannt ist",
-   "url": "https://www.youtube.com/watch?v=NGx34KiSeic",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-04T10:19:46.000Z",
-   "summary": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht nach dem Vorfall im Atomzentrum keine Gefahr für Mensch und Umwelt. Am russischen…",
-   "thumb": "https://i3.ytimg.com/vi/NGx34KiSeic/hqdefault.jpg",
-   "id": "8694e5566d85",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 216,
-   "duration": "3:36"
-  },
-  {
-   "title": "Die Arbeit der Gleisbauer auf der ICE-Strecke Berlin – Hannover | tagesthemen mittendrin",
-   "url": "https://www.youtube.com/watch?v=LasDPxUIaUM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-04T10:09:43.000Z",
-   "summary": "Es ist eines der größten derzeit laufenden Infrastrukturprojekte Deutschlands. Die Korridor- oder auch Generalsanierung des Bahn-Schienen-Netzes. Bis zum Jahr 2031 sollen Strecke um Strecke, Schiene um Schiene, die wichtigsten Routen erneuert werden – vieles gleichzeitig und…",
-   "thumb": "https://i1.ytimg.com/vi/LasDPxUIaUM/hqdefault.jpg",
-   "id": "d0cf834f2d14",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 204,
-   "duration": "3:24"
-  },
-  {
-   "title": "„Es gibt eine Alternative“: Wahlkrimi um AfD-Sieg in Sachsen-Anhalt",
-   "url": "https://www.youtube.com/watch?v=4fi3r9K3SXU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-04T09:42:09.000Z",
-   "summary": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne, dass Sozialministerin Grimm-Benne Ministerpräsidentin wird. Bei Teilen der CDU stößt der Vorschlag auf Ablehnung. Für die Ministerpräsidentenwahl in…",
-   "thumb": "https://i1.ytimg.com/vi/4fi3r9K3SXU/hqdefault.jpg",
-   "id": "a83d977f2b00",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 99,
-   "duration": "1:39"
-  },
-  {
-   "title": "Britain's biggest asylum camp is about to double in size",
-   "url": "https://www.youtube.com/watch?v=Vt6hk3O7jcE",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-04T08:00:08.000Z",
-   "summary": "LBC’s Helen Hoddinott is in Essex to speak to Braintree residents about plans to expand the Wethersfield asylum camp. It's already Britain’s largest asylum accommodation site, and Home Office has applied to increase its capacity from around 920 to 1,700 people... and extend its…",
-   "thumb": "https://i3.ytimg.com/vi/Vt6hk3O7jcE/hqdefault.jpg",
-   "id": "36c854c1865f",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 755,
-   "duration": "12:35"
-  },
-  {
    "title": "He f***ing lost it",
    "url": "https://www.youtube.com/watch?v=2sFO-g1vHII",
    "source": "Luke Beasley",
@@ -966,9 +1122,9 @@
    "summary": "Luke and David discuss a wild Alex Jones story. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i3.ytimg.com/vi/2sFO-g1vHII/hqdefault.jpg",
    "id": "710208c400bf",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 862,
    "duration": "14:22"
   },
@@ -1050,26 +1206,6 @@
    "why": "0",
    "durationSec": 808,
    "duration": "13:28"
-  },
-  {
-   "title": "Does Prince Harry not deserve armed police protection? | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=i5z3m2WeoOU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T22:00:08.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 3rd of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
-   "thumb": "https://i2.ytimg.com/vi/i5z3m2WeoOU/hqdefault.jpg",
-   "id": "61b1f5030162",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 8696,
-   "duration": "2:24:56"
   },
   {
    "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
@@ -1345,7 +1481,7 @@
    "duration": "10:11"
   },
   {
-   "title": "Learn German With Us in Stuttgart",
+   "title": "Stuttgart in Slow German: Explore the City With Us!",
    "url": "https://www.youtube.com/watch?v=0wMd6GlTlbE",
    "source": "Easy German",
    "feedId": "yt-easy-german",
@@ -1583,25 +1719,6 @@
    "duration": "2:26:12"
   },
   {
-   "title": "GTA 6: Top 20 Secrets & Easter Eggs",
-   "url": "https://www.youtube.com/watch?v=Qcs8zj9NPlA",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-11-30T18:45:08.000Z",
-   "summary": "Grand Theft Auto 6 (PS5, Xbox Series X/S) is filled with tons of weird Easter Eggs, secrets, and hidden sequences. Here are the best. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:38 Number 20 4:00 Number 19 4:56 Number 18 6:17 Number 17…",
-   "thumb": "https://i2.ytimg.com/vi/Qcs8zj9NPlA/hqdefault.jpg",
-   "id": "d491aff0cc6d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1731,
-   "duration": "28:51"
-  },
-  {
    "title": "Mad At School For Not Raising Her Kids",
    "url": "https://www.youtube.com/watch?v=BegSF7aOW6k",
    "source": "Aberrant preach",
@@ -1741,25 +1858,6 @@
    "why": "0",
    "durationSec": 514,
    "duration": "8:34"
-  },
-  {
-   "title": "OF Model vs 20-Anti OF Activists",
-   "url": "https://www.youtube.com/watch?v=DZ6sPzuFuWA",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-11-29T21:17:43.000Z",
-   "summary": "Jubilee did another OF model vs anti-OF advocates and this was an actual intersting debate to watch. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas…",
-   "thumb": "https://i1.ytimg.com/vi/DZ6sPzuFuWA/hqdefault.jpg",
-   "id": "3a957389c630",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1637,
-   "duration": "27:17"
   },
   {
    "title": "We Visited Germany's Bicycle Capital",
@@ -2046,26 +2144,6 @@
    "duration": "1:13:23"
   },
   {
-   "title": "Thanksgiving Products That Really Roast Our Turkeys | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=8Z0GRAr2RT4",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-11-27T16:59:47.000Z",
-   "summary": "From clever kitchen inventions to products designed to make holiday cooking easier, these entrepreneurs bring their unique ideas into the Tank! 00:00 - The Mighty Carver 07:15 - Wine Balloon 17:29 - The Smart Baker 25:32 - Frywall 32:59 - Cup Board Pro 41:37 - Turbo Trusser…",
-   "thumb": "https://i1.ytimg.com/vi/8Z0GRAr2RT4/hqdefault.jpg",
-   "id": "1acf54cf077e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 4136,
-   "duration": "1:08:56"
-  },
-  {
    "title": "Why North Korean Tank Commanders Love US Military Food (Marathon)",
    "url": "https://www.youtube.com/watch?v=XnSVTDfTA_0",
    "source": "The NK guys",
@@ -2325,25 +2403,6 @@
    "duration": "8:03"
   },
   {
-   "title": "Young Spencer Goes to School | Toonout [Animated Shorts]",
-   "url": "https://www.youtube.com/watch?v=OUr6EyIQXok",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-24T18:30:17.000Z",
-   "summary": "A day in the life of everyone's favorite demon from Very Important People. He's just a baby! To watch more episode of Toonout and other animated series, sign up for Dropout: https://www.dropout.tv/plans Welcome to the Dropout channel! You can support us by signing up for…",
-   "thumb": "https://i4.ytimg.com/vi/OUr6EyIQXok/hqdefault.jpg",
-   "id": "c5725c18ea64",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 206,
-   "duration": "3:26"
-  },
-  {
    "title": "Are Men Consuming Too Much Porn At Full Volume On The Bus?",
    "url": "https://www.youtube.com/watch?v=r4sw06_o12Y",
    "source": "The Onion",
@@ -2484,26 +2543,6 @@
    "duration": "14:57"
   },
   {
-   "title": "1 Conservative Trans Woman vs 20 Trans Activists (ft. Blaire White) | Surrounded",
-   "url": "https://www.youtube.com/watch?v=fcVVJxv4M00",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-11-22T17:00:10.000Z",
-   "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee — no fees unless you win! Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
-   "thumb": "https://i3.ytimg.com/vi/fcVVJxv4M00/hqdefault.jpg",
-   "id": "45349f342691",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 6308,
-   "duration": "1:45:08"
-  },
-  {
    "title": "Why “everyone becoming a builder” isn't working",
    "url": "https://www.youtube.com/watch?v=hRtmV1mCBSE",
    "source": "Lenny's Podcast",
@@ -2604,45 +2643,7 @@
    "why": "0",
    "durationSec": 3088,
    "duration": "51:28"
-  },
-  {
-   "title": "Free Wrapping Paper, Courtesy Of The Onion",
-   "url": "https://www.youtube.com/watch?v=KgYjnv7V3r4",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-20T19:40:36.000Z",
-   "summary": "Subscribe to The Onion by December 7 and receive free wrapping paper with your first issue. membership.theonion.com",
-   "thumb": "https://i4.ytimg.com/vi/KgYjnv7V3r4/hqdefault.jpg",
-   "id": "4e1fd74f7731",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 21,
-   "duration": "0:21"
-  },
-  {
-   "title": "North Korean Tank Commanders React to USA vs North Korea Military Comparison",
-   "url": "https://www.youtube.com/watch?v=Vzq8FHBne1E",
-   "source": "The NK guys",
-   "feedId": "yt-the-nk-guys",
-   "type": "video",
-   "tags": [
-    "culture"
-   ],
-   "published": "2026-11-20T15:00:38.000Z",
-   "summary": "ex-North Korean Tank Commander Kwon Hyo-jin & ex-North Korean Tank Commander Jung Min-Woo eact to USA vs North Korea Military Comparison 00:00 Intro 00:30 Aircraft carriers 01:01 Submarines 01:40 Navy fleet 02:15 Fighter aircrafts 03:56 Towed artillery 04:35 Helicopters 05:28…",
-   "thumb": "https://i3.ytimg.com/vi/Vzq8FHBne1E/hqdefault.jpg",
-   "id": "483b57dd5b3c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 937,
-   "duration": "15:37"
   }
  ],
- "contentHash": "2c8adcdec1a8"
+ "contentHash": "757b8abc6893"
 }
