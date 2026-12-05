@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:35:16.909Z",
+ "generated": "2026-12-05T07:59:52.455Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 97,
   "duplicatesMerged": 0,
   "lengthsKnown": 97,
-  "lengthLookups": 15,
+  "lengthLookups": 2,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,7 +685,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
@@ -696,19 +694,62 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
    "name": "r/unitedkingdom",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   }
  ],
  "items": [
+  {
+   "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
+   "url": "https://www.youtube.com/watch?v=cOulf_VvffI",
+   "source": "Kill Tony",
+   "feedId": "yt-kill-tony",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "standup",
+    "listen"
+   ],
+   "published": "2026-12-05T02:00:07.000Z",
+   "summary": "An exclusive, behind-the-scenes look from KT Episode 796 KT guest Kelly (Adam Ray) + Mike Feeney + Tim Butterly Adam Ray, Mike Feeney, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe…",
+   "thumb": "https://i4.ytimg.com/vi/cOulf_VvffI/hqdefault.jpg",
+   "id": "510c4382c606",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2780,
+   "duration": "46:20"
+  },
+  {
+   "title": "OMG: Fox Host Realizes ON AIR Trump F***ED IT ALL UP!",
+   "url": "https://www.youtube.com/watch?v=lH2RBWWd8V4",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-04T23:45:32.000Z",
+   "summary": "Luke and David discuss Fox News admitting it all. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i1.ytimg.com/vi/lH2RBWWd8V4/hqdefault.jpg",
+   "id": "156fa7eb0bf3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 487,
+   "duration": "8:07"
+  },
   {
    "title": "GTA 6 LIBERTY CITY DLC DISCOVERED? ROCKSTAR FOUNDER'S NEW GAME & MORE",
    "url": "https://www.youtube.com/watch?v=ihUDSyaR5PA",
@@ -800,12 +841,12 @@
     "listen"
    ],
    "published": "2026-12-04T19:50:37.000Z",
-   "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:21 Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen 4:15 Grüne stecken auf Bundesparteitag zukünftigen Kurs ab 6:09 Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform 6:40…",
+   "summary": "tagesschau 20:00 Uhr Schwerer Unfall in Russlands wichtigstem Forschungszentrum für Atomwaffen, Grüne stecken auf Bundesparteitag zukünftigen Kurs ab, Schwarz-rote Koalition einigt sich auf Nachbesserungen bei der Pflegereform, Gleichstromleitung \"Ultranet\" zwischen…",
    "thumb": "https://i2.ytimg.com/vi/ab4cigSqzac/hqdefault.jpg",
    "id": "776d0bd7229c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 948,
    "duration": "15:48"
   },
@@ -822,9 +863,9 @@
    "summary": "Here's the official music video for Chicken Cutlet by Puce ft. Brent Montez (Katie Marovitch and Gabe Gibbs) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"Chicken Cutlet\" 🟢Spotify: https://open.spotify.com/track/1LLrlda6078zg9iUl35hEI?si=7da917963aa6472d…",
    "thumb": "https://i3.ytimg.com/vi/F0YHaYWoepc/hqdefault.jpg",
    "id": "c728382d8b94",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 255,
    "duration": "4:15"
   },
@@ -843,9 +884,9 @@
    "summary": "Trotz der Sanktionen nutzt Russland eine Flotte von schätzungsweise zwischen 600 und 3.000 Schiffen für den Erdöl-Export. Frankreich und Großbritannien wollen nun stärker gegen die russische Schattenflotte vorgehen. In Paris werden dafür auf einer internationalen Konferenz neue…",
    "thumb": "https://i4.ytimg.com/vi/3wP7vraAxUg/hqdefault.jpg",
    "id": "a6605b816db7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 299,
    "duration": "4:59"
   },
@@ -863,9 +904,9 @@
    "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee - no fees unless you win! Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
    "thumb": "https://i4.ytimg.com/vi/su7u4Ign1H8/hqdefault.jpg",
    "id": "9472b65a1078",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3857,
    "duration": "1:04:17"
   },
@@ -884,9 +925,9 @@
    "summary": "Ist die Linke zu extrem? Der Linken-Chef Luigi Pantisano stellt sich in einer neuen Folge \"hart aber fair 360\" bei Louis Klamroth 20 Menschen, die mit seiner Politik und der Linken nichts anfangen können. Kapitel: 00:00:00 Einstieg 00:00:49 Meltem Seker 00:03:48 Tim Vollert…",
    "thumb": "https://i3.ytimg.com/vi/jzcEqRIz3Ak/hqdefault.jpg",
    "id": "714a70d5c8f4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2695,
    "duration": "44:55"
   },
@@ -904,9 +945,9 @@
    "summary": "From clever cold-weather clothing to innovative ways of staying cozy, these entrepreneurs bring the Sharks products designed to make surviving winter a whole lot easier. But will the Sharks warm up to these ideas and see an investment opportunity? 00:00 - The Comfy 10:35 -…",
    "thumb": "https://i3.ytimg.com/vi/RJFYQTE_1sg/hqdefault.jpg",
    "id": "2428bcc7485c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3640,
    "duration": "1:00:40"
   },
@@ -925,9 +966,9 @@
    "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Russland: Unfall in Atomanlage, Nvidia-Chef Huang: Befragung im Parlament, Die Grünen: Parteitag in Berlin, Chanukka: Größter Leuchter in Europa, Das Wetter https://www.tagesschau.de",
    "thumb": "https://i1.ytimg.com/vi/p3DaU4AqJmw/hqdefault.jpg",
    "id": "b0512e27fe56",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 411,
    "duration": "6:51"
   },
@@ -945,9 +986,9 @@
    "summary": "The US State Department has said it is “concerned” by reported plans to change the BBC licence fee, which could require people who only use streaming services to pay it. Under the plans, viewers who use Netflix but do not watch BBC programmes could be required to pay the TV…",
    "thumb": "https://i1.ytimg.com/vi/0QgOmZzKtwA/hqdefault.jpg",
    "id": "c9af98aedc53",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1570,
    "duration": "26:10"
   },
@@ -964,9 +1005,9 @@
    "summary": "Casey's started in a three-bay garage in Boone, Iowa, and now sells more pizza than almost anyone in America. It has nearly 3,000 stores, a spot in the S&P 500, and a reputation that has people in the Midwest flocking to a gas station every morning for breakfast pizza. *Find…",
    "thumb": "https://i1.ytimg.com/vi/tiLi_7tT4MA/hqdefault.jpg",
    "id": "87385a2b1e41",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 734,
    "duration": "12:14"
   },
@@ -984,9 +1025,9 @@
    "summary": "Use Code EE5 To get 75% off Merlin AI- https://www.getmerlin.in/pricing?ref=m2y2mtc&coupon=EE5&tm_economics+explained=EE5 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This video was made…",
    "thumb": "https://i1.ytimg.com/vi/T0RtxzsT9j8/hqdefault.jpg",
    "id": "63626d0d848d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 981,
    "duration": "16:21"
   },
@@ -1004,9 +1045,9 @@
    "summary": "As the sun comes up in the Anfield area of Liverpool, a convoy of unmarked cars pull up outside a residential block, a team of undercover police officers run inside, and the reinforced front door of a first-floor flat is removed from its hinges with unwavering force by an…",
    "thumb": "https://i1.ytimg.com/vi/LgrEtmJsmgw/hqdefault.jpg",
    "id": "fcb3d9cabdea",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1290,
    "duration": "21:30"
   },
@@ -1024,9 +1065,9 @@
    "summary": "Cheat the week with Nick Ferrari as he runs you through the biggest story from the last five days: Is Labour's great education shake-up really 'evil'? Labour has been accused of 'dumbing down' the curriculum after announcing plans to rebrand 'fail' grades in GCSE exams and…",
    "thumb": "https://i2.ytimg.com/vi/-Rr7qQpmOoY/hqdefault.jpg",
    "id": "6396a1053a7f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 621,
    "duration": "10:21"
   },
@@ -1044,9 +1085,9 @@
    "summary": "Luke and David flashback to one of Trump's wildest press conferences. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i2.ytimg.com/vi/Qr44jx279QQ/hqdefault.jpg",
    "id": "863780a8753b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 302,
    "duration": "5:02"
   },
@@ -1063,9 +1104,9 @@
    "summary": "Oxford University becomes the scene of a furious confrontation as students, activists and anti-fascist protesters gather to oppose a talk by Nathan Cofnas, the self-described race realist whose reporting on the late Cambridge professor Jason Arday sparked a major controversy.…",
    "thumb": "https://i1.ytimg.com/vi/x3hgGhNObnQ/hqdefault.jpg",
    "id": "85eba5eec5d1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 773,
    "duration": "12:53"
   },
@@ -1083,9 +1124,9 @@
    "summary": "James O'Brien wants to know how untraceable internet gossip can hijack public discourse. Sir David Jason has hit out at 'nasty and false' social media rumours accusing him of sexual abuse. The Only Fools and Horses star has said he's been subjected to 'trial by internet.' No…",
    "thumb": "https://i2.ytimg.com/vi/UAjM0lZlpCU/hqdefault.jpg",
    "id": "53121780f356",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1092,
    "duration": "18:12"
   },
@@ -1102,9 +1143,9 @@
    "summary": "Nvidia CEO Jensen Huang faces a grilling over the company's business dealings with China, allegations of chip smuggling and his relationship with Donald Trump. In a heated congressional hearing, Huang is challenged over claims that Nvidia chips have been diverted to China…",
    "thumb": "https://i4.ytimg.com/vi/SYoPTplJ2_A/hqdefault.jpg",
    "id": "b73a5a063afd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 923,
    "duration": "15:23"
   },
@@ -1186,26 +1227,6 @@
    "why": "0",
    "durationSec": 722,
    "duration": "12:02"
-  },
-  {
-   "title": "Jesse Watters Abruptly ENDS INTERVIEW as Host EXPOSES TRUMP!",
-   "url": "https://www.youtube.com/watch?v=NTx9GaqPyCc",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-03T22:15:37.000Z",
-   "summary": "Luke and David discuss Adam Friedland's interview with Jesse Watters. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i3.ytimg.com/vi/NTx9GaqPyCc/hqdefault.jpg",
-   "id": "242836902e3a",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 808,
-   "duration": "13:28"
   },
   {
    "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
@@ -2622,28 +2643,7 @@
    "why": "0",
    "durationSec": 2232,
    "duration": "37:12"
-  },
-  {
-   "title": "KT: Behind the Tape (Ep: 794 Chris O'Connor + Tommy Pope)",
-   "url": "https://www.youtube.com/watch?v=mZZW-Ol2DyU",
-   "source": "Kill Tony",
-   "feedId": "yt-kill-tony",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "standup",
-    "listen"
-   ],
-   "published": "2026-11-21T02:00:07.000Z",
-   "summary": "An exclusive, behind-the-scenes look from KT Episode 794 KT guest Chris O'Connor + Tommy Pope Chris O'Connor, Tommy Pope, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica…",
-   "thumb": "https://i2.ytimg.com/vi/mZZW-Ol2DyU/hqdefault.jpg",
-   "id": "710176b63038",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 3088,
-   "duration": "51:28"
   }
  ],
- "contentHash": "757b8abc6893"
+ "contentHash": "ed2ab8df005a"
 }
