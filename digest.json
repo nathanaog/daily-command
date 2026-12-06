@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:13:56.635Z",
+ "generated": "2026-12-06T07:48:41.036Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 95,
   "duplicatesMerged": 0,
   "lengthsKnown": 95,
-  "lengthLookups": 7,
+  "lengthLookups": 1,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -658,7 +658,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -667,18 +667,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
    "name": "r/slaythespire",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,30 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "DRUNK Trump Judge’s PHYSICAL ALTERCATION!",
+   "url": "https://www.youtube.com/watch?v=17cmcaaMAA4",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T00:30:06.000Z",
+   "summary": "Luke and David discuss the latest update on James Sullivan. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i2.ytimg.com/vi/17cmcaaMAA4/hqdefault.jpg",
+   "id": "d0a1e7328549",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 710,
+   "duration": "11:50"
+  },
   {
    "title": "tagesthemen 23:15 Uhr, 05.12.2026",
    "url": "https://www.youtube.com/watch?v=9qy2S4YrYhg",
@@ -804,9 +824,9 @@
    "summary": "New or returning to Path of Exile? A lot has changed since early access. Here’s everything you need to know. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:34 Number 10 2:20 Number 9 3:35 Number 8 5:15 Number 7 6:31 Number 6 7:44 Number 5…",
    "thumb": "https://i1.ytimg.com/vi/pIQKFrvx2jc/hqdefault.jpg",
    "id": "c517140b8eb3",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 779,
    "duration": "12:59"
   },
@@ -825,9 +845,9 @@
    "summary": "Am kommenden Dienstag will sich AfD-Kandidat Ulrich Siegmund in Sachsen-Anhalt zur Wahl zum Ministerpräsidenten stellen. Da seiner Partei die absolute Mehrheit fehlt, ist er auf Stimmen aus anderen politischen Lagern angewiesen. Ingo Zamperoni spricht in den Tagesthemen mit dem…",
    "thumb": "https://i2.ytimg.com/vi/mNCq06y2yZM/hqdefault.jpg",
    "id": "bbb49a8f4b4b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 342,
    "duration": "5:42"
   },
@@ -845,14 +865,14 @@
    "summary": "Luke discusses Marjorie Greene's recent video on Trump's plan for the rest of his presidency. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/B2DnpTWZblk/hqdefault.jpg",
    "id": "6ef90ad58939",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 404,
    "duration": "6:44"
   },
   {
-   "title": "Tech giants agree 'guiding principles for AI' after roundtable with King | LBC callers react",
+   "title": "Architect of King Charles’ AI summit takes your calls",
    "url": "https://www.youtube.com/watch?v=tSku6fJsSak",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -865,9 +885,9 @@
    "summary": "Leading AI technology firms, including Nvidia, have agreed on a set of guiding principles on artificial intelligence after being brought together by the King. 00:00 | Ali Miraj explains what the King has achieved with his summit. 02:38 | Ali talks to James Arroyo, Director of…",
    "thumb": "https://i1.ytimg.com/vi/tSku6fJsSak/hqdefault.jpg",
    "id": "dc9fdb7fefe5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1442,
    "duration": "24:02"
   },
@@ -885,9 +905,9 @@
    "summary": "Kristina Drobachevskaia enters the Tank seeking $300,000 for 5% of Paco & Pepper, an innovative cat litter brand made from upcycled olive pits. From Season 17, Episode 12 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now:…",
    "thumb": "https://i4.ytimg.com/vi/ogebq2Ts6lY/hqdefault.jpg",
    "id": "67e72e69a5db",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 663,
    "duration": "11:03"
   },
@@ -906,9 +926,9 @@
    "summary": "Die Grünen wählen heute auf ihrem Bundesparteitag in Berlin den Vorstand neu. Die beiden Parteivorsitzenden Brantner und Banaszak treten dabei wieder an. Ihre Wahl gilt als wahrscheinlich. Für Kontroversen hatte im Vorfeld ein Leitantrag zur Wirtschaftspolitik gesorgt. Die…",
    "thumb": "https://i1.ytimg.com/vi/lkeZiJkitog/hqdefault.jpg",
    "id": "78435532675f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 96,
    "duration": "1:36"
   },
@@ -926,9 +946,9 @@
    "summary": "The head of MI6 has called for Britain to prepare for the ‘potentially catastrophic’ threat posed by AI. In a stark speech highlighting the threats posed by Putin and Iran, Blaise Metrewelli warned that we ‘should expect increased cognitive warfare ahead, as Russia dramatically…",
    "thumb": "https://i1.ytimg.com/vi/TLtVoMH6ZIY/hqdefault.jpg",
    "id": "39797417ef70",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 862,
    "duration": "14:22"
   },
@@ -946,9 +966,9 @@
    "summary": "Matt Frei is joined by the New Yorker's Jon Lee Anderson to discuss the latest out of South America. Former Venezuelan presidential candidate Edmundo González Urrutia has returned to his home country ending two years in exile. The opposition leader was seen by many as the…",
    "thumb": "https://i4.ytimg.com/vi/oc0_AyUPjFg/hqdefault.jpg",
    "id": "3ce60ce2bbc7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 699,
    "duration": "11:39"
   },
@@ -967,9 +987,9 @@
    "summary": "Sepp Müller ist von der CDU in Sachsen-Anhalt zum neuen Landesvorsitzenden gewählt worden. Auf dem Landesparteitag am Samstag in Zerbst holte er 110 von 207 gültigen Stimmen. Das entspricht einem Anteil von 53,1 Prozent. Müller folgt dem bisherigen Vorsitzenden Schulze nach.…",
    "thumb": "https://i2.ytimg.com/vi/uycI1XYFf4U/hqdefault.jpg",
    "id": "b511b548bda0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 237,
    "duration": "3:57"
   },
@@ -987,9 +1007,9 @@
    "summary": "Is Jensen Huang going to face any consequences from his ‘train crash’ Senate hearing, or will he be shielded by his close relationship with Donald Trump? 00:27 | Matt Frei reacts to the appointment of a new White House Press Secretary 01:04 | Professor of American politics…",
    "thumb": "https://i4.ytimg.com/vi/_xUqAf6LPbE/hqdefault.jpg",
    "id": "6cd09446e4a9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 541,
    "duration": "9:01"
   },
@@ -1007,9 +1027,9 @@
    "summary": "Matt Frei is joined by digital anthropologist Jennifer Cearns to explain why China is set to put rules in place to stop people from falling in love with robots. New ethical standards for humanoid robots have been proposed by the country in order to stop users becoming…",
    "thumb": "https://i4.ytimg.com/vi/CPUO2SL84Xs/hqdefault.jpg",
    "id": "384a536b463b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 507,
    "duration": "8:27"
   },
@@ -1231,26 +1251,6 @@
    "why": "0",
    "durationSec": 981,
    "duration": "16:21"
-  },
-  {
-   "title": "What. The. ******************",
-   "url": "https://www.youtube.com/watch?v=Qr44jx279QQ",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-04T14:00:19.000Z",
-   "summary": "Luke and David flashback to one of Trump's wildest press conferences. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i2.ytimg.com/vi/Qr44jx279QQ/hqdefault.jpg",
-   "id": "863780a8753b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 302,
-   "duration": "5:02"
   },
   {
    "title": "Oxford Students Take to the Streets against Race Scientist Nathan Cofnas | On the Ground",
@@ -2606,5 +2606,5 @@
    "duration": "1:21:38"
   }
  ],
- "contentHash": "60403d33d91e"
+ "contentHash": "6613406cc5e4"
 }
