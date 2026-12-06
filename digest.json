@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-06T07:48:41.036Z",
+ "generated": "2026-12-06T17:58:29.799Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 95,
+  "items": 96,
   "duplicatesMerged": 0,
-  "lengthsKnown": 95,
-  "lengthLookups": 1,
+  "lengthsKnown": 96,
+  "lengthLookups": 12,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -226,7 +226,7 @@
    "name": "Simplicissimus",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UCKGMHVipEvuZudhHD05FOYA",
     "title": "Simplicissimus",
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,256 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "1 Anti-Communist vs 20 Communists (ft. Konstantin Kisin) | Surrounded",
+   "url": "https://www.youtube.com/watch?v=69w_pB3w-OY",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-06T17:00:22.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i3.ytimg.com/vi/69w_pB3w-OY/hqdefault.jpg",
+   "id": "fc10c3d7522d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 6513,
+   "duration": "1:48:33"
+  },
+  {
+   "title": "Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=jgS15Lx0aeM",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-06T16:59:47.000Z",
+   "summary": "Best friends Sam and Kate enter the Tank seeking $200,000 for 5% of Left Field, an AI-powered dating app designed to replace endless swiping with spontaneous, real-world connections. After impressing the Sharks with their fresh approach to dating, the founders land a deal with…",
+   "thumb": "https://i3.ytimg.com/vi/jgS15Lx0aeM/hqdefault.jpg",
+   "id": "c5f12ccf1553",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 588,
+   "duration": "9:48"
+  },
+  {
+   "title": "Treffen der europäischen Rechten in Rom: Meloni empfängt Le Pen",
+   "url": "https://www.youtube.com/watch?v=7ZEy10Nsx2s",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T16:55:48.000Z",
+   "summary": "Es ist ein wichtiger Termin für Italiens Rechte und ihren Nachwuchs: In Rom hat die Partei von Ministerpräsidentin Meloni zu ihrem jährlichen Treffen eingeladen. Regelmäßig sind Gleichgesinnte aus Europa und den USA zu Gast – wie etwa Viktor Orban oder Elon Musk. Dieses Jahr…",
+   "thumb": "https://i4.ytimg.com/vi/7ZEy10Nsx2s/hqdefault.jpg",
+   "id": "6754da791ead",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 106,
+   "duration": "1:46"
+  },
+  {
+   "title": "Wendepunkt im Zweiten Weltkrieg: 85 Jahre nach Pearl Harbor",
+   "url": "https://www.youtube.com/watch?v=81lcJjouZJY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T15:40:42.000Z",
+   "summary": "85 Jahre ist es her, dass Japan überraschend den US-Marinestützpunkt Pearl Harbor auf Hawaii angriff. Ziel war es, die amerikanische Pazifikflotte zu schwächen und damit die Expansion Japans in Asien ungehindert weiter auszubauen. Bei dem Überfall wurden mehr als 2.000…",
+   "thumb": "https://i1.ytimg.com/vi/81lcJjouZJY/hqdefault.jpg",
+   "id": "7fc6c9394b93",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 112,
+   "duration": "1:52"
+  },
+  {
+   "title": "Krise in Sofia: Tausende Menschen ohne Heizung und Warmwasser",
+   "url": "https://www.youtube.com/watch?v=aTmNWHpxbo8",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T15:25:10.000Z",
+   "summary": "In Bulgariens Hauptstadt Sofia bringen Temperaturen um den Gefrierpunkt und heftiger Schneefall das Strom- und Fernwärmenetz an den Rand des Kollapses. Tausende Menschen sind ohne Heizung und Warmwasser, auch Schulen und Kindergärten sind betroffen. Viele Bewohner:innen der…",
+   "thumb": "https://i2.ytimg.com/vi/aTmNWHpxbo8/hqdefault.jpg",
+   "id": "de82767875b1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 107,
+   "duration": "1:47"
+  },
+  {
+   "title": "2026 war viel zu wild",
+   "url": "https://www.youtube.com/watch?v=7HxkY_QPg7U",
+   "source": "Simplicissimus",
+   "feedId": "yt-simplicissimus",
+   "type": "video",
+   "tags": [
+    "german",
+    "education"
+   ],
+   "published": "2026-12-06T15:00:12.000Z",
+   "summary": "Gib deinen Krediten mit Anyfin ein besseres zu Hause. Lade dir die App runter und sichere dir mit dem Code “Simpli” 20€ Rabatt auf deine erste Rechnung: https://simpli.deals/anyfin126 (Werbung) Mit Saily bist du direkt bei deiner Ankunft bestens vernetzt. Hol dir jetzt als…",
+   "thumb": "https://i4.ytimg.com/vi/7HxkY_QPg7U/hqdefault.jpg",
+   "id": "edc750987f85",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1698,
+   "duration": "28:18"
+  },
+  {
+   "title": "Has football forgotten about the fans?",
+   "url": "https://www.youtube.com/watch?v=AXls6pW7E4U",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T14:31:05.000Z",
+   "summary": "One fan arrested and two officers injured in the Manchester United fan protest which delayed their kick off against Coventry by 90 minutes. James Hanson delves into whether these protests are a sign that the fans have been forgotten in the beautiful game. He says that, as a…",
+   "thumb": "https://i2.ytimg.com/vi/AXls6pW7E4U/hqdefault.jpg",
+   "id": "15cb8dec30ed",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 737,
+   "duration": "12:17"
+  },
+  {
+   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+   "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
+   "type": "video",
+   "tags": [
+    "product",
+    "business",
+    "listen"
+   ],
+   "published": "2026-12-06T13:30:19.000Z",
+   "summary": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over…",
+   "thumb": "https://i1.ytimg.com/vi/Xa6rrKzNTIg/hqdefault.jpg",
+   "id": "5439e4f6cec9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 5625,
+   "duration": "1:33:45"
+  },
+  {
+   "title": "‘Buckle up for catastrophic AI threats’ | MI6 Chief",
+   "url": "https://www.youtube.com/watch?v=pr0ETtD8zbg",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T13:27:37.000Z",
+   "summary": "The head of MI6 has called for Britain to prepare for the \"potentially catastrophic\" threat posed by AI as part of a stark speech highlighting the threats posed by Russia and Iran. Calling for crisis hotlines to be set up between China and the West, Blaise Metreweli warned that…",
+   "thumb": "https://i1.ytimg.com/vi/pr0ETtD8zbg/hqdefault.jpg",
+   "id": "bd96fd18960b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1721,
+   "duration": "28:41"
+  },
+  {
+   "title": "Belgische Forscher entwickelt neue DNA-Methode zur Verfolgung von Sexualstraftätern",
+   "url": "https://www.youtube.com/watch?v=vpTgbqP_g1c",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T12:46:23.000Z",
+   "summary": "Eine Vergewaltigung hinterlässt beim Opfer tiefe seelische Spuren, meist sind die Frauen traumatisiert. Vielen fällt es schwer, die Tat zur Anzeige zu bringen. Wenn überhaupt, dann kommen die Opfer oft erst Tage später, um mögliches biologisches Beweismaterial sicherstellen zu…",
+   "thumb": "https://i3.ytimg.com/vi/vpTgbqP_g1c/hqdefault.jpg",
+   "id": "830908f35f9c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 219,
+   "duration": "3:39"
+  },
+  {
+   "title": "USA: Nidal Hasan auf Militärstützpunkt Fort Hood hingerichtet",
+   "url": "https://www.youtube.com/watch?v=RIchnmp4O3Q",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T11:12:18.000Z",
+   "summary": "Der zum Tode verurteilte Attentäter Nidal Hasan ist in Texas von einem Erschießungskommando des US-Militärs hingerichtet worden. Es war die erste Exekution dieser Art seit dem Zweiten Weltkrieg. Hasan hatte 2009 auf dem Militärstützpunkt Fort Hood 13 Menschen getötet und 32…",
+   "thumb": "https://i3.ytimg.com/vi/RIchnmp4O3Q/hqdefault.jpg",
+   "id": "90d9f77bd8ef",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 113,
+   "duration": "1:53"
+  },
+  {
+   "title": "MI6 Chief on Russian threat: 'Buckle up'",
+   "url": "https://www.youtube.com/watch?v=3yC0MY9kHrE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T08:15:12.000Z",
+   "summary": "00:30 War historian Dr Lynette Nusbacher speaks to Matthew Wright. 05:11 Matthew hears from the Campaign for Nuclear Disarmament's Carol Turner. The head of MI6 has called for Britain to prepare for the \"potentially catastrophic\" threat posed by AI as part of a stark speech…",
+   "thumb": "https://i4.ytimg.com/vi/3yC0MY9kHrE/hqdefault.jpg",
+   "id": "8d2b57d58537",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 487,
+   "duration": "8:07"
+  },
   {
    "title": "DRUNK Trump Judge’s PHYSICAL ALTERCATION!",
    "url": "https://www.youtube.com/watch?v=17cmcaaMAA4",
@@ -723,32 +969,11 @@
    "summary": "Luke and David discuss the latest update on James Sullivan. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i2.ytimg.com/vi/17cmcaaMAA4/hqdefault.jpg",
    "id": "d0a1e7328549",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 710,
    "duration": "11:50"
-  },
-  {
-   "title": "tagesthemen 23:15 Uhr, 05.12.2026",
-   "url": "https://www.youtube.com/watch?v=9qy2S4YrYhg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-05T23:26:39.000Z",
-   "summary": "tagesthemen 23:15 Uhr Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt, Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs, Die Meinung, Der Sport, Das Wetter Hinweis: Die Beiträge zur \"Fußball-Bundesliga\" dürfen aus rechtlichen Gründen nicht auf…",
-   "thumb": "https://i2.ytimg.com/vi/9qy2S4YrYhg/hqdefault.jpg",
-   "id": "23dd8f34e97b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1342,
-   "duration": "22:22"
   },
   {
    "title": "LEAKED: Trump CALLS TUCKER CARLSON and SAYS THIS!",
@@ -764,9 +989,9 @@
    "summary": "Luke discusses Tucker Carlson revealing his phone call with Trump. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i2.ytimg.com/vi/ErcAbPGyhuI/hqdefault.jpg",
    "id": "b813bf7ac0b5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 810,
    "duration": "13:30"
   },
@@ -784,32 +1009,11 @@
    "summary": "Luke discusses Caolan Robertson's exposé on Nick Shirley's dishonest Ukraine video. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/nkEk6Y9PPzg/hqdefault.jpg",
    "id": "2c5975eef32b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 844,
    "duration": "14:04"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 05.12.2026",
-   "url": "https://www.youtube.com/watch?v=8967kjWAr2A",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-05T19:51:39.000Z",
-   "summary": "tagesschau 20:00 Uhr Grünen-Vorsitzende Brantner und Banaszak wiedergewählt, Müller neuer CDU-Landeschef in Sachsen-Anhalt, Mercedes-Benz will alle Werke in Deutschland erhalten, Kandischer Premierminister Mark Carney erhält Karlspreis 2027, Wirtschaftliche Lage in Venezuela,…",
-   "thumb": "https://i1.ytimg.com/vi/8967kjWAr2A/hqdefault.jpg",
-   "id": "7a07ad237a50",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 953,
-   "duration": "15:53"
   },
   {
    "title": "Path of Exile 2 1.0 - 10 BIGGEST CHANGES",
@@ -829,27 +1033,6 @@
    "why": "0",
    "durationSec": 779,
    "duration": "12:59"
-  },
-  {
-   "title": "Sachsen-Anhalt: Wen wählt die CDU zum Ministerpräsidenten? | tagesthemen-Interview",
-   "url": "https://www.youtube.com/watch?v=mNCq06y2yZM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-05T18:46:32.000Z",
-   "summary": "Am kommenden Dienstag will sich AfD-Kandidat Ulrich Siegmund in Sachsen-Anhalt zur Wahl zum Ministerpräsidenten stellen. Da seiner Partei die absolute Mehrheit fehlt, ist er auf Stimmen aus anderen politischen Lagern angewiesen. Ingo Zamperoni spricht in den Tagesthemen mit dem…",
-   "thumb": "https://i2.ytimg.com/vi/mNCq06y2yZM/hqdefault.jpg",
-   "id": "bbb49a8f4b4b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 342,
-   "duration": "5:42"
   },
   {
    "title": "Marjorie Greene Drops SCARY TRUMP Bomb",
@@ -912,27 +1095,6 @@
    "duration": "11:03"
   },
   {
-   "title": "Grüne diskutieren Reichensteuer und Wirtschaftspolitik",
-   "url": "https://www.youtube.com/watch?v=lkeZiJkitog",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-05T16:49:39.000Z",
-   "summary": "Die Grünen wählen heute auf ihrem Bundesparteitag in Berlin den Vorstand neu. Die beiden Parteivorsitzenden Brantner und Banaszak treten dabei wieder an. Ihre Wahl gilt als wahrscheinlich. Für Kontroversen hatte im Vorfeld ein Leitantrag zur Wirtschaftspolitik gesorgt. Die…",
-   "thumb": "https://i1.ytimg.com/vi/lkeZiJkitog/hqdefault.jpg",
-   "id": "78435532675f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 96,
-   "duration": "1:36"
-  },
-  {
    "title": "MI6 chief warns of ‘potentially catastrophic’ impact of AI",
    "url": "https://www.youtube.com/watch?v=TLtVoMH6ZIY",
    "source": "LBC",
@@ -951,87 +1113,6 @@
    "why": "0",
    "durationSec": 862,
    "duration": "14:22"
-  },
-  {
-   "title": "Trump claims Cuba will be 'free' soon as plane drops leaflets over Havana",
-   "url": "https://www.youtube.com/watch?v=oc0_AyUPjFg",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T15:15:06.000Z",
-   "summary": "Matt Frei is joined by the New Yorker's Jon Lee Anderson to discuss the latest out of South America. Former Venezuelan presidential candidate Edmundo González Urrutia has returned to his home country ending two years in exile. The opposition leader was seen by many as the…",
-   "thumb": "https://i4.ytimg.com/vi/oc0_AyUPjFg/hqdefault.jpg",
-   "id": "3ce60ce2bbc7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 699,
-   "duration": "11:39"
-  },
-  {
-   "title": "CDU Sachsen-Anhalt: Kann Sepp Müller die Partei im Kampf gegen die AfD einen?",
-   "url": "https://www.youtube.com/watch?v=uycI1XYFf4U",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-05T14:58:07.000Z",
-   "summary": "Sepp Müller ist von der CDU in Sachsen-Anhalt zum neuen Landesvorsitzenden gewählt worden. Auf dem Landesparteitag am Samstag in Zerbst holte er 110 von 207 gültigen Stimmen. Das entspricht einem Anteil von 53,1 Prozent. Müller folgt dem bisherigen Vorsitzenden Schulze nach.…",
-   "thumb": "https://i2.ytimg.com/vi/uycI1XYFf4U/hqdefault.jpg",
-   "id": "b511b548bda0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 237,
-   "duration": "3:57"
-  },
-  {
-   "title": "Jensen Huang’s ‘train crash’ Senate hearing",
-   "url": "https://www.youtube.com/watch?v=_xUqAf6LPbE",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T13:55:56.000Z",
-   "summary": "Is Jensen Huang going to face any consequences from his ‘train crash’ Senate hearing, or will he be shielded by his close relationship with Donald Trump? 00:27 | Matt Frei reacts to the appointment of a new White House Press Secretary 01:04 | Professor of American politics…",
-   "thumb": "https://i4.ytimg.com/vi/_xUqAf6LPbE/hqdefault.jpg",
-   "id": "6cd09446e4a9",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 541,
-   "duration": "9:01"
-  },
-  {
-   "title": "China proposes 'emotional kill switch' for robot companions",
-   "url": "https://www.youtube.com/watch?v=CPUO2SL84Xs",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T12:15:15.000Z",
-   "summary": "Matt Frei is joined by digital anthropologist Jennifer Cearns to explain why China is set to put rules in place to stop people from falling in love with robots. New ethical standards for humanoid robots have been proposed by the country in order to stop users becoming…",
-   "thumb": "https://i4.ytimg.com/vi/CPUO2SL84Xs/hqdefault.jpg",
-   "id": "384a536b463b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 507,
-   "duration": "8:27"
   },
   {
    "title": "Economists Said Warren Buffett Was Just Lucky",
@@ -2003,26 +2084,6 @@
    "duration": "1:46:31"
   },
   {
-   "title": "HYPD Footwear Lands a Huge Offer from Barbara Corcoran | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=mSQ9uxgrQt0",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-11-29T16:59:59.000Z",
-   "summary": "Marc Herzberger and Cheng Kue enter the Tank seeking $125,000 for 5% of HYPD Footwear, a brand of customizable slides with interchangeable straps. After facing tough questions and four rejections, the founders secure an unexpected offer from Barbara Corcoran worth $350,000 for…",
-   "thumb": "https://i2.ytimg.com/vi/mSQ9uxgrQt0/hqdefault.jpg",
-   "id": "3d8781836610",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 521,
-   "duration": "8:41"
-  },
-  {
    "title": "Coding is solved: Now what do we do? | Simon Willison",
    "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
    "source": "Lenny's Podcast",
@@ -2384,26 +2445,6 @@
    "duration": "10:58"
   },
   {
-   "title": "Blaire White Breaks Down Her Viral Debates | Surrounded Follow Up",
-   "url": "https://www.youtube.com/watch?v=AxYdiwsuqCo",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-11-25T17:00:01.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i2.ytimg.com/vi/AxYdiwsuqCo/hqdefault.jpg",
-   "id": "a52ceb570936",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 3435,
-   "duration": "57:15"
-  },
-  {
    "title": "Something Strange is Going on With NVIDIA",
    "url": "https://www.youtube.com/watch?v=UWvObtGg6Rk",
    "source": "ColdFusion",
@@ -2583,28 +2624,7 @@
    "why": "0",
    "durationSec": 897,
    "duration": "14:57"
-  },
-  {
-   "title": "Why “everyone becoming a builder” isn't working",
-   "url": "https://www.youtube.com/watch?v=hRtmV1mCBSE",
-   "source": "Lenny's Podcast",
-   "feedId": "yt-lenny-s-podcast",
-   "type": "video",
-   "tags": [
-    "product",
-    "business",
-    "listen"
-   ],
-   "published": "2026-11-22T13:30:32.000Z",
-   "summary": "Sherif Mansour is Head of AI and Product Craft at Atlassian (the company behind Jira and Confluence), where he has spent 17 years building and scaling some of the most successful enterprise products in history. He joined Atlassian as its first PM on Confluence, eventually…",
-   "thumb": "https://i1.ytimg.com/vi/hRtmV1mCBSE/hqdefault.jpg",
-   "id": "fe8441529b63",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 4898,
-   "duration": "1:21:38"
   }
  ],
- "contentHash": "6613406cc5e4"
+ "contentHash": "d73d89dd710b"
 }
