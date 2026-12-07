@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:58:29.799Z",
+ "generated": "2026-12-07T00:21:34.252Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 96,
   "duplicatesMerged": 0,
   "lengthsKnown": 96,
-  "lengthLookups": 12,
+  "lengthLookups": 8,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +709,168 @@
   }
  ],
  "items": [
+  {
+   "title": "Entscheidung in Magdeburg – gibt es die erste AfD-Regierung? | Caren Miosga",
+   "url": "https://www.youtube.com/watch?v=xKD_MzhnpH4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-07T00:07:40.000Z",
+   "summary": "Am 8. Dezember will sich Ulrich Siegmund im Magdeburger Landtag zum Ministerpräsidenten wählen lassen. Er wäre der erste AfD-Regierungschef eines deutschen Bundeslandes. Die absolute Mehrheit, die er in den ersten beiden Wahlgängen bräuchte, hat seine Partei bei der…",
+   "thumb": "https://i1.ytimg.com/vi/xKD_MzhnpH4/hqdefault.jpg",
+   "id": "b552c6a4eb10",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 3644,
+   "duration": "1:00:44"
+  },
+  {
+   "title": "tagesthemen 22:45 Uhr, 06.12.2026",
+   "url": "https://www.youtube.com/watch?v=iJKxKMx_2AE",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T22:52:13.000Z",
+   "summary": "tagesthemen 22:45 Uhr Tamara Zieschang soll für die CDU in Sachsen-Anhalt für die Wahl zur Ministerpräsidentin kandidieren, Gadi Eisenkot plant Bildung einer Minderheitsregierung in Israel, Schicksal von japanisch-stämmigen Amerikanern nach dem Angriff auf Pearl Harbor, Der…",
+   "thumb": "https://i2.ytimg.com/vi/iJKxKMx_2AE/hqdefault.jpg",
+   "id": "40d765768309",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1253,
+   "duration": "20:53"
+  },
+  {
+   "title": "This is not going to end well",
+   "url": "https://www.youtube.com/watch?v=GPrU7WXJVeM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T22:30:06.000Z",
+   "summary": "Luke and David discuss a Ron DeSantis interview. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i4.ytimg.com/vi/GPrU7WXJVeM/hqdefault.jpg",
+   "id": "2c390fddbb8c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 673,
+   "duration": "11:13"
+  },
+  {
+   "title": "This is completely insane",
+   "url": "https://www.youtube.com/watch?v=F0H4yKW_OSM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T20:30:20.000Z",
+   "summary": "Luke and David discuss Stephen A. Smith's latest Trump claim. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i3.ytimg.com/vi/F0H4yKW_OSM/hqdefault.jpg",
+   "id": "70d04303e12f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1030,
+   "duration": "17:10"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 06.12.2026",
+   "url": "https://www.youtube.com/watch?v=-Jgt0RQxxkI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-06T19:48:44.000Z",
+   "summary": "Die 20-Uhr-Ausgabe der tagesschau im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de 0:00 Guten Abend! 0:20 CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen 2:35…",
+   "thumb": "https://i2.ytimg.com/vi/-Jgt0RQxxkI/hqdefault.jpg",
+   "id": "d32971e303d5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 940,
+   "duration": "15:40"
+  },
+  {
+   "title": "GTA 6: 20 Things Players HATE",
+   "url": "https://www.youtube.com/watch?v=ShEwhOr2PaQ",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-06T19:09:49.000Z",
+   "summary": "Even players that love GTA6 have a list of things that drive them crazy. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:32 Number 20 1:51 Number 19 2:35 Number 18 3:22 Number 17 4:52 Number 16 5:45 Number 15 6:50 Number 14 7:32 Number 13…",
+   "thumb": "https://i4.ytimg.com/vi/ShEwhOr2PaQ/hqdefault.jpg",
+   "id": "5607cedf1114",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1302,
+   "duration": "21:42"
+  },
+  {
+   "title": "BOMBSHELL CLAIM: Trump RESIGNING Next Year?!",
+   "url": "https://www.youtube.com/watch?v=o29ok6JNSuQ",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-06T18:30:31.000Z",
+   "summary": "Luke and David discuss James Carville's latest prediction. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i4.ytimg.com/vi/o29ok6JNSuQ/hqdefault.jpg",
+   "id": "a8718038a65b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 718,
+   "duration": "11:58"
+  },
+  {
+   "title": "Life in the Alps, Austrian Dialect & Local Food",
+   "url": "https://www.youtube.com/watch?v=9ckIoiTFgAY",
+   "source": "Easy German",
+   "feedId": "yt-easy-german",
+   "type": "video",
+   "tags": [
+    "german",
+    "listen"
+   ],
+   "published": "2026-12-06T18:00:29.000Z",
+   "summary": "Practice speaking with us daily as an Easy German Conversation Member: https://easygerman.link/membership_eg690 --- WATCH MORE: ➕ INSTAGRAM: https://www.instagram.com/easygermanvideos ➕ FACEBOOK: https://www.facebook.com/easygermanvideos ➕ TIKTOK:…",
+   "thumb": "https://i2.ytimg.com/vi/9ckIoiTFgAY/hqdefault.jpg",
+   "id": "6537c4a2c361",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 872,
+   "duration": "14:32"
+  },
   {
    "title": "1 Anti-Communist vs 20 Communists (ft. Konstantin Kisin) | Surrounded",
    "url": "https://www.youtube.com/watch?v=69w_pB3w-OY",
@@ -792,27 +954,6 @@
    "duration": "1:52"
   },
   {
-   "title": "Krise in Sofia: Tausende Menschen ohne Heizung und Warmwasser",
-   "url": "https://www.youtube.com/watch?v=aTmNWHpxbo8",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T15:25:10.000Z",
-   "summary": "In Bulgariens Hauptstadt Sofia bringen Temperaturen um den Gefrierpunkt und heftiger Schneefall das Strom- und Fernwärmenetz an den Rand des Kollapses. Tausende Menschen sind ohne Heizung und Warmwasser, auch Schulen und Kindergärten sind betroffen. Viele Bewohner:innen der…",
-   "thumb": "https://i2.ytimg.com/vi/aTmNWHpxbo8/hqdefault.jpg",
-   "id": "de82767875b1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 107,
-   "duration": "1:47"
-  },
-  {
    "title": "2026 war viel zu wild",
    "url": "https://www.youtube.com/watch?v=7HxkY_QPg7U",
    "source": "Simplicissimus",
@@ -894,48 +1035,6 @@
    "duration": "28:41"
   },
   {
-   "title": "Belgische Forscher entwickelt neue DNA-Methode zur Verfolgung von Sexualstraftätern",
-   "url": "https://www.youtube.com/watch?v=vpTgbqP_g1c",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T12:46:23.000Z",
-   "summary": "Eine Vergewaltigung hinterlässt beim Opfer tiefe seelische Spuren, meist sind die Frauen traumatisiert. Vielen fällt es schwer, die Tat zur Anzeige zu bringen. Wenn überhaupt, dann kommen die Opfer oft erst Tage später, um mögliches biologisches Beweismaterial sicherstellen zu…",
-   "thumb": "https://i3.ytimg.com/vi/vpTgbqP_g1c/hqdefault.jpg",
-   "id": "830908f35f9c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 219,
-   "duration": "3:39"
-  },
-  {
-   "title": "USA: Nidal Hasan auf Militärstützpunkt Fort Hood hingerichtet",
-   "url": "https://www.youtube.com/watch?v=RIchnmp4O3Q",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T11:12:18.000Z",
-   "summary": "Der zum Tode verurteilte Attentäter Nidal Hasan ist in Texas von einem Erschießungskommando des US-Militärs hingerichtet worden. Es war die erste Exekution dieser Art seit dem Zweiten Weltkrieg. Hasan hatte 2009 auf dem Militärstützpunkt Fort Hood 13 Menschen getötet und 32…",
-   "thumb": "https://i3.ytimg.com/vi/RIchnmp4O3Q/hqdefault.jpg",
-   "id": "90d9f77bd8ef",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 113,
-   "duration": "1:53"
-  },
-  {
    "title": "MI6 Chief on Russian threat: 'Buckle up'",
    "url": "https://www.youtube.com/watch?v=3yC0MY9kHrE",
    "source": "LBC",
@@ -949,9 +1048,9 @@
    "summary": "00:30 War historian Dr Lynette Nusbacher speaks to Matthew Wright. 05:11 Matthew hears from the Campaign for Nuclear Disarmament's Carol Turner. The head of MI6 has called for Britain to prepare for the \"potentially catastrophic\" threat posed by AI as part of a stark speech…",
    "thumb": "https://i4.ytimg.com/vi/3yC0MY9kHrE/hqdefault.jpg",
    "id": "8d2b57d58537",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 487,
    "duration": "8:07"
   },
@@ -996,26 +1095,6 @@
    "duration": "13:30"
   },
   {
-   "title": "MAGA Nick Shirley HUMILIATED Beyond Belief TO HIS FACE in Interview!",
-   "url": "https://www.youtube.com/watch?v=nkEk6Y9PPzg",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T20:30:26.000Z",
-   "summary": "Luke discusses Caolan Robertson's exposé on Nick Shirley's dishonest Ukraine video. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/nkEk6Y9PPzg/hqdefault.jpg",
-   "id": "2c5975eef32b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 844,
-   "duration": "14:04"
-  },
-  {
    "title": "Path of Exile 2 1.0 - 10 BIGGEST CHANGES",
    "url": "https://www.youtube.com/watch?v=pIQKFrvx2jc",
    "source": "GameRanx",
@@ -1033,26 +1112,6 @@
    "why": "0",
    "durationSec": 779,
    "duration": "12:59"
-  },
-  {
-   "title": "Marjorie Greene Drops SCARY TRUMP Bomb",
-   "url": "https://www.youtube.com/watch?v=B2DnpTWZblk",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T18:30:13.000Z",
-   "summary": "Luke discusses Marjorie Greene's recent video on Trump's plan for the rest of his presidency. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/B2DnpTWZblk/hqdefault.jpg",
-   "id": "6ef90ad58939",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 404,
-   "duration": "6:44"
   },
   {
    "title": "Architect of King Charles’ AI summit takes your calls",
@@ -1176,26 +1235,6 @@
    "why": "0",
    "durationSec": 2780,
    "duration": "46:20"
-  },
-  {
-   "title": "OMG: Fox Host Realizes ON AIR Trump F***ED IT ALL UP!",
-   "url": "https://www.youtube.com/watch?v=lH2RBWWd8V4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-04T23:45:32.000Z",
-   "summary": "Luke and David discuss Fox News admitting it all. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i1.ytimg.com/vi/lH2RBWWd8V4/hqdefault.jpg",
-   "id": "156fa7eb0bf3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 487,
-   "duration": "8:07"
   },
   {
    "title": "GTA 6 LIBERTY CITY DLC DISCOVERED? ROCKSTAR FOUNDER'S NEW GAME & MORE",
@@ -1800,25 +1839,6 @@
    "why": "0",
    "durationSec": 437,
    "duration": "7:17"
-  },
-  {
-   "title": "10 Weird Gaming Stories of November 2026",
-   "url": "https://www.youtube.com/watch?v=DHriysrlJeM",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-01T18:15:28.000Z",
-   "summary": "November 2026 brought us lots of crazy gaming news stories involving AI, game ownership, and, of course, GTA 6. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 2:41 Number 9 4:08 Number 8 5:05 Number 7 6:49 Number 6 7:50 Number 5 8:55 Number…",
-   "thumb": "https://i1.ytimg.com/vi/DHriysrlJeM/hqdefault.jpg",
-   "id": "40c65877815e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 853,
-   "duration": "14:13"
   },
   {
    "title": "Der genialste Polizeitrick der Darknet-Geschichte",
@@ -2604,27 +2624,7 @@
    "why": "0",
    "durationSec": 716,
    "duration": "11:56"
-  },
-  {
-   "title": "Is Stuttgart a Good Place to Live?",
-   "url": "https://www.youtube.com/watch?v=VlACZMlkWCo",
-   "source": "Easy German",
-   "feedId": "yt-easy-german",
-   "type": "video",
-   "tags": [
-    "german",
-    "listen"
-   ],
-   "published": "2026-11-22T18:00:03.000Z",
-   "summary": "Thanks to our sponsor italki! Use code EASYGERMAN9 to get €5 off your first lesson (minimum spend €10): https://go.italki.com/easygerman9 (Ad) --- LEARN MORE GERMAN WITH US: 💡 JOIN OUR COMMUNITY: https://easygerman.link/membership_eg688 🎧 LISTEN TO OUR PODCAST:…",
-   "thumb": "https://i3.ytimg.com/vi/VlACZMlkWCo/hqdefault.jpg",
-   "id": "8ced1cdff8e3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 897,
-   "duration": "14:57"
   }
  ],
- "contentHash": "d73d89dd710b"
+ "contentHash": "adf8e31d1c84"
 }
