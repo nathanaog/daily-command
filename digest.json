@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:21:34.252Z",
+ "generated": "2026-12-07T13:46:27.961Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,34 +705,33 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
   {
-   "title": "Entscheidung in Magdeburg – gibt es die erste AfD-Regierung? | Caren Miosga",
-   "url": "https://www.youtube.com/watch?v=xKD_MzhnpH4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
+   "title": "Police officers tell protesters to add a full stop to their sign to avoid arrest",
+   "url": "https://www.youtube.com/watch?v=WZuiCmdK7XA",
+   "source": "LBC",
+   "feedId": "yt-lbc",
    "type": "video",
    "tags": [
-    "german",
-    "news",
+    "politics",
     "listen"
    ],
-   "published": "2026-12-07T00:07:40.000Z",
-   "summary": "Am 8. Dezember will sich Ulrich Siegmund im Magdeburger Landtag zum Ministerpräsidenten wählen lassen. Er wäre der erste AfD-Regierungschef eines deutschen Bundeslandes. Die absolute Mehrheit, die er in den ersten beiden Wahlgängen bräuchte, hat seine Partei bei der…",
-   "thumb": "https://i1.ytimg.com/vi/xKD_MzhnpH4/hqdefault.jpg",
-   "id": "b552c6a4eb10",
+   "published": "2026-12-07T11:07:53.000Z",
+   "summary": "Why did a police officer advise an activist to add a full stop to her placard to avoid arrest? An unusual incident in Cornwall has reignited the debate over the policing of protests and the ban on Palestine Action. Former counter-terrorism detective chief superintendent Nick…",
+   "thumb": "https://i4.ytimg.com/vi/WZuiCmdK7XA/hqdefault.jpg",
+   "id": "e6b4ee077849",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 3644,
-   "duration": "1:00:44"
+   "durationSec": 587,
+   "duration": "9:47"
   },
   {
-   "title": "tagesthemen 22:45 Uhr, 06.12.2026",
-   "url": "https://www.youtube.com/watch?v=iJKxKMx_2AE",
+   "title": "Kann Eisenkot Israels Premier Netanjahu wirklich ablösen?",
+   "url": "https://www.youtube.com/watch?v=drfV_WF76UE",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -741,15 +740,139 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-06T22:52:13.000Z",
-   "summary": "tagesthemen 22:45 Uhr Tamara Zieschang soll für die CDU in Sachsen-Anhalt für die Wahl zur Ministerpräsidentin kandidieren, Gadi Eisenkot plant Bildung einer Minderheitsregierung in Israel, Schicksal von japanisch-stämmigen Amerikanern nach dem Angriff auf Pearl Harbor, Der…",
-   "thumb": "https://i2.ytimg.com/vi/iJKxKMx_2AE/hqdefault.jpg",
-   "id": "40d765768309",
+   "published": "2026-12-07T09:52:16.000Z",
+   "summary": "Israel könnte vor einem Regierungswechsel stehen: Der bisherige Oppositionsführer Eisenkot will das Land in Zukunft mit einer Minderheitsregierung führen. Das teilte er Präsident Herzog mit. Zu dem Bündnis gehören sowohl nationalkonservative Kräfte als auch linke Parteien.…",
+   "thumb": "https://i1.ytimg.com/vi/drfV_WF76UE/hqdefault.jpg",
+   "id": "30996a76cb6a",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1253,
-   "duration": "20:53"
+   "durationSec": 330,
+   "duration": "5:30"
+  },
+  {
+   "title": "Wahl in Sachsen-Anhalt: Verhindert die CDU mit Zieschang einen AfD-Regierungschef?",
+   "url": "https://www.youtube.com/watch?v=F6HfhmMXh8c",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-07T09:27:37.000Z",
+   "summary": "Die Wahl des Ministerpräsidenten am Dienstag in Sachsen-Anhalt wird mit Spannung erwartet. Jetzt hat auch noch die CDU eine eigene Kandidatin aufgestellt. Nach ARD-Informationen wird die geschäftsführende Innenministerin Tamara Zieschang gegen den AfD-Kandidaten Ulrich Siegmund…",
+   "thumb": "https://i3.ytimg.com/vi/F6HfhmMXh8c/hqdefault.jpg",
+   "id": "312751bfda53",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 120,
+   "duration": "2:00"
+  },
+  {
+   "title": "Hamburg plant modernsten Röntgenbeschleuniger der Welt",
+   "url": "https://www.youtube.com/watch?v=VwFoYhPHh7w",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-07T09:26:35.000Z",
+   "summary": "Seit Ende der 50er-Jahre wird am Hamburger Institut DESY mit einem Teilchenbeschleuniger Grundlagenforschung betrieben. Inzwischen haben aber Frankreich, China oder die USA die Nase vorn, was Schnelligkeit und Präzision angeht. Deshalb planen die Betreiber nun einen Schritt…",
+   "thumb": "https://i3.ytimg.com/vi/VwFoYhPHh7w/hqdefault.jpg",
+   "id": "d72472e3cb81",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 104,
+   "duration": "1:44"
+  },
+  {
+   "title": "Jüdisches Leben in Deutschland: Zwischen Sichtbarkeit und Rückzug I 11KM - der tagesschau-Podcast",
+   "url": "https://www.youtube.com/watch?v=XsKOB5w7z-M",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-07T05:11:39.000Z",
+   "summary": "Das jüdische Lichterfest #Chanukka soll ein Fest der Sichtbarkeit sein. In Deutschland sind dafür aber häufig Sicherheitskonzepte und Polizeischutz nötig. Antisemitische Vorfälle in Deutschland haben seit dem 7. Oktober 2023 noch einmal deutlich zugenommen. ARD-Korrespondentin…",
+   "thumb": "https://i1.ytimg.com/vi/XsKOB5w7z-M/hqdefault.jpg",
+   "id": "f5dd982a19a9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1928,
+   "duration": "32:08"
+  },
+  {
+   "title": "Mercedes will Werke erhalten / Bahntickets einfacher buchen / Weihnachtsmärkte kosten Eintritt",
+   "url": "https://www.youtube.com/watch?v=3PNEWzDpnxw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-07T04:48:01.000Z",
+   "summary": "Unsere Infos heute: (00:00:00) Themenübersicht (00:00:50) Mercedes will alle deutschen Werke erhalten Seit Monaten gab es Streit, jetzt gibt es eine Einigung: Mercedes-Benz sichert zu, dass der Konzern erst einmal alle Produktionswerke in Deutschland behält und weiter in sie…",
+   "thumb": "https://i4.ytimg.com/vi/3PNEWzDpnxw/hqdefault.jpg",
+   "id": "0a2008c282a9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 920,
+   "duration": "15:20"
+  },
+  {
+   "title": "LOL: Ai Agent Sends Alex Jones into COMPLETE MELTDOWN!",
+   "url": "https://www.youtube.com/watch?v=nWltuuA8dhY",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-07T02:30:27.000Z",
+   "summary": "Luke and David discuss Alex Jones' argument with an AI chatbot. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i3.ytimg.com/vi/nWltuuA8dhY/hqdefault.jpg",
+   "id": "331d8b087812",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 602,
+   "duration": "10:02"
+  },
+  {
+   "title": "It's happened again.",
+   "url": "https://www.youtube.com/watch?v=YyJTxSd7WIM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-07T00:30:06.000Z",
+   "summary": "Luke and David discuss Trump's clash with Kaitlan Collins. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
+   "thumb": "https://i2.ytimg.com/vi/YyJTxSd7WIM/hqdefault.jpg",
+   "id": "38105fccb5ac",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 614,
+   "duration": "10:14"
   },
   {
    "title": "This is not going to end well",
@@ -765,9 +888,9 @@
    "summary": "Luke and David discuss a Ron DeSantis interview. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i4.ytimg.com/vi/GPrU7WXJVeM/hqdefault.jpg",
    "id": "2c390fddbb8c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 673,
    "duration": "11:13"
   },
@@ -785,32 +908,11 @@
    "summary": "Luke and David discuss Stephen A. Smith's latest Trump claim. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i3.ytimg.com/vi/F0H4yKW_OSM/hqdefault.jpg",
    "id": "70d04303e12f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1030,
    "duration": "17:10"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 06.12.2026",
-   "url": "https://www.youtube.com/watch?v=-Jgt0RQxxkI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T19:48:44.000Z",
-   "summary": "Die 20-Uhr-Ausgabe der tagesschau im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de 0:00 Guten Abend! 0:20 CDU-Landesvorstand will nun doch eigenen Kandidaten bei Ministerpräsidentenwahl in Sachsen-Anhalt aufstellen 2:35…",
-   "thumb": "https://i2.ytimg.com/vi/-Jgt0RQxxkI/hqdefault.jpg",
-   "id": "d32971e303d5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 940,
-   "duration": "15:40"
   },
   {
    "title": "GTA 6: 20 Things Players HATE",
@@ -825,9 +927,9 @@
    "summary": "Even players that love GTA6 have a list of things that drive them crazy. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:32 Number 20 1:51 Number 19 2:35 Number 18 3:22 Number 17 4:52 Number 16 5:45 Number 15 6:50 Number 14 7:32 Number 13…",
    "thumb": "https://i4.ytimg.com/vi/ShEwhOr2PaQ/hqdefault.jpg",
    "id": "5607cedf1114",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1302,
    "duration": "21:42"
   },
@@ -845,9 +947,9 @@
    "summary": "Luke and David discuss James Carville's latest prediction. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
    "thumb": "https://i4.ytimg.com/vi/o29ok6JNSuQ/hqdefault.jpg",
    "id": "a8718038a65b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 718,
    "duration": "11:58"
   },
@@ -865,9 +967,9 @@
    "summary": "Practice speaking with us daily as an Easy German Conversation Member: https://easygerman.link/membership_eg690 --- WATCH MORE: ➕ INSTAGRAM: https://www.instagram.com/easygermanvideos ➕ FACEBOOK: https://www.facebook.com/easygermanvideos ➕ TIKTOK:…",
    "thumb": "https://i2.ytimg.com/vi/9ckIoiTFgAY/hqdefault.jpg",
    "id": "6537c4a2c361",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 872,
    "duration": "14:32"
   },
@@ -885,9 +987,9 @@
    "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
    "thumb": "https://i3.ytimg.com/vi/69w_pB3w-OY/hqdefault.jpg",
    "id": "fc10c3d7522d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 6513,
    "duration": "1:48:33"
   },
@@ -905,53 +1007,11 @@
    "summary": "Best friends Sam and Kate enter the Tank seeking $200,000 for 5% of Left Field, an AI-powered dating app designed to replace endless swiping with spontaneous, real-world connections. After impressing the Sharks with their fresh approach to dating, the founders land a deal with…",
    "thumb": "https://i3.ytimg.com/vi/jgS15Lx0aeM/hqdefault.jpg",
    "id": "c5f12ccf1553",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 588,
    "duration": "9:48"
-  },
-  {
-   "title": "Treffen der europäischen Rechten in Rom: Meloni empfängt Le Pen",
-   "url": "https://www.youtube.com/watch?v=7ZEy10Nsx2s",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T16:55:48.000Z",
-   "summary": "Es ist ein wichtiger Termin für Italiens Rechte und ihren Nachwuchs: In Rom hat die Partei von Ministerpräsidentin Meloni zu ihrem jährlichen Treffen eingeladen. Regelmäßig sind Gleichgesinnte aus Europa und den USA zu Gast – wie etwa Viktor Orban oder Elon Musk. Dieses Jahr…",
-   "thumb": "https://i4.ytimg.com/vi/7ZEy10Nsx2s/hqdefault.jpg",
-   "id": "6754da791ead",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 106,
-   "duration": "1:46"
-  },
-  {
-   "title": "Wendepunkt im Zweiten Weltkrieg: 85 Jahre nach Pearl Harbor",
-   "url": "https://www.youtube.com/watch?v=81lcJjouZJY",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-06T15:40:42.000Z",
-   "summary": "85 Jahre ist es her, dass Japan überraschend den US-Marinestützpunkt Pearl Harbor auf Hawaii angriff. Ziel war es, die amerikanische Pazifikflotte zu schwächen und damit die Expansion Japans in Asien ungehindert weiter auszubauen. Bei dem Überfall wurden mehr als 2.000…",
-   "thumb": "https://i1.ytimg.com/vi/81lcJjouZJY/hqdefault.jpg",
-   "id": "7fc6c9394b93",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 112,
-   "duration": "1:52"
   },
   {
    "title": "2026 war viel zu wild",
@@ -967,9 +1027,9 @@
    "summary": "Gib deinen Krediten mit Anyfin ein besseres zu Hause. Lade dir die App runter und sichere dir mit dem Code “Simpli” 20€ Rabatt auf deine erste Rechnung: https://simpli.deals/anyfin126 (Werbung) Mit Saily bist du direkt bei deiner Ankunft bestens vernetzt. Hol dir jetzt als…",
    "thumb": "https://i4.ytimg.com/vi/7HxkY_QPg7U/hqdefault.jpg",
    "id": "edc750987f85",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1698,
    "duration": "28:18"
   },
@@ -987,9 +1047,9 @@
    "summary": "One fan arrested and two officers injured in the Manchester United fan protest which delayed their kick off against Coventry by 90 minutes. James Hanson delves into whether these protests are a sign that the fans have been forgotten in the beautiful game. He says that, as a…",
    "thumb": "https://i2.ytimg.com/vi/AXls6pW7E4U/hqdefault.jpg",
    "id": "15cb8dec30ed",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 737,
    "duration": "12:17"
   },
@@ -1008,9 +1068,9 @@
    "summary": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over…",
    "thumb": "https://i1.ytimg.com/vi/Xa6rrKzNTIg/hqdefault.jpg",
    "id": "5439e4f6cec9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 5625,
    "duration": "1:33:45"
   },
@@ -1028,9 +1088,9 @@
    "summary": "The head of MI6 has called for Britain to prepare for the \"potentially catastrophic\" threat posed by AI as part of a stark speech highlighting the threats posed by Russia and Iran. Calling for crisis hotlines to be set up between China and the West, Blaise Metreweli warned that…",
    "thumb": "https://i1.ytimg.com/vi/pr0ETtD8zbg/hqdefault.jpg",
    "id": "bd96fd18960b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1721,
    "duration": "28:41"
   },
@@ -1053,46 +1113,6 @@
    "why": "0",
    "durationSec": 487,
    "duration": "8:07"
-  },
-  {
-   "title": "DRUNK Trump Judge’s PHYSICAL ALTERCATION!",
-   "url": "https://www.youtube.com/watch?v=17cmcaaMAA4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-06T00:30:06.000Z",
-   "summary": "Luke and David discuss the latest update on James Sullivan. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i2.ytimg.com/vi/17cmcaaMAA4/hqdefault.jpg",
-   "id": "d0a1e7328549",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 710,
-   "duration": "11:50"
-  },
-  {
-   "title": "LEAKED: Trump CALLS TUCKER CARLSON and SAYS THIS!",
-   "url": "https://www.youtube.com/watch?v=ErcAbPGyhuI",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T22:30:38.000Z",
-   "summary": "Luke discusses Tucker Carlson revealing his phone call with Trump. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/ErcAbPGyhuI/hqdefault.jpg",
-   "id": "b813bf7ac0b5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 810,
-   "duration": "13:30"
   },
   {
    "title": "Path of Exile 2 1.0 - 10 BIGGEST CHANGES",
@@ -1152,26 +1172,6 @@
    "why": "0",
    "durationSec": 663,
    "duration": "11:03"
-  },
-  {
-   "title": "MI6 chief warns of ‘potentially catastrophic’ impact of AI",
-   "url": "https://www.youtube.com/watch?v=TLtVoMH6ZIY",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T16:30:02.000Z",
-   "summary": "The head of MI6 has called for Britain to prepare for the ‘potentially catastrophic’ threat posed by AI. In a stark speech highlighting the threats posed by Putin and Iran, Blaise Metrewelli warned that we ‘should expect increased cognitive warfare ahead, as Russia dramatically…",
-   "thumb": "https://i1.ytimg.com/vi/TLtVoMH6ZIY/hqdefault.jpg",
-   "id": "39797417ef70",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 862,
-   "duration": "14:22"
   },
   {
    "title": "Economists Said Warren Buffett Was Just Lucky",
@@ -2626,5 +2626,5 @@
    "duration": "11:56"
   }
  ],
- "contentHash": "adf8e31d1c84"
+ "contentHash": "ac3c097b1848"
 }
