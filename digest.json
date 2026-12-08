@@ -1,16 +1,18 @@
 {
- "generated": "2026-12-08T04:27:50.175Z",
+ "generated": "2026-12-08T18:44:03.375Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 95,
+  "items": 96,
   "duplicatesMerged": 0,
   "lengthsKnown": 95,
-  "lengthLookups": 19,
-  "lengthFailures": 0,
+  "lengthLookups": 17,
+  "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {}
+  "lengthFailReasons": {
+   "not returned by API (live/private?)": 1
+  }
  },
  "feeds": [
   {
@@ -330,7 +332,7 @@
    "name": "The NK guys",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCTi5i5m-Xm-o7sALcVKiKjg",
     "title": "The NK Guys",
@@ -631,18 +633,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +660,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +680,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +712,343 @@
  ],
  "items": [
   {
+   "title": "Dropout Improv Spring 2027 Tour Trailer [Live Show Announcement]",
+   "url": "https://www.youtube.com/watch?v=dAodMQmEWBg",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-08T18:30:12.000Z",
+   "summary": "Dropout Improv is hitting the road in April 2027 - and we want to see you there! Superfan Presale begins December 9th and general on-sale begins December 11th at Ticketmaster.com! Welcome to the Dropout channel! You can support us by signing up for Dropout.tv, our subscription…",
+   "thumb": "https://i1.ytimg.com/vi/dAodMQmEWBg/hqdefault.jpg",
+   "id": "79290c1704dd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 54,
+   "duration": "0:54"
+  },
+  {
+   "title": "GTA 6: 20 Creepy Strangers WE FOUND",
+   "url": "https://www.youtube.com/watch?v=S6BbQqnyq-M",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-08T18:08:28.000Z",
+   "summary": "Like any good GTA game, Grand Theft Auto VI is filled with weirdos and strange characters. Here are some of the best moments. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 1:14 Number 20 3:17 Number 19 4:41 Number 18 6:55 Number 17 8:07…",
+   "thumb": "https://i4.ytimg.com/vi/S6BbQqnyq-M/hqdefault.jpg",
+   "id": "fda463f822c2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1738,
+   "duration": "28:58"
+  },
+  {
+   "title": "How You Can Call This Tiramisu?",
+   "url": "https://www.youtube.com/watch?v=HLpR14XKQLI",
+   "source": "The Onion",
+   "feedId": "yt-the-onion",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-08T18:00:08.000Z",
+   "summary": "With more desserts masquerading as the Italian classic than ever before, our In The Know panel debates if what lies before them truly deserves to be called tiramisu. Become an Onion member while it's still optional: https://membership.theonion.com/?campaign=701a500001geULHAA2…",
+   "thumb": "https://i1.ytimg.com/vi/HLpR14XKQLI/hqdefault.jpg",
+   "id": "89faae412baf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 168,
+   "duration": "2:48"
+  },
+  {
+   "title": "Why Lie On TV Like This???",
+   "url": "https://www.youtube.com/watch?v=uQYCI_ytG88",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-08T17:14:12.000Z",
+   "summary": "Artist got commissioned to paint a whole mural for a storefront. Artist painted most of it but owner only paid him 50%. He showed her what happens to unpaid art. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
+   "thumb": "https://i2.ytimg.com/vi/uQYCI_ytG88/hqdefault.jpg",
+   "id": "4b338d490d99",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 655,
+   "duration": "10:55"
+  },
+  {
+   "title": "Was zeigt das neue Nancy-Grace-Roman-Teleskop im tiefen Weltall?",
+   "url": "https://www.youtube.com/watch?v=l7-fu9ck3Q0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-08T17:06:06.000Z",
+   "summary": "Gebaut wurde es, um die großen Rätsel unseres Universum zu erforschen – das Nancy Grace Roman-Weltraumteleskop. Erste Bilder geben jetzt eine Kostprobe davon, was dieses Teleskop alles leisten kann. Faszinierende Großaufnahmen in gestochener Schärfe von bunten Sternennebeln aus…",
+   "thumb": "https://i1.ytimg.com/vi/l7-fu9ck3Q0/hqdefault.jpg",
+   "id": "c5b6fbd91ac9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 100,
+   "duration": "1:40"
+  },
+  {
+   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 08.12.2026",
+   "url": "https://www.youtube.com/watch?v=-ff1nDr1cX4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-08T16:49:14.000Z",
+   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Steinmeier: Siegmund muss Gesetze achten, Magdeburg: Protest gegen AfD, Renten-Reform: Entscheidung später, Chanukka: Juden feiern Lichterfest, Das Wetter https://www.tagesschau.de",
+   "thumb": "https://i2.ytimg.com/vi/-ff1nDr1cX4/hqdefault.jpg",
+   "id": "fc65f4856894",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 578,
+   "duration": "9:38"
+  },
+  {
+   "title": "LBC callers react as the mother of Henry Nowak's killer faces deportation",
+   "url": "https://www.youtube.com/watch?v=FrgT-iEhcnU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T16:34:13.000Z",
+   "summary": "Shelagh Fogarty and LBC callers react as the mother of Henry Nowak's killer is detained under immigration powers. Kiran Kaur was jailed in July for assisting an offender when she took the murder weapon from the crime scene back to the family home nearby. Her son Vickrum Digwa…",
+   "thumb": "https://i3.ytimg.com/vi/FrgT-iEhcnU/hqdefault.jpg",
+   "id": "9a478da411c5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1692,
+   "duration": "28:12"
+  },
+  {
+   "title": "Schule, Justiz, Polizei: Was die AfD-Landesregierung in Sachsen-Anhalt bestimmen darf",
+   "url": "https://www.youtube.com/watch?v=2iIgtD91q-Y",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-08T16:03:22.000Z",
+   "summary": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Die Wahl von Ulrich Siegmund stellt in vielerlei…",
+   "thumb": "https://i3.ytimg.com/vi/2iIgtD91q-Y/hqdefault.jpg",
+   "id": "339b45821fbd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 289,
+   "duration": "4:49"
+  },
+  {
+   "title": "The shocking discoveries parents made of their child's online life | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=x9tBoeFNXEk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T15:42:47.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 8th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
+   "thumb": "https://i1.ytimg.com/vi/x9tBoeFNXEk/hqdefault.jpg",
+   "id": "249d6ad94baf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1"
+  },
+  {
+   "title": "Why North Korean Tank Commanders Are Shocked by American Video Games (Marathon)",
+   "url": "https://www.youtube.com/watch?v=VAmqdTrtaqE",
+   "source": "The NK guys",
+   "feedId": "yt-the-nk-guys",
+   "type": "video",
+   "tags": [
+    "culture"
+   ],
+   "published": "2026-12-08T15:00:11.000Z",
+   "summary": "Ex-North Korean Tank Commanders Kwon Hyo-jin & Jung Min-woo and Kim Jong Un's elite bodyguards Kang Jin & Kang Yoon-chul fact-check the invasion in Call of Duty: Modern Warfare 4 and react to GTA 6 for the first time. 00:00 React to Call of Duty Modern Warfare 4 14:35 React to…",
+   "thumb": "https://i3.ytimg.com/vi/VAmqdTrtaqE/hqdefault.jpg",
+   "id": "2f2f7d8cd030",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 4119,
+   "duration": "1:08:39"
+  },
+  {
+   "title": "„Das Vertrauen ist dahin“: Zerbricht jetzt die CDU nach der AfD-Ministerpräsidentenwahl?",
+   "url": "https://www.youtube.com/watch?v=OBZISyO2VOk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-08T14:40:14.000Z",
+   "summary": "Der AfD-Politiker Siegmund ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden. Er bekam im zweiten Wahlgang 44 Stimmen - fünf mehr, als die AfD Abgeordnete hat. Der Landesverband wird als gesichert rechtsextremistisch eingestuft. Ulrich Siegmund ist in…",
+   "thumb": "https://i4.ytimg.com/vi/OBZISyO2VOk/hqdefault.jpg",
+   "id": "0d452999670f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 204,
+   "duration": "3:24"
+  },
+  {
+   "title": "Zwischen Demut und Trotz: Wie die Parteien auf den AfD-Sieg reagieren",
+   "url": "https://www.youtube.com/watch?v=uaGlrv_sF_s",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-08T14:33:54.000Z",
+   "summary": "Die AfD stellt mit Ulrich Siegmund in Sachsen-Anhalt erstmals einen Ministerpräsidenten. Die Wahl hat sehr unterschiedliche Reaktionen ausgelöst. Während die AfD jubelt, überwiegt bei Vertretern anderer Parteien und der Zivilgesellschaft Entsetzen. Bundespräsident Frank-Walter…",
+   "thumb": "https://i2.ytimg.com/vi/uaGlrv_sF_s/hqdefault.jpg",
+   "id": "afc12b42f1dc",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 147,
+   "duration": "2:27"
+  },
+  {
+   "title": "Kemi Badenoch refuses to apologise for consent joke aimed at Labour MPs",
+   "url": "https://www.youtube.com/watch?v=0lcvr9_NeAE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T14:30:34.000Z",
+   "summary": "James O'Brien is joined by Natasha Clark to react as Kemi Badenoch refuses to apologise after her 'when a woman says no' jibe towards Labour MPs. The Tory leader made the remark during Monday’s debate on the Government’s European Partnership Bill. She declined to take further…",
+   "thumb": "https://i1.ytimg.com/vi/0lcvr9_NeAE/hqdefault.jpg",
+   "id": "a0ddd0716f38",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 599,
+   "duration": "9:59"
+  },
+  {
+   "title": "OMG: Trump POSTED THIS, He RESPONDED!",
+   "url": "https://www.youtube.com/watch?v=X7TFJ1c2d7U",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T14:00:15.000Z",
+   "summary": "Luke discusses James Carville's response to Trump's Truth Social post about him. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/X7TFJ1c2d7U/hqdefault.jpg",
+   "id": "c432b8ad26c1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 526,
+   "duration": "8:46"
+  },
+  {
+   "title": "WATCH: Brexiteer MPs RAGE at Burnham’s EU alignment plan in Commons debate",
+   "url": "https://www.youtube.com/watch?v=6NcjMbqFpMs",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-08T13:38:09.000Z",
+   "summary": "Labour's Brexit Bill passed its first stage last night, granting ministers the power to adopt swathes of EU legislation to deliver the deals unveiled by the Andy Burnham last month. Naturally, some of Brexit's biggest fans came to the House to share their horror at such a plan.…",
+   "thumb": "https://i3.ytimg.com/vi/6NcjMbqFpMs/hqdefault.jpg",
+   "id": "ffbd3aaca00e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1194,
+   "duration": "19:54"
+  },
+  {
+   "title": "How risky is it to give more missiles to Ukraine?",
+   "url": "https://www.youtube.com/watch?v=XZNyiOM1fMo",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T13:23:39.000Z",
+   "summary": "Andy Burnham is set to confirm the delivery of more long-range missiles to Ukraine after welcoming Volodymyr Zelenskyy to Downing Street. Britain has supplied Ukraine with Storm Shadow missiles since 2023. Should Britain stand up to Russia - or would we just be putting…",
+   "thumb": "https://i1.ytimg.com/vi/XZNyiOM1fMo/hqdefault.jpg",
+   "id": "a85bce85171d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 625,
+   "duration": "10:25"
+  },
+  {
+   "title": "Visibly P*SSED Fox Host LETS VANCE HAVE IT On Air!",
+   "url": "https://www.youtube.com/watch?v=hXM73M2EORQ",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-08T04:45:13.000Z",
+   "summary": "Luke discusses Brian Kilmeade's latest take on JD Vance. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i1.ytimg.com/vi/hXM73M2EORQ/hqdefault.jpg",
+   "id": "1cf2ec9a44d7",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1097,
+   "duration": "18:17"
+  },
+  {
    "title": "He humiliated Trump",
    "url": "https://www.youtube.com/watch?v=htQzRe3BQSM",
    "source": "Luke Beasley",
@@ -723,9 +1062,9 @@
    "summary": "Luke discusses a recent Volodymyr Zelenskyy interview. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i1.ytimg.com/vi/htQzRe3BQSM/hqdefault.jpg",
    "id": "8b3e1b1aadd1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 518,
    "duration": "8:38"
   },
@@ -744,9 +1083,9 @@
    "summary": "Joe Derosa, Heidi, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban - RECORDED– 11/30/2026…",
    "thumb": "https://i1.ytimg.com/vi/pPGXbaNqU4I/hqdefault.jpg",
    "id": "ab04ef442296",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 8031,
    "duration": "2:13:51"
   },
@@ -764,9 +1103,9 @@
    "summary": "Luke discusses Elon Musk's interview with Tim Pool. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i2.ytimg.com/vi/-Dy3RJXkEPY/hqdefault.jpg",
    "id": "69167cbd9f4f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 713,
    "duration": "11:53"
   },
@@ -784,9 +1123,9 @@
    "summary": "Luke discusses Cenk Uygur and Ana Kasparian's clash over elections. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i4.ytimg.com/vi/wrEpJS-5jMc/hqdefault.jpg",
    "id": "a920a052c478",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1136,
    "duration": "18:56"
   },
@@ -803,53 +1142,11 @@
    "summary": "Labour plans to ban under-16s from social media by May 2027. But what will the ban actually mean, and will it work? Seán and Ava break down the proposals, including which platforms could be affected, how age verification will work, and what restrictions could mean for teenagers…",
    "thumb": "https://i3.ytimg.com/vi/VGqGW-DSXqE/hqdefault.jpg",
    "id": "993ac53c040f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2802,
    "duration": "46:42"
-  },
-  {
-   "title": "tagesthemen 22:15 Uhr, 07.12.2026",
-   "url": "https://www.youtube.com/watch?v=OIredUX5Hyk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-07T22:29:01.000Z",
-   "summary": "tagesthemen 22:15 Uhr Vor Ministerpräsidentenwahl in Sachsen-Anhalt: Einigung von CDU und Grünen und SPD auf gemeinsame Kandidatin, Neuneinhalb Jahre Haft für 22-jährigen Pädokriminellen \"White Tiger\" für Mord über das Internet, Die Meinung, Zwei Jahre nach dem Sturz von Assads…",
-   "thumb": "https://i4.ytimg.com/vi/OIredUX5Hyk/hqdefault.jpg",
-   "id": "8cd9d1b42f89",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 2111,
-   "duration": "35:11"
-  },
-  {
-   "title": "HITZIGE DEBATTE um die MP-Wahl in SACHSEN-ANHALT bei Hart aber fair",
-   "url": "https://www.youtube.com/watch?v=ajneJQRt48A",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-07T21:39:10.000Z",
-   "summary": "Ulrich Siegmund von der AfD will sich am Dienstag zum Ministerpräsidenten wählen lassen. Ausschlaggebend wird sein, ob es Überläufer aus der CDU gibt und wie sich das BSW verhält. Was würde eine AfD-Regierung für die Menschen in Sachsen-Anhalt bedeuten, wie würde sie…",
-   "thumb": "https://i2.ytimg.com/vi/ajneJQRt48A/hqdefault.jpg",
-   "id": "652d50c809f7",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 759,
-   "duration": "12:39"
   },
   {
    "title": "Is a Russian attack imminent? | Former head of MI6 takes your calls",
@@ -865,9 +1162,9 @@
    "summary": "Former MI6 Chief Sir Richard Dearlove joins Tom Swarbrick to take your calls on the Russian threat, the UK’s defence spending and what Trump’s ‘friendship’ with Putin means for the rest of the world. When asked about the threat of attacks from state actors on the UK, Dearlove…",
    "thumb": "https://i3.ytimg.com/vi/2WOnj9Sw5HU/hqdefault.jpg",
    "id": "0ef0b5a9ad7e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2306,
    "duration": "38:26"
   },
@@ -884,114 +1181,11 @@
    "summary": "Watch the Duke Blue Devils take on the Arizona Wildcats in the first-ever 47th annual The Onion Holiday Bowl. Live from Snapdragon Stadium in San Diego, CA. December 28th at 5pm ET. Only on The CW. Become an Onion member while it's still optional:…",
    "thumb": "https://i2.ytimg.com/vi/-bggAO-_qbM/hqdefault.jpg",
    "id": "a03b0b85dd26",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 31,
    "duration": "0:31"
-  },
-  {
-   "title": "Why Britain's life expectancy rankings are dwindling | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=J05QBIGKb0o",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T20:00:12.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 7th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
-   "thumb": "https://i3.ytimg.com/vi/J05QBIGKb0o/hqdefault.jpg",
-   "id": "dcff28420671",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 8632,
-   "duration": "2:23:52"
-  },
-  {
-   "title": "Kriege im Nahen Osten und der Ukraine: Rüstungsfirmen verzeichnen Rekordumsätze",
-   "url": "https://www.youtube.com/watch?v=qKpyQ8sVnsY",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-07T19:50:16.000Z",
-   "summary": "Angesichts der Kriege in der Ukraine und im Nahen Osten verzeichnen Rüstungsfirmen Rekordumsätze. Das Stockholmer Friedensforschungsinstitut SIPRI hat heute Zahlen für das vergangene Jahr veröffentlicht. Weltweit stiegen die Umsätze danach um 7,7 Prozent. Den höchsten Zuwachs,…",
-   "thumb": "https://i2.ytimg.com/vi/qKpyQ8sVnsY/hqdefault.jpg",
-   "id": "75742491b076",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 108,
-   "duration": "1:48"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 07.12.2026",
-   "url": "https://www.youtube.com/watch?v=G_aOTCE3R3g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-07T19:30:51.000Z",
-   "summary": "tagesschau 20:00 Uhr Mögliche Gegenkandidaten und Protestankündigungen gegen AfD vor Ministerpräsidentenwahl in Sachsen-Anhalt, Neuneinhalb Jahre Jugendstrafe für 22-jährigen Pädokriminellen \"White Tiger\" für unter anderem Mord über das Internet, Krise in der…",
-   "thumb": "https://i4.ytimg.com/vi/G_aOTCE3R3g/hqdefault.jpg",
-   "id": "0a80e9c5b685",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 997,
-   "duration": "16:37"
-  },
-  {
-   "title": "Mercedes-Benz: Werke in Deutschland bleiben erhalten — aber Beschäftigte sollen länger arbeiten",
-   "url": "https://www.youtube.com/watch?v=NVTETBPuIP0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-07T19:17:31.000Z",
-   "summary": "Es war eine Einigung, die aufhorchen ließ: Mercedes-Benz will mehr als sieben Milliarden Euro investieren und — anders als angedacht — vorerst keine Werke in Deutschland schließen. Dafür sollen die Beschäftigten unter anderem länger arbeiten. Noch aber müssen die Gremien über…",
-   "thumb": "https://i3.ytimg.com/vi/NVTETBPuIP0/hqdefault.jpg",
-   "id": "a4c7dd5953b9",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 102,
-   "duration": "1:42"
-  },
-  {
-   "title": "Defence Secretary addresses fears of possible Russian attacks",
-   "url": "https://www.youtube.com/watch?v=c7qelMYagsM",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T19:09:56.000Z",
-   "summary": "Volodymyr Zelenskyy has said that Russia hates the UK and warned that Moscow is preparing hybrid attacks targeting financial markets. The Ukrainian president is in the UK ahead of a summit on Crimea at which dozens of parliamentarians are expected to show solidarity with Kyiv.…",
-   "thumb": "https://i4.ytimg.com/vi/c7qelMYagsM/hqdefault.jpg",
-   "id": "028d52aa079a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1117,
-   "duration": "18:37"
   },
   {
    "title": "20 LEAKED Games That Excite US",
@@ -1006,9 +1200,9 @@
    "summary": "The video game world is riddled with leaks. If they can be believed, here are some potential games worth caring about. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:41 Number 20 2:48 Number 19 4:05 Number 18 5:49 Number 17 7:29 Number 16…",
    "thumb": "https://i3.ytimg.com/vi/B_i4IfMqrME/hqdefault.jpg",
    "id": "e43a1624004b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1688,
    "duration": "28:08"
   },
@@ -1026,51 +1220,11 @@
    "summary": "Tammy, Mike, and Judah enter the Tank seeking $250,000 for 10% of Essence, a wearable nasal diffuser designed to keep unpleasant smells at bay with a steady stream of essential oils. From Season 16 Episode 17 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu…",
    "thumb": "https://i3.ytimg.com/vi/V-KAgYoupe4/hqdefault.jpg",
    "id": "e8b1ff2a370d",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 541,
-   "duration": "9:01"
-  },
-  {
-   "title": "Eisenkot 'set to form new government'... without Netanyahu",
-   "url": "https://www.youtube.com/watch?v=P7u1Pb_8U88",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T17:00:24.000Z",
-   "summary": "Ex-military chief Gadi Eisenkot has announced a new Israeli government, ousting current PM Benjamin Netanyahu. The parliamentary vote of confidence in his new government will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat…",
-   "thumb": "https://i1.ytimg.com/vi/P7u1Pb_8U88/hqdefault.jpg",
-   "id": "4ee87a395be4",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 615,
-   "duration": "10:15"
-  },
-  {
-   "title": "Can the UK expect a Russian attack?",
-   "url": "https://www.youtube.com/watch?v=snDg47RmjZA",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T16:00:29.000Z",
-   "summary": "Volodymyr Zelenskyy has said that Russia hates the UK and warned that Moscow is preparing hybrid attacks targeting financial markets. Shelagh Fogarty is joined by Former UK Defence Attaché at the British Embassy in Moscow (2019–2022) and in Kyiv (2008–2011) John Foreman. The…",
-   "thumb": "https://i4.ytimg.com/vi/snDg47RmjZA/hqdefault.jpg",
-   "id": "f339a06af1d2",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 898,
-   "duration": "14:58"
+   "durationSec": 541,
+   "duration": "9:01"
   },
   {
    "title": "My two worst fears, in one place.",
@@ -1090,46 +1244,6 @@
    "why": "0",
    "durationSec": 972,
    "duration": "16:12"
-  },
-  {
-   "title": "LOL: Ai Agent Sends Alex Jones into COMPLETE MELTDOWN!",
-   "url": "https://www.youtube.com/watch?v=nWltuuA8dhY",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T02:30:27.000Z",
-   "summary": "Luke and David discuss Alex Jones' argument with an AI chatbot. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i3.ytimg.com/vi/nWltuuA8dhY/hqdefault.jpg",
-   "id": "331d8b087812",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 602,
-   "duration": "10:02"
-  },
-  {
-   "title": "It's happened again.",
-   "url": "https://www.youtube.com/watch?v=YyJTxSd7WIM",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-07T00:30:06.000Z",
-   "summary": "Luke and David discuss Trump's clash with Kaitlan Collins. Luke’s co-host in this video is David Mauricio! Check him out here: https://www.youtube.com/@David_Mauricioo Want to support the show and gain access to a daily bonus show? Become a member here:…",
-   "thumb": "https://i2.ytimg.com/vi/YyJTxSd7WIM/hqdefault.jpg",
-   "id": "38105fccb5ac",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 614,
-   "duration": "10:14"
   },
   {
    "title": "GTA 6: 20 Things Players HATE",
@@ -1528,25 +1642,6 @@
    "duration": "15:23"
   },
   {
-   "title": "Rayman Legends Retold - Before You Buy",
-   "url": "https://www.youtube.com/watch?v=Ps1SxFLp2qM",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-03T23:25:13.000Z",
-   "summary": "Rayman Legends Retold (PC, PS5, Xbox Series X/S, Nintendo Switch 2) is a remake/re-release of the classic 2013 platformer. Let's talk.",
-   "thumb": "https://i1.ytimg.com/vi/Ps1SxFLp2qM/hqdefault.jpg",
-   "id": "bca26d3cd49d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 722,
-   "duration": "12:02"
-  },
-  {
    "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
    "url": "https://www.youtube.com/watch?v=Yv5SAWrIxWQ",
    "source": "The Onion",
@@ -1703,25 +1798,6 @@
    "why": "0",
    "durationSec": 1188,
    "duration": "19:48"
-  },
-  {
-   "title": "I Know The Truth About Israel’s Gaza Ceasefire | How Power Works",
-   "url": "https://www.youtube.com/watch?v=ZGM57rExhwc",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-03T14:03:39.000Z",
-   "summary": "More than a year after Israel's ceasefire in Gaza, UNICEF's Jonathan Veitch breaks down the impact for the people of Gaza. He describes the devastating conditions facing children entering another winter in tents, the ongoing problems with food insecurity and malnutrition, and…",
-   "thumb": "https://i3.ytimg.com/vi/ZGM57rExhwc/hqdefault.jpg",
-   "id": "02bd40192696",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1136,
-   "duration": "18:56"
   },
   {
    "title": "Turned Her Doctor Into Content... Now She's Crying About Her Lost Surgery",
@@ -1980,25 +2056,6 @@
    "why": "0",
    "durationSec": 8772,
    "duration": "2:26:12"
-  },
-  {
-   "title": "Mad At School For Not Raising Her Kids",
-   "url": "https://www.youtube.com/watch?v=BegSF7aOW6k",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-11-30T18:26:27.000Z",
-   "summary": "Mom goes on rant over how useless her son's elementary teachers thinking the internet would side with her. It did not. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM…",
-   "thumb": "https://i3.ytimg.com/vi/BegSF7aOW6k/hqdefault.jpg",
-   "id": "114243ab058d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 629,
-   "duration": "10:29"
   },
   {
    "title": "Ego, Arrogance, and Ruin: Battle of Muret (1213)",
@@ -2465,25 +2522,6 @@
    "duration": "21:24"
   },
   {
-   "title": "Very Important People Season 4 Trailer [Dropout Exclusive Series]",
-   "url": "https://www.youtube.com/watch?v=gOB45dCDJ3Y",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-25T18:30:34.000Z",
-   "summary": "Get ready for more fun, hard-hitting questions, wild interviews, and of course more Vic. Very Important season 4 premieres December 10th, only on Dropout. Catch up on past seasons of Very Important People by signing up for Dropout:…",
-   "thumb": "https://i4.ytimg.com/vi/gOB45dCDJ3Y/hqdefault.jpg",
-   "id": "c012157426ef",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 77,
-   "duration": "1:17"
-  },
-  {
    "title": "China’s economy explained: why Beijing needs a new growth model | The Economist",
    "url": "https://www.youtube.com/watch?v=1fmKwvhvLWY",
    "source": "The Economist",
@@ -2584,26 +2622,7 @@
    "why": "0",
    "durationSec": 483,
    "duration": "8:03"
-  },
-  {
-   "title": "Are Men Consuming Too Much Porn At Full Volume On The Bus?",
-   "url": "https://www.youtube.com/watch?v=r4sw06_o12Y",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-11-24T18:00:35.000Z",
-   "summary": "Is this an epidemic, or is regular porn consumption simply a natural part of one's daily commute? Our In The Know panel debates. Become an Onion member while it's still optional: http://membership.theonion.com/?campaign=701cx000013VpTpAAK Powered By Forge Virtual Studios",
-   "thumb": "https://i3.ytimg.com/vi/r4sw06_o12Y/hqdefault.jpg",
-   "id": "4891e339ff23",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 255,
-   "duration": "4:15"
   }
  ],
- "contentHash": "3ef62fb2f926"
+ "contentHash": "579d66822c36"
 }
