@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-09T21:18:02.828Z",
+ "generated": "2026-12-10T14:34:10.857Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
   "items": 99,
   "duplicatesMerged": 0,
-  "lengthsKnown": 98,
-  "lengthLookups": 68,
-  "lengthFailures": 1,
+  "lengthsKnown": 99,
+  "lengthLookups": 12,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 1
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -633,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -653,16 +649,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-xbox",
@@ -671,7 +669,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -712,6 +710,230 @@
  ],
  "items": [
   {
+   "title": "Treffen der Ministerpräsidenten: Wie die Länderchefs mit Siegmund umgehen",
+   "url": "https://www.youtube.com/watch?v=FAYHPMjoBEA",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T14:25:47.000Z",
+   "summary": "Zwei Tage nach seiner Wahl zum Ministerpräsidenten von Sachsen-Anhalt gibt es heute in Berlin eine Premiere für Ulrich Siegmund: Der AfD-Politiker ist bei der Ministerpräsidentenkonferenz dabei. Das Aufeinandertreffen mit den anderen Regierungschefs war am Vormittag aber kürzer…",
+   "thumb": "https://i3.ytimg.com/vi/FAYHPMjoBEA/hqdefault.jpg",
+   "id": "0d8779b413f0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 496,
+   "duration": "8:16"
+  },
+  {
+   "title": "It’s happening",
+   "url": "https://www.youtube.com/watch?v=aQgU5ESL3Dg",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T14:00:21.000Z",
+   "summary": "Luke discusses Jon Ossoff's interview with TMZ DC. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i2.ytimg.com/vi/aQgU5ESL3Dg/hqdefault.jpg",
+   "id": "c19526f40795",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 496,
+   "duration": "8:16"
+  },
+  {
+   "title": "Mixed Martial Arts: Warum der Kampfsport immer beliebter wird | tagesthemen mittendrin",
+   "url": "https://www.youtube.com/watch?v=-u1q4WD2DKM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T13:57:36.000Z",
+   "summary": "Bei Mixed Martial Arts - kurz: MMA - werden mehrere Kampfsportarten miteinander kombiniert. In den USA füllen die Kämpfe riesige Hallen. Inzwischen gibt es dafür auch bei uns in Deutschland ein größeres Publikum. Wir haben eine MMA-Sportlerin in Tübingen begleitet - sie will…",
+   "thumb": "https://i2.ytimg.com/vi/-u1q4WD2DKM/hqdefault.jpg",
+   "id": "e2a5276a38c5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 249,
+   "duration": "4:09"
+  },
+  {
+   "title": "Labour Have a Problem With AI | How Power Works",
+   "url": "https://www.youtube.com/watch?v=evx50TTwWCU",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-10T13:22:50.000Z",
+   "summary": "Labour's AI revolution was supposed to transform the British economy. But how did the government arrive at this strategy, who helped shape it, and whose interests are being served? Journalist Ben Smoke has spent 18 months investigating the Labour government's AI policy,…",
+   "thumb": "https://i2.ytimg.com/vi/evx50TTwWCU/hqdefault.jpg",
+   "id": "71809f53152b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 889,
+   "duration": "14:49"
+  },
+  {
+   "title": "Social-Media-Verbot in Australien: ARD-Korrespondentin zur Bilanz nach einem Jahr",
+   "url": "https://www.youtube.com/watch?v=7NZZDzGdSTM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T10:58:03.000Z",
+   "summary": "In vielen Ländern wird seit Jahren darüber diskutiert, ob Kinder und Jugendliche soziale Medien nutzen sollten. Genau heute vor einem Jahr ist Australien vorgeprescht: TikTok, Instagram und Co müssen Konten von unter 16-Jährigen löschen. Andernfalls drohen empfindliche Strafen.…",
+   "thumb": "https://i4.ytimg.com/vi/7NZZDzGdSTM/hqdefault.jpg",
+   "id": "4fc36faacce7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 344,
+   "duration": "5:44"
+  },
+  {
+   "title": "Neuregelung der Organspende: Was die neue Widerspruchslösung ändert",
+   "url": "https://www.youtube.com/watch?v=sZ6a3Vf9B8g",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T10:44:47.000Z",
+   "summary": "Nach jahrelangen Debatten über Regelungen zu Organspenden hat der Bundestag gestern die Widerspruchslösung beschlossen. Demnach gelten ab 2030 alle Menschen in Deutschland automatisch als Spender:in nach dem Tod - außer sie haben aktiv widersprochen. Hintergrund dieser Regelung…",
+   "thumb": "https://i4.ytimg.com/vi/sZ6a3Vf9B8g/hqdefault.jpg",
+   "id": "963aefe16f2c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 287,
+   "duration": "4:47"
+  },
+  {
+   "title": "SPD-Vorsitz: Manuela Schwesig will Teil einer Doppelspitze werden",
+   "url": "https://www.youtube.com/watch?v=y9fORlh_Jug",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T10:10:00.000Z",
+   "summary": "Manuela Schwesig, die Ministerpräsidentin von Mecklenburg-Vorpommern, will Vorsitzende der SPD werden. Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Zuvor hatte bereits Ex-Arbeitsminister Heil seine Kandidatur für die Parteispitze…",
+   "thumb": "https://i2.ytimg.com/vi/y9fORlh_Jug/hqdefault.jpg",
+   "id": "6ab46fa5d5a2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 116,
+   "duration": "1:56"
+  },
+  {
+   "title": "She actually did this",
+   "url": "https://www.youtube.com/watch?v=4GjO3HApiuA",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T03:25:32.000Z",
+   "summary": "Luke discusses Natalie Harp's crazy email to Fed officials. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i1.ytimg.com/vi/4GjO3HApiuA/hqdefault.jpg",
+   "id": "2a51db8bc0a8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 468,
+   "duration": "7:48"
+  },
+  {
+   "title": "MAGA Fox Hosts Start SCREAMING at Co-Host as She EXPOSES TRUMP!",
+   "url": "https://www.youtube.com/watch?v=7MhQHqLr1hU",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T01:25:32.000Z",
+   "summary": "Luke discusses the latest goings-on of Fox News. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i4.ytimg.com/vi/7MhQHqLr1hU/hqdefault.jpg",
+   "id": "4899fca73d3e",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1691,
+   "duration": "28:11"
+  },
+  {
+   "title": "This is f***ed up",
+   "url": "https://www.youtube.com/watch?v=yrW0AbhXgY8",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-09T23:25:18.000Z",
+   "summary": "Luke discusses Mitch McConnell finally speaking on the Senate floor. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/yrW0AbhXgY8/hqdefault.jpg",
+   "id": "3a4618257e70",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 632,
+   "duration": "10:32"
+  },
+  {
+   "title": "DISTURBING SH*T on Barron Trump’s Friend",
+   "url": "https://www.youtube.com/watch?v=6dU_gAQT7-U",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-09T21:25:19.000Z",
+   "summary": "Luke discusses Andrew Tate's new charges. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i3.ytimg.com/vi/6dU_gAQT7-U/hqdefault.jpg",
+   "id": "d44587061461",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 625,
+   "duration": "10:25"
+  },
+  {
    "title": "Hatred of the BBC, brought to you by those who destroy good things | James O’Brien - The Whole Show",
    "url": "https://www.youtube.com/watch?v=x5yqgUv04DY",
    "source": "LBC",
@@ -725,72 +947,11 @@
    "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 9th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
    "thumb": "https://i1.ytimg.com/vi/x5yqgUv04DY/hqdefault.jpg",
    "id": "9ad8ca94b6dc",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
-  },
-  {
-   "title": "Finanzexperte Christian W. Röhl zum Altersvorsorgedepot",
-   "url": "https://www.youtube.com/watch?v=LRMGDM_-How",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-09T20:36:33.000Z",
-   "summary": "Das Altersvorsorgedepot startet im Januar, es löst die Riester-Rente ab. Dabei gibt es für jeden eingezahlten Euro künftig 50 Cent vom Staat dazu - bis zu einer Höhe von 360 Euro. Bei einem Sparbeitrag von 360 Euro bis 1800 Euro im Jahr gibt es noch 25 Cent staatliche Förderung…",
-   "thumb": "https://i1.ytimg.com/vi/LRMGDM_-How/hqdefault.jpg",
-   "id": "65fc262d4e79",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 478,
-   "duration": "7:58"
-  },
-  {
-   "title": "Manuela Schwesig will als SPD-Vorsitzende den „Vormarsch der AfD\" aufhalten | tagesthemen-Interview",
-   "url": "https://www.youtube.com/watch?v=yqDBj9qnB7Y",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-09T20:19:59.000Z",
-   "summary": "Manuela Schwesig will SPD-Vorsitzende werden. Die Ministerpräsidentin von Mecklenburg-Vorpommern kündigte ihre Kandidatur am Mittwochabend auf Instagram an. Sie habe den Termin der Bekanntgabe bewusst gewählt. In ihrem achtminütigen Video machte sie deutlich, dass sie eine…",
-   "thumb": "https://i2.ytimg.com/vi/yqDBj9qnB7Y/hqdefault.jpg",
-   "id": "743ec1ae3fa4",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 432,
-   "duration": "7:12"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 09.12.2026",
-   "url": "https://www.youtube.com/watch?v=yN79Rk88WHI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-09T19:47:39.000Z",
-   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:21 Erster Tag nach der Wahl des ersten AfD-Ministerpräsidenten in Sachsen-Anhalt 05:29 Was die AfD ohne Mehrheit umsetzen…",
-   "thumb": "https://i2.ytimg.com/vi/yN79Rk88WHI/hqdefault.jpg",
-   "id": "f5270ac1212a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 974,
-   "duration": "16:14"
+   "why": "0",
+   "durationSec": 8953,
+   "duration": "2:29:13"
   },
   {
    "title": "Is the US 'sleepwalking into an AI disaster'? | Simon Marks reacts",
@@ -806,9 +967,9 @@
    "summary": "Simon Marks joins Andrew Marr to discuss the Microsoft president's stark warning to the US government. This comes as British companies are being urged to take \"immediate action\" to protect their systems against a critical vulnerability affecting Microsoft. In a blog post on…",
    "thumb": "https://i3.ytimg.com/vi/BodV1RwAwlU/hqdefault.jpg",
    "id": "e280f901f92c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 403,
    "duration": "6:43"
   },
@@ -827,32 +988,11 @@
    "summary": "We were honored to sponsor this debate, follow Uncensored America for more banger debates! https://www.youtube.com/@UncensoredAmerica Tickets to Nick Matau Vs Daniel Bannoura on Israel/Palestine at DEBATECON X in Dallas TX on February 20/21st:…",
    "thumb": "https://i4.ytimg.com/vi/Ckvrpk2ZEhM/hqdefault.jpg",
    "id": "6a39a756e2cd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 6278,
    "duration": "1:44:38"
-  },
-  {
-   "title": "Organspende: Gilt in Deutschland bald die Widerspruchslösung?",
-   "url": "https://www.youtube.com/watch?v=vQZnD9ismkI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-09T18:34:10.000Z",
-   "summary": "Heute wird der Bundestag entscheiden, ob für eine Organspende künftig ausreicht, dass potenzielle Spender:innen nicht ausdrücklich widersprochen haben. Ob das allein zu Verbesserungen führen würde, ist umstritten. Mehr dazu:…",
-   "thumb": "https://i3.ytimg.com/vi/vQZnD9ismkI/hqdefault.jpg",
-   "id": "8ab4a7a0f08b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 215,
-   "duration": "3:35"
   },
   {
    "title": "Spam Likely Trailer [New Dropout Series]",
@@ -867,9 +1007,9 @@
    "summary": "There's nothing scarier than a call from an unknown number... unless it's from us. Welcome to Spam Likely— the prank call game show where we give strangers money for wasting their time. New series premieres January 8th, only on Dropout. Welcome to the Dropout channel! You can…",
    "thumb": "https://i1.ytimg.com/vi/TQ4OJZ03xJs/hqdefault.jpg",
    "id": "500ff71e3179",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 117,
    "duration": "1:57"
   },
@@ -886,14 +1026,14 @@
    "summary": "Bet $75 and get 12 issues of The Onion newspaper delivered straight to your mailbox! It's a lock! https://onionmembership.com/sports",
    "thumb": "https://i2.ytimg.com/vi/Q-COhnQQjFw/hqdefault.jpg",
    "id": "e75405262d0d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 30,
    "duration": "0:30"
   },
   {
-   "title": "Easy German Vlog: A Trip to Greifswald",
+   "title": "A Daytrip to Greifswald in Slow German",
    "url": "https://www.youtube.com/watch?v=xwR7OV-obJ8",
    "source": "Easy German",
    "feedId": "yt-easy-german",
@@ -906,9 +1046,9 @@
    "summary": "Practise German articles with the Gender Trainer in the Seedlang app: https://seedlang.com/promotion/seg-323 --- LEARN MORE GERMAN WITH US: 💡 JOIN OUR COMMUNITY: https://easygerman.link/membership_seg323 🎧 LISTEN TO OUR PODCAST: http://www.easygerman.fm 📬 SUBSCRIBE TO OUR…",
    "thumb": "https://i1.ytimg.com/vi/xwR7OV-obJ8/hqdefault.jpg",
    "id": "ea1391901e14",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 976,
    "duration": "16:16"
   },
@@ -925,9 +1065,9 @@
    "summary": "Some game companies screw up way less often than others. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:38 Number 20 1:55 Number 19 3:18 Number 18 4:47 Number 17 5:57 Number 16 8:20 Number 15 9:46 Number 14 10:53 Number 13 13:23 Number 12…",
    "thumb": "https://i1.ytimg.com/vi/8rLnLVakDP8/hqdefault.jpg",
    "id": "c0ec285a53b1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1759,
    "duration": "29:19"
   },
@@ -945,9 +1085,9 @@
    "summary": "LBC callers react as the Security Minister blamed Iran for a cyber attack on a British company. 00:00 | Caller Aftar says that Iran isn’t as much of a threat as the United States and questions whether we’re being ‘sold a narrative.’ 04:55 | Caller Dan agrees with Aftar and…",
    "thumb": "https://i3.ytimg.com/vi/rmErrlY_lvk/hqdefault.jpg",
    "id": "4cafcfb3f189",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1829,
    "duration": "30:29"
   },
@@ -964,9 +1104,9 @@
    "summary": "We are once again joined by Richie Jones from Ipsos to break down some exclusive polling done for JOE around class and identity in Britain. This week, Richie comes to us with the facts and figures surrounding perceptions of social mobility. Like PoliticsJOE? We need your…",
    "thumb": "https://i4.ytimg.com/vi/oFsTYae9DwM/hqdefault.jpg",
    "id": "f79450da8209",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2977,
    "duration": "49:37"
   },
@@ -981,12 +1121,12 @@
     "education"
    ],
    "published": "2026-12-09T17:15:28.000Z",
-   "summary": "Check out The Book https://mdsh.io/9e2wqxt5gc and use code SPARGO10 for 10% off. #thebook #hungrymindsbooks #howtorebuildcivilization #hungryminds #hungrymindsthebook Patreon: https://www.patreon.com/c/ChrisSpargo Ko-fi: https://ko-fi.com/chrisspargo",
+   "summary": "Check out The Book https://mdsh.io/9e2wqxt5gc and use code SPARGO10 for 10% off. #thebook #hungrymindsbooks #howtorebuildcivilization #hungryminds #hungrymindsthebook Patreon: https://www.patreon.com/c/ChrisSpargo Ko-fi: https://ko-fi.com/chrisspargo List of grill direct…",
    "thumb": "https://i2.ytimg.com/vi/Eo9VpK-I-WM/hqdefault.jpg",
    "id": "9d3449b2f6f8",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1152,
    "duration": "19:12"
   },
@@ -1004,32 +1144,11 @@
    "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
    "thumb": "https://i4.ytimg.com/vi/sBSehEdmeJA/hqdefault.jpg",
    "id": "08cca92fdac6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2687,
    "duration": "44:47"
-  },
-  {
-   "title": "AfD in Sachsen-Anhalt an der Macht: Reaktionen aus Polen und Frankreich",
-   "url": "https://www.youtube.com/watch?v=YwSIK38tiNc",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-09T16:57:26.000Z",
-   "summary": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei. Das Wall Street Journal sieht einen…",
-   "thumb": "https://i2.ytimg.com/vi/YwSIK38tiNc/hqdefault.jpg",
-   "id": "2c9b8bb02223",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 117,
-   "duration": "1:57"
   },
   {
    "title": "I ADAPTED CHAIREM ANIME INTO A REAL MANGA",
@@ -1042,12 +1161,12 @@
     "gaming"
    ],
    "published": "2026-12-09T16:32:15.000Z",
-   "summary": "you can pre-order Chairem Manga vol. 1 HERE (pre-orders are open through January 30th): http://chairem.com/",
+   "summary": "you can pre-order Chairem Manga vol. 1 HERE (pre-orders are open through January 30th): https://chairem.com/",
    "thumb": "https://i1.ytimg.com/vi/pGEuHxyHR_o/hqdefault.jpg",
    "id": "ef8d047ef440",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 215,
    "duration": "3:35"
   },
@@ -1065,31 +1184,11 @@
    "summary": "Shelagh Fogarty is joined by LBC reporters Bronwen Weatherby, Helen Hoddinott, and George Icke to breakdown the latest bouts of knife crime committed by young men and boys in the UK. A 14-year-old boy, who remains anonymous due to his age, has been found guilty of stabbing…",
    "thumb": "https://i3.ytimg.com/vi/nyGEnLEI-ho/hqdefault.jpg",
    "id": "cf04d79472a1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 569,
    "duration": "9:29"
-  },
-  {
-   "title": "LOL: Trump EMBARRASSES Haley Stevens RIGHT BEFORE MEETING!",
-   "url": "https://www.youtube.com/watch?v=mrS-YGoh154",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T16:00:33.000Z",
-   "summary": "Luke discusses Trump's reaction to his upcoming meeting with Haley Stevens. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/mrS-YGoh154/hqdefault.jpg",
-   "id": "eadd20e47e43",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 547,
-   "duration": "9:07"
   },
   {
    "title": "Don't Take Investment Advice From YouTube Comments",
@@ -1102,12 +1201,12 @@
     "entertainment"
    ],
    "published": "2026-12-09T15:00:43.000Z",
-   "summary": "Be careful who you listen to in your comments! Thank you AnyDesk, Huntress and Netcraft for making Operation Broken Ledger a success! The scambaiters involved in the event were: @budbuffyscambaits @maybulls.corral @DanGScambaits @dexeffects @DEYOCLUB @ruckfobocalls…",
+   "summary": "Be careful who you believe in your comments! Thank you AnyDesk, Huntress and Netcraft for making Operation Broken Ledger a success! The scambaiters involved in the event were: @JimBrowning @budbuffyscambaits @maybulls.corral @DanGScambaits @dexeffects @DEYOCLUB @ruckfobocalls…",
    "thumb": "https://i2.ytimg.com/vi/y7RRbNjJ9mM/hqdefault.jpg",
    "id": "4a589890a9b6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 689,
    "duration": "11:29"
   },
@@ -1125,31 +1224,11 @@
    "summary": "Shelagh Fogarty is joined by LBC's Natasha Clark, who was at security minister Dan Jarvis' conference in which he revealed that Iran is 'highly likely' to have launched the cyber attack that disrupted British firms. Mr Jarvis warned the country faces “a time of national…",
    "thumb": "https://i2.ytimg.com/vi/qThe9i8W7NY/hqdefault.jpg",
    "id": "4bb4e0fdafa0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 805,
    "duration": "13:25"
-  },
-  {
-   "title": "This is terrifying",
-   "url": "https://www.youtube.com/watch?v=iOXiQqzU42g",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T14:00:39.000Z",
-   "summary": "Luke discusses Obama recounting his meeting with Elon Musk. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/iOXiQqzU42g/hqdefault.jpg",
-   "id": "ded27b0ae81d",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 601,
-   "duration": "10:01"
   },
   {
    "title": "Andy Burnham's TENSE CLASH with Kemi Badenoch over BBC \"poll tax\" at PMQs",
@@ -1164,9 +1243,9 @@
    "summary": "Kemi Badenoch takes on Prime Minister Andy Burnham at Prime Minister's Questions, demanding answers over the government's plans to change how the BBC is funded. The Conservative leader repeatedly challenges Burnham to rule out a series of potential new charges, including a…",
    "thumb": "https://i2.ytimg.com/vi/iSJ6Q46QJ3M/hqdefault.jpg",
    "id": "2c18f99dfb3f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 812,
    "duration": "13:32"
   },
@@ -1185,71 +1264,11 @@
    "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 Spain has recently elected a right-wing government with one of the…",
    "thumb": "https://i4.ytimg.com/vi/gHDxuQqdLDo/hqdefault.jpg",
    "id": "41817e8125f0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 533,
    "duration": "8:53"
-  },
-  {
-   "title": "I DID NOT Want to Talk About This",
-   "url": "https://www.youtube.com/watch?v=zZivt6uq5uk",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T04:20:36.000Z",
-   "summary": "Luke discusses the recent controversy surrounding Natalie Harp. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i3.ytimg.com/vi/zZivt6uq5uk/hqdefault.jpg",
-   "id": "b78d1a8a5b92",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1013,
-   "duration": "16:53"
-  },
-  {
-   "title": "INSANE Trump Assassination Attempt Story BLOWS UP!",
-   "url": "https://www.youtube.com/watch?v=yd9C31ovoWI",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T02:20:17.000Z",
-   "summary": "Luke discusses a MAGA conspiracy that he came across recently. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/yd9C31ovoWI/hqdefault.jpg",
-   "id": "be6a63dccd44",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 964,
-   "duration": "16:04"
-  },
-  {
-   "title": "OMG: Fox Hosts VISIBLY RATTLED as They CRY About AOC News!",
-   "url": "https://www.youtube.com/watch?v=Lrxug0czm3s",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T00:20:15.000Z",
-   "summary": "Luke discusses Fox News' reaction to AOC's Senate announcement. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/Lrxug0czm3s/hqdefault.jpg",
-   "id": "fd218467fb39",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 955,
-   "duration": "15:55"
   },
   {
    "title": "I AM THE ANNOUNCER IN VAMPIRE SURVIVORS",
@@ -1840,25 +1859,6 @@
    "why": "0",
    "durationSec": 981,
    "duration": "16:21"
-  },
-  {
-   "title": "Oxford Students Take to the Streets against Race Scientist Nathan Cofnas | On the Ground",
-   "url": "https://www.youtube.com/watch?v=x3hgGhNObnQ",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-04T14:00:03.000Z",
-   "summary": "Oxford University becomes the scene of a furious confrontation as students, activists and anti-fascist protesters gather to oppose a talk by Nathan Cofnas, the self-described race realist whose reporting on the late Cambridge professor Jason Arday sparked a major controversy.…",
-   "thumb": "https://i1.ytimg.com/vi/x3hgGhNObnQ/hqdefault.jpg",
-   "id": "85eba5eec5d1",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 773,
-   "duration": "12:53"
   },
   {
    "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
@@ -2683,5 +2683,5 @@
    "duration": "21:24"
   }
  ],
- "contentHash": "92ee7bd2415e"
+ "contentHash": "e9887a7b065e"
 }
