@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T14:34:10.857Z",
+ "generated": "2026-12-11T07:39:33.991Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
-  "ok": 47,
-  "items": 99,
-  "duplicatesMerged": 0,
-  "lengthsKnown": 99,
-  "lengthLookups": 12,
+  "ok": 39,
+  "items": 94,
+  "duplicatesMerged": 1,
+  "lengthsKnown": 73,
+  "lengthLookups": 21,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -37,7 +37,7 @@
     "title": "Jubilee",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFJjSDX-jUChzOEyok9XYRJQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJjSDX-jUChzOEyok9XYRJQ"
   },
   {
    "id": "yt-lbc",
@@ -70,39 +70,40 @@
    "name": "Flashgitz",
    "type": "youtube",
    "status": "ok",
-   "count": 0,
+   "count": 4,
    "resolved": {
     "channelId": "UCNnKprAG-MWLsk-GsbsC2BA",
     "title": "Flashgitz",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNnKprAG-MWLsk-GsbsC2BA"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNnKprAG-MWLsk-GsbsC2BA"
   },
   {
    "id": "yt-the-good-liars",
    "name": "The Good Liars",
    "type": "youtube",
-   "status": "ok",
+   "status": "error",
    "count": 0,
    "resolved": {
     "channelId": "UCUNOwz9KTDIhhTTN3_ptUDA",
     "title": "The Good Liars",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFUNOwz9KTDIhhTTN3_ptUDA"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-easy-german",
    "name": "Easy German",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "resolved": {
     "channelId": "UCbxb2fqe9oNgglAoYqsYOtQ",
     "title": "Easy German",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFbxb2fqe9oNgglAoYqsYOtQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbxb2fqe9oNgglAoYqsYOtQ"
   },
   {
    "id": "yt-pleasant-green",
@@ -141,7 +142,7 @@
     "title": "LastWeekTonight",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF3XTzVzaHQEd30rQbuvCtTQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3XTzVzaHQEd30rQbuvCtTQ"
   },
   {
    "id": "yt-billy-on-the-street",
@@ -174,13 +175,13 @@
    "name": "Half as Interesting",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCuCkxoKLYO_EQ2GeFtbM_bw",
     "title": "Half as Interesting",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFuCkxoKLYO_EQ2GeFtbM_bw"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCuCkxoKLYO_EQ2GeFtbM_bw"
   },
   {
    "id": "yt-coldfusion",
@@ -193,33 +194,35 @@
     "title": "ColdFusion",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF4QZ_LsYcvcq7qOsOhpAX4A"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4QZ_LsYcvcq7qOsOhpAX4A"
   },
   {
    "id": "yt-levi-hildebrand",
    "name": "Levi Hildebrand",
    "type": "youtube",
-   "status": "ok",
-   "count": 2,
+   "status": "error",
+   "count": 0,
    "resolved": {
     "channelId": "UC-OJ-24roEfQ_-PCnLJSckg",
     "title": "Levi Hildebrand",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF-OJ-24roEfQ_-PCnLJSckg"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-tldr-news",
    "name": "TLDR News",
    "type": "youtube",
-   "status": "ok",
-   "count": 5,
+   "status": "error",
+   "count": 0,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFSMqateX8OA2s1wsOR2EgJA"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-simplicissimus",
@@ -265,13 +268,13 @@
    "name": "ProZD",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UC6MFZAOHXlKK1FI7V0XQVeA",
     "title": "ProZD",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF6MFZAOHXlKK1FI7V0XQVeA"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6MFZAOHXlKK1FI7V0XQVeA"
   },
   {
    "id": "yt-luke-beasley",
@@ -297,7 +300,7 @@
     "title": "Finlay Christie",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFPap5skbnRGd6k90OZFmS7A"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPap5skbnRGd6k90OZFmS7A"
   },
   {
    "id": "yt-bald-and-bankrupt",
@@ -323,7 +326,7 @@
     "title": "tagesschau",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF5NOEUbkLheQcaaRldYW5GA"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5NOEUbkLheQcaaRldYW5GA"
   },
   {
    "id": "yt-the-nk-guys",
@@ -336,7 +339,7 @@
     "title": "The NK Guys",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFTi5i5m-Xm-o7sALcVKiKjg"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTi5i5m-Xm-o7sALcVKiKjg"
   },
   {
    "id": "yt-gameranx",
@@ -349,7 +352,7 @@
     "title": "gameranx",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNvzD7Z-g64bPXxGzaQaa4g"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNvzD7Z-g64bPXxGzaQaa4g"
   },
   {
    "id": "yt-modern-day-debate",
@@ -375,27 +378,28 @@
     "title": "Dropout",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFPDXXXJj9nax0fr0Wfc048g"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPDXXXJj9nax0fr0Wfc048g"
   },
   {
    "id": "yt-the-onion",
    "name": "The Onion",
    "type": "youtube",
-   "status": "ok",
-   "count": 4,
+   "status": "error",
+   "count": 0,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFfAOh2t5DpxVrgS9NQKjC7A"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-the-economist",
    "name": "The Economist",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
     "title": "The Economist",
@@ -407,14 +411,15 @@
    "id": "yt-shark-tank-global",
    "name": "Shark Tank Global",
    "type": "youtube",
-   "status": "ok",
-   "count": 5,
+   "status": "error",
+   "count": 0,
    "resolved": {
     "channelId": "UCREgA-BmOocJ9Is_bZV6aJQ",
     "title": "Shark Tank Global",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFREgA-BmOocJ9Is_bZV6aJQ"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-kill-tony",
@@ -427,7 +432,7 @@
     "title": "Kill Tony",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFwzCMiicL-hBUzyjWiJaseg"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwzCMiicL-hBUzyjWiJaseg"
   },
   {
    "id": "yt-coffeezilla",
@@ -440,7 +445,7 @@
     "title": "Coffeezilla",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFFQMnBA3CS502aghlcr0_aw"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFQMnBA3CS502aghlcr0_aw"
   },
   {
    "id": "yt-tom-scott",
@@ -460,26 +465,26 @@
    "name": "Lenny's Podcast",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 5,
    "resolved": {
     "channelId": "UC6t1O76G0jYXOAoYCm153dA",
     "title": "Lenny's Podcast",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF6t1O76G0jYXOAoYCm153dA"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6t1O76G0jYXOAoYCm153dA"
   },
   {
    "id": "yt-the-hustle",
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 5,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFkWVA1_vkY9GLyuLAre97AQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkWVA1_vkY9GLyuLAre97AQ"
   },
   {
    "id": "yt-history-marche",
@@ -492,7 +497,7 @@
     "title": "HistoryMarche",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF8MX9ECowgDMTOnFTE8EUJw"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8MX9ECowgDMTOnFTE8EUJw"
   },
   {
    "id": "yt-radicalsoda",
@@ -518,33 +523,33 @@
     "title": "How Money Works",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFkCGANrihzExmu9QiqZpPlQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkCGANrihzExmu9QiqZpPlQ"
   },
   {
    "id": "yt-joel-haver",
    "name": "Joel Haver",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "resolved": {
     "channelId": "UCVIFCOJwv3emlVmBbPCZrvw",
     "title": "Joel Haver",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFVIFCOJwv3emlVmBbPCZrvw"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVIFCOJwv3emlVmBbPCZrvw"
   },
   {
    "id": "yt-bluejay",
    "name": "Bluejay",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "resolved": {
     "channelId": "UCvQ4C0f9_OWRf1uyobwqOwA",
     "title": "BlueJay",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFvQ4C0f9_OWRf1uyobwqOwA"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvQ4C0f9_OWRf1uyobwqOwA"
   },
   {
    "id": "yt-oversimplified",
@@ -563,53 +568,56 @@
    "id": "yt-ordinary-things",
    "name": "Ordinary Things",
    "type": "youtube",
-   "status": "ok",
+   "status": "error",
    "count": 0,
    "resolved": {
     "channelId": "UCxLYtICsUCWdr1YPrj5DtwA",
     "title": "Ordinary Things",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxLYtICsUCWdr1YPrj5DtwA"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-bacon",
    "name": "Bacon_",
    "type": "youtube",
-   "status": "ok",
+   "status": "error",
    "count": 0,
    "resolved": {
     "channelId": "UCcybVOrBgpzUxm-mlBT0WTA",
     "title": "Bacon_",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFcybVOrBgpzUxm-mlBT0WTA"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-economics-explained",
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFZ4AMrDcNrfy3X6nsU8-rPg"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ4AMrDcNrfy3X6nsU8-rPg"
   },
   {
    "id": "yt-j-j-mccullough",
    "name": "J.J. McCullough",
    "type": "youtube",
-   "status": "ok",
-   "count": 1,
+   "status": "error",
+   "count": 0,
    "resolved": {
     "channelId": "UCyhOl6uRlxryALlT5yifldw",
     "title": "J.J. McCullough",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFyhOl6uRlxryALlT5yifldw"
+   "error": "HTTP 503",
+   "http": 503
   },
   {
    "id": "yt-adam-neely",
@@ -622,7 +630,7 @@
     "title": "Adam Neely",
     "via": "name search"
    },
-   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFnkp4xDOwqqJD7sSM3xdUiQ"
+   "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnkp4xDOwqqJD7sSM3xdUiQ"
   },
   {
    "id": "rd-productmanagement",
@@ -655,12 +663,10 @@
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -669,7 +675,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,16 +684,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-germany",
@@ -696,7 +704,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,13 +713,13 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
   {
-   "title": "Treffen der Ministerpräsidenten: Wie die Länderchefs mit Siegmund umgehen",
-   "url": "https://www.youtube.com/watch?v=FAYHPMjoBEA",
+   "title": "Was sich bei der Pflege ändert / Digitale Spende in der Kirche / Neue klimabeständige Apfelsorten",
+   "url": "https://www.youtube.com/watch?v=OKbXVFFCxJE",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -720,15 +728,452 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-10T14:25:47.000Z",
-   "summary": "Zwei Tage nach seiner Wahl zum Ministerpräsidenten von Sachsen-Anhalt gibt es heute in Berlin eine Premiere für Ulrich Siegmund: Der AfD-Politiker ist bei der Ministerpräsidentenkonferenz dabei. Das Aufeinandertreffen mit den anderen Regierungschefs war am Vormittag aber kürzer…",
-   "thumb": "https://i3.ytimg.com/vi/FAYHPMjoBEA/hqdefault.jpg",
-   "id": "0d8779b413f0",
+   "published": "2026-12-11T05:05:08.000Z",
+   "summary": "Unsere Infos heute: (00:00:06) Themenübersicht (00:00:33) Was sich bei der Pflege ändert Unsere Gesellschaft wird immer älter und die Geburtenrate ist niedrig. Das stellt unter anderem die gesetzliche Pflegeversicherung vor große Herausforderungen – vor allem mit Blick auf die…",
+   "thumb": "https://i4.ytimg.com/vi/OKbXVFFCxJE/hqdefault.jpg",
+   "id": "d4ea6056524d",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 496,
-   "duration": "8:16"
+   "durationSec": 909,
+   "duration": "15:09"
+  },
+  {
+   "title": "OMG: Fox Host SHUTS DOWN Co-Host, EXPOSES Trump Official!",
+   "url": "https://www.youtube.com/watch?v=_XmtDKo2oW0",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-11T03:55:29.000Z",
+   "summary": "Luke discusses a recent segment on Fox & Friends. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i4.ytimg.com/vi/_XmtDKo2oW0/hqdefault.jpg",
+   "id": "bd844e7bcef2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 499,
+   "duration": "8:19"
+  },
+  {
+   "title": "DAMN: NPR Hosts EXPOSES Stephen A. Smith TO HIS FACE Over Anti-Vax SH*T!",
+   "url": "https://www.youtube.com/watch?v=CkhJMxqXxnc",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-11T01:55:36.000Z",
+   "summary": "Luke discusses a recent NPR interview with Stephen A. Smith. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i4.ytimg.com/vi/CkhJMxqXxnc/hqdefault.jpg",
+   "id": "3594b9cb4c29",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1514,
+   "duration": "25:14"
+  },
+  {
+   "title": "WTF, HASAN?!",
+   "url": "https://www.youtube.com/watch?v=szNiU4JTk2k",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T23:55:31.000Z",
+   "summary": "Luke discusses Hasan Piker's recent video on Jon Ossoff. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i4.ytimg.com/vi/szNiU4JTk2k/hqdefault.jpg",
+   "id": "4b0534e86e81",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1147,
+   "duration": "19:07"
+  },
+  {
+   "title": "tagesthemen 22:15 Uhr, 10.12.2026",
+   "url": "https://www.youtube.com/watch?v=zFxsAVstid4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T22:12:03.000Z",
+   "summary": "tagesthemen 22:15 Uhr Gadi Eisenkot ist neuer Premierminister von Israel, Die Meinung, Suche nach Kandidaten für SPD-Parteiführung, Ministerpräsidentenkonferenz mit AfD-Ministerpräsident Siegmund aus Sachsen-Anhalt, EU-Parlament plant Einführung eines digitalen Euros, Weitere…",
+   "thumb": "https://i3.ytimg.com/vi/zFxsAVstid4/hqdefault.jpg",
+   "id": "fc8918ddfd28",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2093,
+   "duration": "34:53"
+  },
+  {
+   "title": "LOL: Mike Johnson is QUITTING?!",
+   "url": "https://www.youtube.com/watch?v=Ss0nRlO4HqQ",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T21:55:05.000Z",
+   "summary": "Luke discusses Mike Johnson's plan for his future in the Trump administration. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i4.ytimg.com/vi/Ss0nRlO4HqQ/hqdefault.jpg",
+   "id": "2d5110cc0bb2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 524,
+   "duration": "8:44"
+  },
+  {
+   "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
+   "url": "https://www.youtube.com/watch?v=AMhMZsPBm-g",
+   "source": "The Economist",
+   "feedId": "yt-the-economist",
+   "type": "video",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "published": "2026-12-10T21:11:29.000Z",
+   "summary": "Artificial intelligence will cause “periods of unbelievable turmoil”, says Bill Gates. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Microsoft co-founder is feeling AI angst. He believes the technology will eventually usher in an age of abundance—but…",
+   "thumb": "https://i2.ytimg.com/vi/AMhMZsPBm-g/hqdefault.jpg",
+   "id": "8ae546c724fc",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 4073,
+   "duration": "1:07:53"
+  },
+  {
+   "title": "You'd think you'd be safe in a maternity ward | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=kJChcfs78GE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T21:00:11.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 10th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
+   "thumb": "https://i4.ytimg.com/vi/kJChcfs78GE/hqdefault.jpg",
+   "id": "ad2c7e223918",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 8730,
+   "duration": "2:25:30"
+  },
+  {
+   "title": "„Bedrückende Stimmung“: Schnieder über erste MPK mit Siegmund",
+   "url": "https://www.youtube.com/watch?v=OmkCfadv4lQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T20:39:28.000Z",
+   "summary": "Bei der Konferenz der Ministerpräsident:innen saß AfD-Regierungschef Siegmund aus Sachsen-Anhalt heute zum ersten Mal mit am Tisch. Der Landesverband Sachsen-Anhalt der AfD wird vom dortigen Verfassungsschutz seit 2023 als „gesichert rechtsextremistisch“ eingestuft. Den Vorsitz…",
+   "thumb": "https://i4.ytimg.com/vi/OmkCfadv4lQ/hqdefault.jpg",
+   "id": "b0ef48d4cc96",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 241,
+   "duration": "4:01"
+  },
+  {
+   "title": "AfD-Ministerpräsident Siegmund: Am Tisch, aber außen vor | tagesschau24 Top-Thema, 10.12.2026",
+   "url": "https://www.youtube.com/watch?v=5WEK31RQeqA",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T19:49:27.000Z",
+   "summary": "Erstmals sitzt ein AfD-Politiker in der Ministerpräsidentenkonferenz: Zwei Tage nach seiner Wahl ist Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund heute bei der MPK in Berlin. Wie gehen die anderen 15 Länder mit ihm um – und wie sieht die neue Realität mit der ersten…",
+   "thumb": "https://i2.ytimg.com/vi/5WEK31RQeqA/hqdefault.jpg",
+   "id": "770d7a209e67",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1483,
+   "duration": "24:43"
+  },
+  {
+   "title": "Putin's subtle nuclear threat at annual press conference",
+   "url": "https://www.youtube.com/watch?v=wA5JSNAVMEs",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T19:39:28.000Z",
+   "summary": "Putin has just hosted his annual press conference, answering questions on the war in Ukraine - but did we learn anything new? The Russian president has vowed to press ahead with the war in Ukraine, vowing to deploy 'more than 40,000 personnel' to Kaliningrad, up from 3,000 now.…",
+   "thumb": "https://i4.ytimg.com/vi/wA5JSNAVMEs/hqdefault.jpg",
+   "id": "49ae642f91cf",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 656,
+   "duration": "10:56"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 10.12.2026",
+   "url": "https://www.youtube.com/watch?v=SJ46SVTSMIk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-10T19:29:48.000Z",
+   "summary": "tagesschau 20:00 Uhr Bundesländer schließen auf Ministerpräsidentenkonferenz Zusammenarbeit mit AfD-Regierung in Sachsen-Anhalt aus, Finanzminister Kurth aus Sachsen-Anhalt verhängt Haushaltsperre, Bundestag beschließt EEG–Reform, Knesset stimmt über neue Minderheitskoalition…",
+   "thumb": "https://i4.ytimg.com/vi/SJ46SVTSMIk/hqdefault.jpg",
+   "id": "cdc3fa629a13",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 995,
+   "duration": "16:35"
+  },
+  {
+   "title": "SPACE KING IS ALMOST HERE",
+   "url": "https://www.youtube.com/shorts/D_DEukRh6vI",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "cartoon"
+   ],
+   "published": "2026-12-10T19:02:50.000Z",
+   "summary": "Space King 6 is only two days away... will you be fast enough to outrun fate? Music by Legio Symphonica #SpaceKing #SpaceKing6 #Flashgitz",
+   "thumb": "https://i1.ytimg.com/vi/D_DEukRh6vI/hqdefault.jpg",
+   "id": "3f42b925dd7c",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
+   "title": "We Were Right All Along.",
+   "url": "https://www.youtube.com/watch?v=ykpyzqU2ZAk",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-10T18:46:37.000Z",
+   "summary": "We made videos years ago discussing how high level politicians like Donald Trump were using comedians/podcasters like Joe Rogan and Andrew Schulz to influence their audiences for their vote. Many claimed we were just hating but now these podcasters themselves seem to be moving…",
+   "thumb": "https://i2.ytimg.com/vi/ykpyzqU2ZAk/hqdefault.jpg",
+   "id": "db8403304467",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1207,
+   "duration": "20:07"
+  },
+  {
+   "title": "I ADAPTED CHAIREM ANIME INTO A REAL MANGA",
+   "url": "https://www.youtube.com/watch?v=_jZOPodL8zA",
+   "source": "ProZD",
+   "feedId": "yt-prozd",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "gaming"
+   ],
+   "published": "2026-12-10T18:41:28.000Z",
+   "summary": "you can pre-order Chairem Manga vol. 1 HERE (pre-orders are open through January 30th): https://chairem.com/",
+   "thumb": "https://i4.ytimg.com/vi/_jZOPodL8zA/hqdefault.jpg",
+   "id": "a82716f045f5",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 215,
+   "duration": "3:35"
+  },
+  {
+   "title": "Das dunkle Geheimnis der Big-Mac-Packung",
+   "url": "https://www.youtube.com/watch?v=rOPAk0hD82o",
+   "source": "Simplicissimus",
+   "feedId": "yt-simplicissimus",
+   "type": "video",
+   "tags": [
+    "german",
+    "education"
+   ],
+   "published": "2026-12-10T18:31:40.000Z",
+   "summary": "Meldet euch jetzt kostenlos bei Shoop an und sichert euch einen exklusiven 10€ Startbonus über den Link: https://simpli.deals/shoop126 (Werbung) Bei KoRo findet ihr zur Weihnachtszeit super leckere Specials und viele davon auch in Großpackungen. Mit dem Code SIMPLI spart ihr 5%…",
+   "thumb": "https://i3.ytimg.com/vi/rOPAk0hD82o/hqdefault.jpg",
+   "id": "9f68442bce46",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1629,
+   "duration": "27:09"
+  },
+  {
+   "title": "Every Time Vic Michaelis Breaks in Very Important People (Seasons 1-3)",
+   "url": "https://www.youtube.com/watch?v=4lnnyhI9nrU",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-10T18:30:29.000Z",
+   "summary": "We all have a story to tell. And sometimes those stories make us laugh. Here are all the times (so far) where Vic Michaelis and guests break character in Very Important People. Very Important People season 4 premieres TODAY at 7pm ET/4pm PT, only on Dropout. Catch up on past…",
+   "thumb": "https://i1.ytimg.com/vi/4lnnyhI9nrU/hqdefault.jpg",
+   "id": "621981c53cb0",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 949,
+   "duration": "15:49"
+  },
+  {
+   "title": "'How can you be against this?': UK blocks entry of Eritreans",
+   "url": "https://www.youtube.com/watch?v=HQA0SZQDLdQ",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T17:55:10.000Z",
+   "summary": "Eritrean nationals have been barred from visiting the UK following a row over the return of small boat migrants and foreign national offenders. The Home Secretary had already threatened the east African country with the restrictions back in October. The move came after Shabana…",
+   "thumb": "https://i1.ytimg.com/vi/HQA0SZQDLdQ/hqdefault.jpg",
+   "id": "61e922be1cda",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 703,
+   "duration": "11:43"
+  },
+  {
+   "title": "10 BIGGEST Surprise Hits of 2026",
+   "url": "https://www.youtube.com/watch?v=ymCeRj71uFk",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-10T17:10:10.000Z",
+   "summary": "2026 gave us plenty of surprise games that came out of nowhere and turned out awesome. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:44 Splatoon Raiders 2:26 Godzilla: Destroy All Monsters Melee Remastered 4:04 Crimson Desert 5:57 Clive…",
+   "thumb": "https://i2.ytimg.com/vi/ymCeRj71uFk/hqdefault.jpg",
+   "id": "aebb94d9e27c",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1056,
+   "duration": "17:36"
+  },
+  {
+   "title": "Broadcaster Eamonn Holmes dies aged 67",
+   "url": "https://www.youtube.com/watch?v=GX9vc8JpCCk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T16:52:28.000Z",
+   "summary": "Broadcaster Eamonn Holmes has died aged 67, eight months after suffering from a stroke. The TV star, who was previously married to co-presenter Ruth Langsford, was best known for hosting morning shows including GMTV, Sky News Sunrise and This Morning, as well as Breakfast on GB…",
+   "thumb": "https://i4.ytimg.com/vi/GX9vc8JpCCk/hqdefault.jpg",
+   "id": "3ecebf4b6321",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 441,
+   "duration": "7:21"
+  },
+  {
+   "title": "Zwiebelkuchen",
+   "url": "https://www.youtube.com/shorts/tV6z8gBhwtA",
+   "source": "Easy German",
+   "feedId": "yt-easy-german",
+   "type": "video",
+   "tags": [
+    "german",
+    "listen"
+   ],
+   "published": "2026-12-10T15:50:41.000Z",
+   "summary": "Stuttgart und der Zwiebelkuchen! 🧅 Cari und Janusz sind in Stuttgart und haben direkt eine lokale Spezialität entdeckt: den Zwiebelkuchen. 😋 Habt ihr schon mal Zwiebelkuchen gegessen? 🎧 Verbessere dein Hörverstehen! Mitglieder erhalten zusätzlich Transkripte und…",
+   "thumb": "https://i1.ytimg.com/vi/tV6z8gBhwtA/hqdefault.jpg",
+   "id": "6bb196e261b4",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
+   "title": "How Mixue Became the World’s Largest Food Chain in Less Than 30 Years",
+   "url": "https://www.youtube.com/watch?v=nFp66vW76MY",
+   "source": "Half as Interesting",
+   "feedId": "yt-half-as-interesting",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "education"
+   ],
+   "published": "2026-12-10T15:30:20.000Z",
+   "summary": "Use the special code \"interesting\" when giving and your donation will get a 50% match, helping even more animals at: https://farmkind.giving/interesting Suggest a video: http://halfasinteresting.com/suggest Follow Sam from Half as Interesting on Instagram:…",
+   "thumb": "https://i3.ytimg.com/vi/nFp66vW76MY/hqdefault.jpg",
+   "id": "fe5c414a869e",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 522,
+   "duration": "8:42"
+  },
+  {
+   "title": "Israel prepares for 'seismic change' in power",
+   "url": "https://www.youtube.com/watch?v=F8TeHzxuqeg",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-10T15:20:25.000Z",
+   "summary": "Lewis Goodall joins Shelagh Fogarty as Israel prepares for a 'seismic shift' in its governance. The Israeli parliament is set to approve a new minority government that would see Gadi Eisenkot oust Benjamin Netanyahu as Prime Minister. Backing from a simple majority of MPs in a…",
+   "thumb": "https://i3.ytimg.com/vi/F8TeHzxuqeg/hqdefault.jpg",
+   "id": "fb27eb8da06a",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 734,
+   "duration": "12:14"
   },
   {
    "title": "It’s happening",
@@ -744,32 +1189,11 @@
    "summary": "Luke discusses Jon Ossoff's interview with TMZ DC. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i2.ytimg.com/vi/aQgU5ESL3Dg/hqdefault.jpg",
    "id": "c19526f40795",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 496,
    "duration": "8:16"
-  },
-  {
-   "title": "Mixed Martial Arts: Warum der Kampfsport immer beliebter wird | tagesthemen mittendrin",
-   "url": "https://www.youtube.com/watch?v=-u1q4WD2DKM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-10T13:57:36.000Z",
-   "summary": "Bei Mixed Martial Arts - kurz: MMA - werden mehrere Kampfsportarten miteinander kombiniert. In den USA füllen die Kämpfe riesige Hallen. Inzwischen gibt es dafür auch bei uns in Deutschland ein größeres Publikum. Wir haben eine MMA-Sportlerin in Tübingen begleitet - sie will…",
-   "thumb": "https://i2.ytimg.com/vi/-u1q4WD2DKM/hqdefault.jpg",
-   "id": "e2a5276a38c5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 249,
-   "duration": "4:09"
   },
   {
    "title": "Labour Have a Problem With AI | How Power Works",
@@ -784,194 +1208,11 @@
    "summary": "Labour's AI revolution was supposed to transform the British economy. But how did the government arrive at this strategy, who helped shape it, and whose interests are being served? Journalist Ben Smoke has spent 18 months investigating the Labour government's AI policy,…",
    "thumb": "https://i2.ytimg.com/vi/evx50TTwWCU/hqdefault.jpg",
    "id": "71809f53152b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 889,
    "duration": "14:49"
-  },
-  {
-   "title": "Social-Media-Verbot in Australien: ARD-Korrespondentin zur Bilanz nach einem Jahr",
-   "url": "https://www.youtube.com/watch?v=7NZZDzGdSTM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-10T10:58:03.000Z",
-   "summary": "In vielen Ländern wird seit Jahren darüber diskutiert, ob Kinder und Jugendliche soziale Medien nutzen sollten. Genau heute vor einem Jahr ist Australien vorgeprescht: TikTok, Instagram und Co müssen Konten von unter 16-Jährigen löschen. Andernfalls drohen empfindliche Strafen.…",
-   "thumb": "https://i4.ytimg.com/vi/7NZZDzGdSTM/hqdefault.jpg",
-   "id": "4fc36faacce7",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 344,
-   "duration": "5:44"
-  },
-  {
-   "title": "Neuregelung der Organspende: Was die neue Widerspruchslösung ändert",
-   "url": "https://www.youtube.com/watch?v=sZ6a3Vf9B8g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-10T10:44:47.000Z",
-   "summary": "Nach jahrelangen Debatten über Regelungen zu Organspenden hat der Bundestag gestern die Widerspruchslösung beschlossen. Demnach gelten ab 2030 alle Menschen in Deutschland automatisch als Spender:in nach dem Tod - außer sie haben aktiv widersprochen. Hintergrund dieser Regelung…",
-   "thumb": "https://i4.ytimg.com/vi/sZ6a3Vf9B8g/hqdefault.jpg",
-   "id": "963aefe16f2c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 287,
-   "duration": "4:47"
-  },
-  {
-   "title": "SPD-Vorsitz: Manuela Schwesig will Teil einer Doppelspitze werden",
-   "url": "https://www.youtube.com/watch?v=y9fORlh_Jug",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-10T10:10:00.000Z",
-   "summary": "Manuela Schwesig, die Ministerpräsidentin von Mecklenburg-Vorpommern, will Vorsitzende der SPD werden. Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Zuvor hatte bereits Ex-Arbeitsminister Heil seine Kandidatur für die Parteispitze…",
-   "thumb": "https://i2.ytimg.com/vi/y9fORlh_Jug/hqdefault.jpg",
-   "id": "6ab46fa5d5a2",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 116,
-   "duration": "1:56"
-  },
-  {
-   "title": "She actually did this",
-   "url": "https://www.youtube.com/watch?v=4GjO3HApiuA",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-10T03:25:32.000Z",
-   "summary": "Luke discusses Natalie Harp's crazy email to Fed officials. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/4GjO3HApiuA/hqdefault.jpg",
-   "id": "2a51db8bc0a8",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 468,
-   "duration": "7:48"
-  },
-  {
-   "title": "MAGA Fox Hosts Start SCREAMING at Co-Host as She EXPOSES TRUMP!",
-   "url": "https://www.youtube.com/watch?v=7MhQHqLr1hU",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-10T01:25:32.000Z",
-   "summary": "Luke discusses the latest goings-on of Fox News. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i4.ytimg.com/vi/7MhQHqLr1hU/hqdefault.jpg",
-   "id": "4899fca73d3e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1691,
-   "duration": "28:11"
-  },
-  {
-   "title": "This is f***ed up",
-   "url": "https://www.youtube.com/watch?v=yrW0AbhXgY8",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T23:25:18.000Z",
-   "summary": "Luke discusses Mitch McConnell finally speaking on the Senate floor. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/yrW0AbhXgY8/hqdefault.jpg",
-   "id": "3a4618257e70",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 632,
-   "duration": "10:32"
-  },
-  {
-   "title": "DISTURBING SH*T on Barron Trump’s Friend",
-   "url": "https://www.youtube.com/watch?v=6dU_gAQT7-U",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T21:25:19.000Z",
-   "summary": "Luke discusses Andrew Tate's new charges. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i3.ytimg.com/vi/6dU_gAQT7-U/hqdefault.jpg",
-   "id": "d44587061461",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 625,
-   "duration": "10:25"
-  },
-  {
-   "title": "Hatred of the BBC, brought to you by those who destroy good things | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=x5yqgUv04DY",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T21:00:10.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 9th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
-   "thumb": "https://i1.ytimg.com/vi/x5yqgUv04DY/hqdefault.jpg",
-   "id": "9ad8ca94b6dc",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 8953,
-   "duration": "2:29:13"
-  },
-  {
-   "title": "Is the US 'sleepwalking into an AI disaster'? | Simon Marks reacts",
-   "url": "https://www.youtube.com/watch?v=BodV1RwAwlU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T19:14:52.000Z",
-   "summary": "Simon Marks joins Andrew Marr to discuss the Microsoft president's stark warning to the US government. This comes as British companies are being urged to take \"immediate action\" to protect their systems against a critical vulnerability affecting Microsoft. In a blog post on…",
-   "thumb": "https://i3.ytimg.com/vi/BodV1RwAwlU/hqdefault.jpg",
-   "id": "e280f901f92c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 403,
-   "duration": "6:43"
   },
   {
    "title": "Ana Kasparian Vs Nick Matau | Is Israel Committing Genocide in Gaza?",
@@ -1014,25 +1255,6 @@
    "duration": "1:57"
   },
   {
-   "title": "The Onion Is Now Legal In All 50 States",
-   "url": "https://www.youtube.com/watch?v=Q-COhnQQjFw",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-09T18:00:31.000Z",
-   "summary": "Bet $75 and get 12 issues of The Onion newspaper delivered straight to your mailbox! It's a lock! https://onionmembership.com/sports",
-   "thumb": "https://i2.ytimg.com/vi/Q-COhnQQjFw/hqdefault.jpg",
-   "id": "e75405262d0d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 30,
-   "duration": "0:30"
-  },
-  {
    "title": "A Daytrip to Greifswald in Slow German",
    "url": "https://www.youtube.com/watch?v=xwR7OV-obJ8",
    "source": "Easy German",
@@ -1070,26 +1292,6 @@
    "why": "0",
    "durationSec": 1759,
    "duration": "29:19"
-  },
-  {
-   "title": "Iran ‘highly likely’ to be behind cyber attack on UK | LBC callers react",
-   "url": "https://www.youtube.com/watch?v=rmErrlY_lvk",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T17:47:55.000Z",
-   "summary": "LBC callers react as the Security Minister blamed Iran for a cyber attack on a British company. 00:00 | Caller Aftar says that Iran isn’t as much of a threat as the United States and questions whether we’re being ‘sold a narrative.’ 04:55 | Caller Dan agrees with Aftar and…",
-   "thumb": "https://i3.ytimg.com/vi/rmErrlY_lvk/hqdefault.jpg",
-   "id": "4cafcfb3f189",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1829,
-   "duration": "30:29"
   },
   {
    "title": "Born Poor, Earned Rich: Can You Escape Your Class? | With Ipsos",
@@ -1151,44 +1353,23 @@
    "duration": "44:47"
   },
   {
-   "title": "I ADAPTED CHAIREM ANIME INTO A REAL MANGA",
-   "url": "https://www.youtube.com/watch?v=pGEuHxyHR_o",
-   "source": "ProZD",
-   "feedId": "yt-prozd",
+   "title": "The Hardest FDE Skill Is Product Sense",
+   "url": "https://www.youtube.com/shorts/wlxIqjlcIBo",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
    "type": "video",
    "tags": [
-    "comedy",
-    "gaming"
-   ],
-   "published": "2026-12-09T16:32:15.000Z",
-   "summary": "you can pre-order Chairem Manga vol. 1 HERE (pre-orders are open through January 30th): https://chairem.com/",
-   "thumb": "https://i1.ytimg.com/vi/pGEuHxyHR_o/hqdefault.jpg",
-   "id": "ef8d047ef440",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 215,
-   "duration": "3:35"
-  },
-  {
-   "title": "Why are so many young boys killing people?",
-   "url": "https://www.youtube.com/watch?v=nyGEnLEI-ho",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
+    "product",
+    "business",
     "listen"
    ],
-   "published": "2026-12-09T16:00:35.000Z",
-   "summary": "Shelagh Fogarty is joined by LBC reporters Bronwen Weatherby, Helen Hoddinott, and George Icke to breakdown the latest bouts of knife crime committed by young men and boys in the UK. A 14-year-old boy, who remains anonymous due to his age, has been found guilty of stabbing…",
-   "thumb": "https://i3.ytimg.com/vi/nyGEnLEI-ho/hqdefault.jpg",
-   "id": "cf04d79472a1",
+   "published": "2026-12-09T17:00:10.000Z",
+   "summary": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)",
+   "thumb": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
+   "id": "2ffd8c03694e",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 569,
-   "duration": "9:29"
+   "why": "0"
   },
   {
    "title": "Don't Take Investment Advice From YouTube Comments",
@@ -1211,26 +1392,6 @@
    "duration": "11:29"
   },
   {
-   "title": "Iran 'highly likely' to have launched cyber attack on UK",
-   "url": "https://www.youtube.com/watch?v=qThe9i8W7NY",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T14:42:52.000Z",
-   "summary": "Shelagh Fogarty is joined by LBC's Natasha Clark, who was at security minister Dan Jarvis' conference in which he revealed that Iran is 'highly likely' to have launched the cyber attack that disrupted British firms. Mr Jarvis warned the country faces “a time of national…",
-   "thumb": "https://i2.ytimg.com/vi/qThe9i8W7NY/hqdefault.jpg",
-   "id": "4bb4e0fdafa0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 805,
-   "duration": "13:25"
-  },
-  {
    "title": "Andy Burnham's TENSE CLASH with Kemi Badenoch over BBC \"poll tax\" at PMQs",
    "url": "https://www.youtube.com/watch?v=iSJ6Q46QJ3M",
    "source": "PoliticsJOE",
@@ -1250,25 +1411,23 @@
    "duration": "13:32"
   },
   {
-   "title": "Will Spain Make a Play for Gibraltar?",
-   "url": "https://www.youtube.com/watch?v=gHDxuQqdLDo",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
+   "title": "Why Is Everyone Hiring An FDE?",
+   "url": "https://www.youtube.com/shorts/9RrGhiJ6XQc",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
    "type": "video",
    "tags": [
-    "news",
-    "politics",
+    "product",
+    "business",
     "listen"
    ],
-   "published": "2026-12-09T10:00:21.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 Spain has recently elected a right-wing government with one of the…",
-   "thumb": "https://i4.ytimg.com/vi/gHDxuQqdLDo/hqdefault.jpg",
-   "id": "41817e8125f0",
+   "published": "2026-12-09T01:00:05.000Z",
+   "summary": "The two reasons why forward deployed engineering is the fastest-growing role in tech | Jack Gaul (Founding Deployed Engineer at Serval)",
+   "thumb": "https://i2.ytimg.com/vi/9RrGhiJ6XQc/hqdefault.jpg",
+   "id": "9ede9a9f4558",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 533,
-   "duration": "8:53"
+   "why": "0"
   },
   {
    "title": "I AM THE ANNOUNCER IN VAMPIRE SURVIVORS",
@@ -1329,25 +1488,6 @@
    "duration": "28:58"
   },
   {
-   "title": "How You Can Call This Tiramisu?",
-   "url": "https://www.youtube.com/watch?v=HLpR14XKQLI",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-08T18:00:08.000Z",
-   "summary": "With more desserts masquerading as the Italian classic than ever before, our In The Know panel debates if what lies before them truly deserves to be called tiramisu. Become an Onion member while it's still optional: https://membership.theonion.com/?campaign=701a500001geULHAA2…",
-   "thumb": "https://i1.ytimg.com/vi/HLpR14XKQLI/hqdefault.jpg",
-   "id": "89faae412baf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 168,
-   "duration": "2:48"
-  },
-  {
    "title": "Why Lie On TV Like This???",
    "url": "https://www.youtube.com/watch?v=uQYCI_ytG88",
    "source": "Aberrant preach",
@@ -1384,6 +1524,24 @@
    "why": "0",
    "durationSec": 4119,
    "duration": "1:08:39"
+  },
+  {
+   "title": "Smalltalk über Essen",
+   "url": "https://www.youtube.com/shorts/Hlc-edUW4Fc",
+   "source": "Easy German",
+   "feedId": "yt-easy-german",
+   "type": "video",
+   "tags": [
+    "german",
+    "listen"
+   ],
+   "published": "2026-12-08T14:45:58.000Z",
+   "summary": "Essen ist immer ein beliebtes Smalltalk-Thema und ein guter Gesprächseinstieg. Schließlich gibt es über Essen immer etwas zu erzählen! 🍝 Du willst selbstbewusster Deutsch sprechen? Mit unserer Conversation Membership übst du regelmäßig Deutsch in Gesprächen mit anderen…",
+   "thumb": "https://i1.ytimg.com/vi/Hlc-edUW4Fc/hqdefault.jpg",
+   "id": "d87a44c78624",
+   "score": 0,
+   "matched": [],
+   "why": "0"
   },
   {
    "title": "WATCH: Brexiteer MPs RAGE at Burnham’s EU alignment plan in Commons debate",
@@ -1445,23 +1603,22 @@
    "duration": "46:42"
   },
   {
-   "title": "The Onion Holiday Bowl 2026: Duke vs. Arizona",
-   "url": "https://www.youtube.com/watch?v=-bggAO-_qbM",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
+   "title": "What do you think the upsides and downsides to communism are? #communism #communist #jubilee",
+   "url": "https://www.youtube.com/shorts/QTwA5eynHW4",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
    "type": "video",
    "tags": [
-    "comedy"
+    "politics",
+    "debates"
    ],
-   "published": "2026-12-07T20:34:47.000Z",
-   "summary": "Watch the Duke Blue Devils take on the Arizona Wildcats in the first-ever 47th annual The Onion Holiday Bowl. Live from Snapdragon Stadium in San Diego, CA. December 28th at 5pm ET. Only on The CW. Become an Onion member while it's still optional:…",
-   "thumb": "https://i2.ytimg.com/vi/-bggAO-_qbM/hqdefault.jpg",
-   "id": "a03b0b85dd26",
+   "published": "2026-12-07T19:00:01.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i2.ytimg.com/vi/QTwA5eynHW4/hqdefault.jpg",
+   "id": "e6bff6b0dbda",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 31,
-   "duration": "0:31"
+   "why": "0"
   },
   {
    "title": "20 LEAKED Games That Excite US",
@@ -1483,24 +1640,39 @@
    "duration": "28:08"
   },
   {
-   "title": "This Tiny Nasal Diffuser Masks Even the Worst Smells | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=V-KAgYoupe4",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
+   "title": "Konstantin Kisin talks business with communist #business #communism #communist #surrounded #jubilee",
+   "url": "https://www.youtube.com/shorts/GeZ8F9zBT_E",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
    "type": "video",
    "tags": [
-    "trash",
-    "business"
+    "politics",
+    "debates"
    ],
-   "published": "2026-12-07T17:29:49.000Z",
-   "summary": "Tammy, Mike, and Judah enter the Tank seeking $250,000 for 10% of Essence, a wearable nasal diffuser designed to keep unpleasant smells at bay with a steady stream of essential oils. From Season 16 Episode 17 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu…",
-   "thumb": "https://i3.ytimg.com/vi/V-KAgYoupe4/hqdefault.jpg",
-   "id": "e8b1ff2a370d",
+   "published": "2026-12-07T18:00:30.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i4.ytimg.com/vi/GeZ8F9zBT_E/hqdefault.jpg",
+   "id": "ddad90a73670",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 541,
-   "duration": "9:01"
+   "why": "0"
+  },
+  {
+   "title": "Bobby Moynihan, Ben Schwartz, Nicole Byer, And MORE Dropout This Week!",
+   "url": "https://www.youtube.com/shorts/7ZtQu4wKoaU",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-07T16:00:32.000Z",
+   "summary": "This week on Dropout... 🤣 Monday: Crowd Control S2 Finale (with Bobby Moynihan, Nicole Byer, and Sasheer Zamata) 🤡 Thursday: Very Important People S4 Premiere (with Ben Schwartz) 💄 Friday: Very Important People S4 Last Looks Premiere & Smartypants (with John Milhiser, Hayley…",
+   "thumb": "https://i4.ytimg.com/vi/7ZtQu4wKoaU/hqdefault.jpg",
+   "id": "001eb6f06585",
+   "score": 0,
+   "matched": [],
+   "why": "0"
   },
   {
    "title": "My two worst fears, in one place.",
@@ -1520,6 +1692,60 @@
    "why": "0",
    "durationSec": 972,
    "duration": "16:12"
+  },
+  {
+   "title": "Was sind die Nachteile von Stuttgart?",
+   "url": "https://www.youtube.com/shorts/-r30v0VFxIo",
+   "source": "Easy German",
+   "feedId": "yt-easy-german",
+   "type": "video",
+   "tags": [
+    "german",
+    "listen"
+   ],
+   "published": "2026-12-07T11:07:56.000Z",
+   "summary": "Was sind eigentlich die Nachteile von Stuttgart? 🤔 Pauline hat nachgefragt und die Antworten waren eindeutig: Wohnungsmangel, Baustellen und natürlich der Bahnhof wurden genannt. #easygerman #deutschestädte #stuttgart",
+   "thumb": "https://i2.ytimg.com/vi/-r30v0VFxIo/hqdefault.jpg",
+   "id": "8ac171a538a5",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
+   "title": "Communist talks homelessness with Konstantin Kisin #communism #homelessness #debate #jubilee",
+   "url": "https://www.youtube.com/shorts/rRmr3mZ5UAA",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-06T20:30:03.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i3.ytimg.com/vi/rRmr3mZ5UAA/hqdefault.jpg",
+   "id": "2f9d07f7c69d",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
+   "title": "Konstantin Kisin discusses democracy within the workplace #democracy #communism #surrounded #jubilee",
+   "url": "https://www.youtube.com/shorts/FzSVI33H7W0",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-06T19:30:08.000Z",
+   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
+   "thumb": "https://i3.ytimg.com/vi/FzSVI33H7W0/hqdefault.jpg",
+   "id": "a755a0cbd170",
+   "score": 0,
+   "matched": [],
+   "why": "0"
   },
   {
    "title": "GTA 6: 20 Things Players HATE",
@@ -1559,46 +1785,6 @@
    "why": "0",
    "durationSec": 872,
    "duration": "14:32"
-  },
-  {
-   "title": "1 Anti-Communist vs 20 Communists (ft. Konstantin Kisin) | Surrounded",
-   "url": "https://www.youtube.com/watch?v=69w_pB3w-OY",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-12-06T17:00:22.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i3.ytimg.com/vi/69w_pB3w-OY/hqdefault.jpg",
-   "id": "fc10c3d7522d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 6513,
-   "duration": "1:48:33"
-  },
-  {
-   "title": "Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=jgS15Lx0aeM",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-06T16:59:47.000Z",
-   "summary": "Best friends Sam and Kate enter the Tank seeking $200,000 for 5% of Left Field, an AI-powered dating app designed to replace endless swiping with spontaneous, real-world connections. After impressing the Sharks with their fresh approach to dating, the founders land a deal with…",
-   "thumb": "https://i3.ytimg.com/vi/jgS15Lx0aeM/hqdefault.jpg",
-   "id": "c5f12ccf1553",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 588,
-   "duration": "9:48"
   },
   {
    "title": "2026 war viel zu wild",
@@ -1642,43 +1828,58 @@
    "duration": "1:33:45"
   },
   {
-   "title": "Path of Exile 2 1.0 - 10 BIGGEST CHANGES",
-   "url": "https://www.youtube.com/watch?v=pIQKFrvx2jc",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
+   "title": "Are You Suffering From AI Mania?",
+   "url": "https://www.youtube.com/shorts/Y-Gr-wmp9G4",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
    "type": "video",
    "tags": [
-    "gaming"
+    "product",
+    "business",
+    "listen"
    ],
-   "published": "2026-12-05T18:55:26.000Z",
-   "summary": "New or returning to Path of Exile? A lot has changed since early access. Here’s everything you need to know. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:34 Number 10 2:20 Number 9 3:35 Number 8 5:15 Number 7 6:31 Number 6 7:44 Number 5…",
-   "thumb": "https://i1.ytimg.com/vi/pIQKFrvx2jc/hqdefault.jpg",
-   "id": "c517140b8eb3",
+   "published": "2026-12-05T18:00:29.000Z",
+   "summary": "If you're shipping six releases in a single day, you might be suffering from AI mania | Simon Willison (Co-creator of Django)",
+   "thumb": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
+   "id": "ef2bc8a7b4f1",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 779,
-   "duration": "12:59"
+   "why": "0"
   },
   {
-   "title": "Paco & Pepper Turns Olive Pits Into Dust-Free Cat Litter | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=ogebq2Ts6lY",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
+   "title": "Why Buc-ee's Is Walking Into America's Biggest Gas Station Rivalry",
+   "url": "https://www.youtube.com/shorts/EwV7EI2KW0o",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
    "type": "video",
    "tags": [
-    "trash",
     "business"
    ],
-   "published": "2026-12-05T16:59:58.000Z",
-   "summary": "Kristina Drobachevskaia enters the Tank seeking $300,000 for 5% of Paco & Pepper, an innovative cat litter brand made from upcycled olive pits. From Season 17, Episode 12 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now:…",
-   "thumb": "https://i4.ytimg.com/vi/ogebq2Ts6lY/hqdefault.jpg",
-   "id": "67e72e69a5db",
+   "published": "2026-12-05T18:00:27.000Z",
+   "summary": "Why Buc-ee's Is Walking Into America's Biggest Gas Station Rivalry",
+   "thumb": "https://i2.ytimg.com/vi/EwV7EI2KW0o/hqdefault.jpg",
+   "id": "184f2ef1ce64",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 663,
-   "duration": "11:03"
+   "why": "0"
+  },
+  {
+   "title": "Space King 6 - Official Release Date",
+   "url": "https://www.youtube.com/shorts/2TkK1xIOnXw",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "cartoon"
+   ],
+   "published": "2026-12-05T16:00:08.000Z",
+   "summary": "SPACE KING 6 - DECEMBER 12",
+   "thumb": "https://i3.ytimg.com/vi/2TkK1xIOnXw/hqdefault.jpg",
+   "id": "c6e1b248f1de",
+   "score": 0,
+   "matched": [],
+   "why": "0"
   },
   {
    "title": "Economists Said Warren Buffett Was Just Lucky",
@@ -1700,27 +1901,6 @@
    "why": "0",
    "durationSec": 2099,
    "duration": "34:59"
-  },
-  {
-   "title": "Why the UK’s Plan for a ‘Netflix Tax’ is Backfiring",
-   "url": "https://www.youtube.com/watch?v=rVdHWOrE4N0",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T09:30:03.000Z",
-   "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required Order Too Long: Winter 2026: https://toolong.news/TL010 Public opposition has been growing in response to reports that the UK Government is considering a change to the TV licence fee that could extend…",
-   "thumb": "https://i3.ytimg.com/vi/rVdHWOrE4N0/hqdefault.jpg",
-   "id": "9cb6f188256c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 483,
-   "duration": "8:03"
   },
   {
    "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
@@ -1763,6 +1943,25 @@
    "duration": "11:29"
   },
   {
+   "title": "The Tables Have Turned For Engineers",
+   "url": "https://www.youtube.com/shorts/oRzpme1oMng",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
+   "type": "video",
+   "tags": [
+    "product",
+    "business",
+    "listen"
+   ],
+   "published": "2026-12-04T20:00:31.000Z",
+   "summary": "Why every engineer now needs a marketing co-founder | Simon Willison (Co-creator of Django)",
+   "thumb": "https://i4.ytimg.com/vi/oRzpme1oMng/hqdefault.jpg",
+   "id": "6f95c7ce2227",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
    "title": "Chicken Cutlet by Puce ft. Brent Montez (Official Music Video) | MP3 [New Dropout Series]",
    "url": "https://www.youtube.com/watch?v=F0YHaYWoepc",
    "source": "Dropout",
@@ -1780,46 +1979,6 @@
    "why": "0",
    "durationSec": 255,
    "duration": "4:15"
-  },
-  {
-   "title": "20 People Ask Anthropic Insider Anything (ft. Jacob Coxon)",
-   "url": "https://www.youtube.com/watch?v=su7u4Ign1H8",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-12-04T17:00:30.000Z",
-   "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee - no fees unless you win! Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
-   "thumb": "https://i4.ytimg.com/vi/su7u4Ign1H8/hqdefault.jpg",
-   "id": "9472b65a1078",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 3857,
-   "duration": "1:04:17"
-  },
-  {
-   "title": "Winter Products To Keep You Warm | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=RJFYQTE_1sg",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-04T16:59:50.000Z",
-   "summary": "From clever cold-weather clothing to innovative ways of staying cozy, these entrepreneurs bring the Sharks products designed to make surviving winter a whole lot easier. But will the Sharks warm up to these ideas and see an investment opportunity? 00:00 - The Comfy 10:35 -…",
-   "thumb": "https://i3.ytimg.com/vi/RJFYQTE_1sg/hqdefault.jpg",
-   "id": "2428bcc7485c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 3640,
-   "duration": "1:00:40"
   },
   {
    "title": "This Gas Station (Accidentally) Created a Pizza Empire",
@@ -1861,23 +2020,21 @@
    "duration": "16:21"
   },
   {
-   "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
-   "url": "https://www.youtube.com/watch?v=Yv5SAWrIxWQ",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
+   "title": "Was this Warren Buffet’s worst mistake?",
+   "url": "https://www.youtube.com/shorts/50demBfC9Nk",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
    "type": "video",
    "tags": [
-    "comedy"
+    "business"
    ],
-   "published": "2026-12-03T20:00:27.000Z",
-   "summary": "Become an Onion member while it's still optional: https://onionmembership.com/sports",
-   "thumb": "https://i2.ytimg.com/vi/Yv5SAWrIxWQ/hqdefault.jpg",
-   "id": "b76c818ca147",
+   "published": "2026-12-03T20:52:17.000Z",
+   "summary": "Was this Warren Buffet’s worst mistake?",
+   "thumb": "https://i2.ytimg.com/vi/50demBfC9Nk/hqdefault.jpg",
+   "id": "254331a14d31",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 31,
-   "duration": "0:31"
+   "why": "0"
   },
   {
    "title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist",
@@ -1898,45 +2055,6 @@
    "why": "0",
    "durationSec": 538,
    "duration": "8:58"
-  },
-  {
-   "title": "I Deducted That by Jame-E (Official Music Video) | MP3 [New Dropout Series]",
-   "url": "https://www.youtube.com/watch?v=pNHX2KNq2BE",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-03T18:30:23.000Z",
-   "summary": "Here's the official music video for I Deducted That by Jame-E (Demi Adejuyigbe) Content Warning: Photosensitive Epilepsy Warning (Flashing) - [2:47-2:58] Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"I Deducted That\" 🟢Spotify:…",
-   "thumb": "https://i1.ytimg.com/vi/pNHX2KNq2BE/hqdefault.jpg",
-   "id": "267ce7ecbe03",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 249,
-   "duration": "4:09"
-  },
-  {
-   "title": "This Fried Chicken Is Actually Ice Cream! | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=fJWhVLWCRwI",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-03T17:29:51.000Z",
-   "summary": "Cynthia Wong and John David Harmon enter the Tank seeking $250,000 for 5% of Life Raft Treats, the company behind the viral Not Fried Chicken ice cream From Season 16, Episode 2 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now:…",
-   "thumb": "https://i3.ytimg.com/vi/fJWhVLWCRwI/hqdefault.jpg",
-   "id": "48e7a91455fd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 523,
-   "duration": "8:43"
   },
   {
    "title": "The Tiny Sea No One Can Conquer",
@@ -1980,26 +2098,6 @@
    "duration": "7:08"
   },
   {
-   "title": "Black Friday was a NIGHTMARE",
-   "url": "https://www.youtube.com/watch?v=0zHHlAIpPw4",
-   "source": "Levi Hildebrand",
-   "feedId": "yt-levi-hildebrand",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "business"
-   ],
-   "published": "2026-12-03T15:00:37.000Z",
-   "summary": "Look for the 1% for the Planet label whenever you’re shopping, and if you’re a business owner considering this for your own company use our link to get started: https://onepercentfortheplanet.org/levi Subscribe!…",
-   "thumb": "https://i1.ytimg.com/vi/0zHHlAIpPw4/hqdefault.jpg",
-   "id": "7281153cdf4c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1188,
-   "duration": "19:48"
-  },
-  {
    "title": "Turned Her Doctor Into Content... Now She's Crying About Her Lost Surgery",
    "url": "https://www.youtube.com/watch?v=g0AnHxa9xoY",
    "source": "Aberrant preach",
@@ -2019,6 +2117,24 @@
    "duration": "9:46"
   },
   {
+   "title": "His face can't be THAT bad...",
+   "url": "https://www.youtube.com/shorts/90Mb7IxQvgU",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "cartoon"
+   ],
+   "published": "2026-12-02T19:41:55.000Z",
+   "summary": "It's Kingsmas time! While you patiently wait for SPACE KING 6... here's a throwback to last year's festival special, featuring the iconic Zach Hadel (Smiling Friends) as Rudolph. What an eyesore... literally. #SpaceKing #Kingsmas #Rudolph #ZachHadel",
+   "thumb": "https://i2.ytimg.com/vi/90Mb7IxQvgU/hqdefault.jpg",
+   "id": "8a32c8df27c0",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
    "title": "The Tupac Tapes Released",
    "url": "https://www.youtube.com/watch?v=7jO1l4eXdlY",
    "source": "Aberrant preach",
@@ -2036,25 +2152,6 @@
    "why": "0",
    "durationSec": 806,
    "duration": "13:26"
-  },
-  {
-   "title": "I Don't Know the Real You by Every Place I Cry (Official Music Video) | MP3 [New Dropout Series]",
-   "url": "https://www.youtube.com/watch?v=LD2hzP8CNCE",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-02T18:30:10.000Z",
-   "summary": "Here's the official music video for I Don't Know the Real You by Every Place I Cry (Zach Reino, Jess McKenna, Ross Bryant, and Nick Mandernach) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"I Don't Know the Real You\" 🟢Spotify:…",
-   "thumb": "https://i1.ytimg.com/vi/LD2hzP8CNCE/hqdefault.jpg",
-   "id": "a94a6dd87e66",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 210,
-   "duration": "3:30"
   },
   {
    "title": "Nick Clegg: Betting on Trump was “a huge mistake” for big tech | The Economist",
@@ -2077,46 +2174,6 @@
    "duration": "10:11"
   },
   {
-   "title": "Stuttgart in Slow German: Explore the City With Us!",
-   "url": "https://www.youtube.com/watch?v=0wMd6GlTlbE",
-   "source": "Easy German",
-   "feedId": "yt-easy-german",
-   "type": "video",
-   "tags": [
-    "german",
-    "listen"
-   ],
-   "published": "2026-12-02T18:00:32.000Z",
-   "summary": "Become an Easy German Member: https://easygerman.link/membership_seg322 ...and practice more with our podcast: https://www.easygerman.org/podcast --- LEARN MORE GERMAN WITH US: 🎧 LISTEN TO OUR PODCAST: http://www.easygerman.fm 📬 SUBSCRIBE TO OUR NEWSLETTER:…",
-   "thumb": "https://i1.ytimg.com/vi/0wMd6GlTlbE/hqdefault.jpg",
-   "id": "8d3fd3170b79",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1019,
-   "duration": "16:59"
-  },
-  {
-   "title": "Conservative Christians Breakdown Their Tilly Middlehurst Debates | Surrounded Follow Up",
-   "url": "https://www.youtube.com/watch?v=29B-zVdg72w",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-12-02T17:00:22.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i3.ytimg.com/vi/29B-zVdg72w/hqdefault.jpg",
-   "id": "d61465fdf015",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2498,
-   "duration": "41:38"
-  },
-  {
    "title": "Secretly Filming U.S. Marine War Crimes",
    "url": "https://www.youtube.com/watch?v=qhYhCFDHjsM",
    "source": "Channel 5 with Andrew Callaghan",
@@ -2137,44 +2194,21 @@
    "duration": "1:01:35"
   },
   {
-   "title": "Jasleen Accuses Shane Gillis Of Abu$e",
-   "url": "https://www.youtube.com/watch?v=Lx5JBSjLIGE",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
+   "title": "How Buc-ee’s Turned a Gas Station Into a Destination",
+   "url": "https://www.youtube.com/shorts/hzpWEnRdlNo",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
    "type": "video",
    "tags": [
-    "trash"
+    "business"
    ],
-   "published": "2026-12-01T22:26:50.000Z",
-   "summary": "After Shane gillis Ex girlfriend, Grace Brassel came out with an article alledging a great many things. Jasleen, Akaash Singh's wife had much to say. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
-   "thumb": "https://i1.ytimg.com/vi/Lx5JBSjLIGE/hqdefault.jpg",
-   "id": "8e9f9248a1b2",
+   "published": "2026-12-01T23:55:40.000Z",
+   "summary": "How Buc-ee’s Turned a Gas Station Into a Destination",
+   "thumb": "https://i1.ytimg.com/vi/hzpWEnRdlNo/hqdefault.jpg",
+   "id": "40a942c3131a",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 2127,
-   "duration": "35:27"
-  },
-  {
-   "title": "How did these things become iconic breakfast foods?",
-   "url": "https://www.youtube.com/watch?v=XGVvx5t145s",
-   "source": "J.J. McCullough",
-   "feedId": "yt-j-j-mccullough",
-   "type": "video",
-   "tags": [
-    "politics",
-    "culture",
-    "entertainment"
-   ],
-   "published": "2026-12-01T19:12:37.000Z",
-   "summary": "A complete history of American breakfast foods. SUBSCRIBE: https://www.youtube.com/jjmccullough?sub_confirmation=1 FOLLOW ME: ✋🏻 Support me on PATREON! https://www.patreon.com/jjmccullough 📷 Follow me on INSTAGRAM! https://www.instagram.com/jjmccullough/ ✏️ Read my SUBSTACK:…",
-   "thumb": "https://i1.ytimg.com/vi/XGVvx5t145s/hqdefault.jpg",
-   "id": "a1f51ea837f5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1651,
-   "duration": "27:31"
+   "why": "0"
   },
   {
    "title": "Der genialste Polizeitrick der Darknet-Geschichte",
@@ -2195,27 +2229,6 @@
    "why": "0",
    "durationSec": 1594,
    "duration": "26:34"
-  },
-  {
-   "title": "Can the UK End New HIV Cases by 2030?",
-   "url": "https://www.youtube.com/watch?v=6AwKJUTx1eM",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-01T11:04:45.000Z",
-   "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required Order Too Long: Winter 2026: https://toolong.news/TL010 The government recently released its latest data on reported new HIV diagnoses in the last year. We go through the history of HIV in the UK and…",
-   "thumb": "https://i3.ytimg.com/vi/6AwKJUTx1eM/hqdefault.jpg",
-   "id": "682d217a2f9e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 499,
-   "duration": "8:19"
   },
   {
    "title": "KT #796 - KELLY (ADAM RAY) + MIKE FEENEY + TIM BUTTERLY",
@@ -2299,6 +2312,24 @@
    "duration": "23:07"
   },
   {
+   "title": "Why No One Is Saving Money Anymore",
+   "url": "https://www.youtube.com/shorts/iMmmr9a5yiA",
+   "source": "Economics Explained",
+   "feedId": "yt-economics-explained",
+   "type": "video",
+   "tags": [
+    "finance",
+    "listen"
+   ],
+   "published": "2026-11-30T13:50:37.000Z",
+   "summary": "Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/0Sz54Iw or code economics50 for 50% Off Monarch Core tier. 📫 95,000+ read our free newsletter that has weekly…",
+   "thumb": "https://i2.ytimg.com/vi/iMmmr9a5yiA/hqdefault.jpg",
+   "id": "bf55a463929d",
+   "score": 0,
+   "matched": [],
+   "why": "0"
+  },
+  {
    "title": "The Only Economic Variable That Matters (to most people)",
    "url": "https://www.youtube.com/watch?v=-3FrLOvXHY8",
    "source": "How Money Works",
@@ -2318,47 +2349,6 @@
    "why": "0",
    "durationSec": 815,
    "duration": "13:35"
-  },
-  {
-   "title": "How Britain’s 5G Network Became the Worst in Europe",
-   "url": "https://www.youtube.com/watch?v=zB_fp7f-P3c",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-30T10:00:21.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Pre-order a copy of Too Long: https://toolong.news/TL010 Why is it that 5G phone signal in the UK is so bad? How have we got to…",
-   "thumb": "https://i3.ytimg.com/vi/zB_fp7f-P3c/hqdefault.jpg",
-   "id": "188d8000d666",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 514,
-   "duration": "8:34"
-  },
-  {
-   "title": "We Visited Germany's Bicycle Capital",
-   "url": "https://www.youtube.com/watch?v=EyZhg_o6V84",
-   "source": "Easy German",
-   "feedId": "yt-easy-german",
-   "type": "video",
-   "tags": [
-    "german",
-    "listen"
-   ],
-   "published": "2026-11-29T18:00:37.000Z",
-   "summary": "Practice speaking German with us in our Conversation Membership: https://easygerman.link/membership_eg689 Download the PDF transcript (German & English) of this video for free: https://easygerman.link/lm-pdf-006-free-video-transcript --- LEARN MORE GERMAN WITH US: 🎧 LISTEN TO…",
-   "thumb": "https://i2.ytimg.com/vi/EyZhg_o6V84/hqdefault.jpg",
-   "id": "7644bf730ecf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1485,
-   "duration": "24:45"
   },
   {
    "title": "The World's Fastest-Growing Economy Is Really Weird",
@@ -2381,45 +2371,39 @@
    "duration": "18:57"
   },
   {
-   "title": "1 Leftist vs 20 Conservative Christians (ft. Tilly Middlehurst) | Surrounded",
-   "url": "https://www.youtube.com/watch?v=gUbK7WH-bbQ",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
+   "title": "The Phone Company That Started Building Cars",
+   "url": "https://www.youtube.com/shorts/OsrDKuetEIE",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
    "type": "video",
    "tags": [
-    "politics",
-    "debates"
+    "business"
    ],
-   "published": "2026-11-29T17:00:16.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i4.ytimg.com/vi/gUbK7WH-bbQ/hqdefault.jpg",
-   "id": "e90f310cd7e7",
+   "published": "2026-11-29T15:00:07.000Z",
+   "summary": "Xiaomi beat Apple in the electric car race.",
+   "thumb": "https://i4.ytimg.com/vi/OsrDKuetEIE/hqdefault.jpg",
+   "id": "fa7a72fcabd5",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 6391,
-   "duration": "1:46:31"
+   "why": "0"
   },
   {
-   "title": "Coding is solved: Now what do we do? | Simon Willison",
-   "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
-   "source": "Lenny's Podcast",
-   "feedId": "yt-lenny-s-podcast",
+   "title": "Space King 6 | First Teaser",
+   "url": "https://www.youtube.com/shorts/d_4MbsOUJJo",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
    "type": "video",
    "tags": [
-    "product",
-    "business",
-    "listen"
+    "comedy",
+    "cartoon"
    ],
-   "published": "2026-11-29T13:30:28.000Z",
-   "summary": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it…",
-   "thumb": "https://i2.ytimg.com/vi/izuAcwXLDso/hqdefault.jpg",
-   "id": "133074c7b9a6",
+   "published": "2026-11-28T17:32:50.000Z",
+   "summary": "The first teaser trailer for episode 6 of the Flashgitz indie animation series, Space King. #spaceking #spaceking6 #animation",
+   "thumb": "https://i1.ytimg.com/vi/d_4MbsOUJJo/hqdefault.jpg",
+   "id": "631239ba7b2a",
    "score": 0,
    "matched": [],
-   "why": "0",
-   "durationSec": 4434,
-   "duration": "1:13:54"
+   "why": "0"
   },
   {
    "title": "\"We May Have Just Nationalized Nvidia\"",
@@ -2461,25 +2445,6 @@
    "why": "0",
    "durationSec": 607,
    "duration": "10:07"
-  },
-  {
-   "title": "Why Billions of Dollars Still Can't Fix Public Transportation",
-   "url": "https://www.youtube.com/watch?v=rd2zOa9wZl4",
-   "source": "The Hustle",
-   "feedId": "yt-the-hustle",
-   "type": "video",
-   "tags": [
-    "business"
-   ],
-   "published": "2026-11-28T15:00:32.000Z",
-   "summary": "From the NYC subway to Amtrak, every transit complaint posted online has a business reason behind it. Joshua Schank, former Chief Innovation Office at the La Metro, breaks down why public transportation can be so frustrating. *Analyze Any Market Like An Expert*:…",
-   "thumb": "https://i3.ytimg.com/vi/rd2zOa9wZl4/hqdefault.jpg",
-   "id": "5512b1993863",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1358,
-   "duration": "22:38"
   },
   {
    "title": "Why Xbox is Dying",
@@ -2582,106 +2547,7 @@
    "why": "0",
    "durationSec": 3884,
    "duration": "1:04:44"
-  },
-  {
-   "title": "Why Net Migration has Plummeted",
-   "url": "https://www.youtube.com/watch?v=KFHIefCGvx4",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-11-27T10:00:28.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Pre-order a copy of Too Long: https://toolong.news/TL010 According to new data, net migration has more than halved since 2025…",
-   "thumb": "https://i4.ytimg.com/vi/KFHIefCGvx4/hqdefault.jpg",
-   "id": "21bafcd5b78c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 482,
-   "duration": "8:02"
-  },
-  {
-   "title": "How to Survive the Civil War: Union Edition",
-   "url": "https://www.youtube.com/watch?v=enjXQSOgEqs",
-   "source": "Bluejay",
-   "feedId": "yt-bluejay",
-   "type": "video",
-   "tags": [
-    "education"
-   ],
-   "published": "2026-11-26T20:30:38.000Z",
-   "summary": "Go to https://buyraycon.com/BLUEJAYBC to get up to 50% off sitewide. Thanks to Raycon for sponsoring! Big thanks to @iammrbeat for joining the show! (RIP) Join my Patreon to Support my Content! https://www.patreon.com/bluejayyt Check me out! RedJay ➤…",
-   "thumb": "https://i2.ytimg.com/vi/enjXQSOgEqs/hqdefault.jpg",
-   "id": "8f8bb5a73668",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1627,
-   "duration": "27:07"
-  },
-  {
-   "title": "Die Hacker in Trumps Handy",
-   "url": "https://www.youtube.com/watch?v=1YBf36c77aA",
-   "source": "Simplicissimus",
-   "feedId": "yt-simplicissimus",
-   "type": "video",
-   "tags": [
-    "german",
-    "education"
-   ],
-   "published": "2026-11-26T16:52:31.000Z",
-   "summary": "Sichere dir bei Flexispot ab dem 27.11.26, während der Black Friday Deals, Rabatte auf: - Das Tischgestell des E7 Plus: https://simpli.deals/flexispot_e7plus - Mit dem Code SIMPLI bekommst du 300€ Rabatt auf das Stuhlmodell Apollo: https://simpli.deals/flexispot_apollo - Und…",
-   "thumb": "https://i2.ytimg.com/vi/1YBf36c77aA/hqdefault.jpg",
-   "id": "4c90adac7169",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2178,
-   "duration": "36:18"
-  },
-  {
-   "title": "DIARRHEA UPDATE",
-   "url": "https://www.youtube.com/watch?v=OBLOgitYbXg",
-   "source": "Joel Haver",
-   "feedId": "yt-joel-haver",
-   "type": "video",
-   "tags": [
-    "entertainment"
-   ],
-   "published": "2026-11-26T16:00:07.000Z",
-   "summary": "Order Your Hubert Plushie Here -https://www.makeship.com/products/hubert-plush-1 Watch \"The Diarrhea Brothers Save the Day\" - https://youtu.be/h3UA8yfKRFY?si=ljtwok4eQuLlqX_v starring @TrentLenkarski @alexmartens @Sethward and @paul_maland with help from @nartharie Original…",
-   "thumb": "https://i4.ytimg.com/vi/OBLOgitYbXg/hqdefault.jpg",
-   "id": "0133ca28b0fd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 363,
-   "duration": "6:03"
-  },
-  {
-   "title": "I hope your small business fails",
-   "url": "https://www.youtube.com/watch?v=koEzwWog6tw",
-   "source": "Levi Hildebrand",
-   "feedId": "yt-levi-hildebrand",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "business"
-   ],
-   "published": "2026-11-26T15:00:32.000Z",
-   "summary": "🔒 Get 20% off DeleteMe by going to my sponsor link https://joindeleteme.com/LEVI and use code LEVI to protect your privacy! 🙌 Subscribe! https://www.youtube.com/channel/UC-OJ-24roEfQ_-PCnLJSckg?sub_confirmation=1 Join our Patreon: https://www.patreon.com/c/LeviHildebrand…",
-   "thumb": "https://i4.ytimg.com/vi/koEzwWog6tw/hqdefault.jpg",
-   "id": "e8f6dc654a3b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1284,
-   "duration": "21:24"
   }
  ],
- "contentHash": "e9887a7b065e"
+ "contentHash": "3810b05e09db"
 }
