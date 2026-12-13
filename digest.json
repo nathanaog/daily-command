@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12T18:30:03.674Z",
+ "generated": "2026-12-13T09:09:17.601Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 97,
+  "items": 98,
   "duplicatesMerged": 1,
-  "lengthsKnown": 97,
-  "lengthLookups": 14,
+  "lengthsKnown": 98,
+  "lengthLookups": 8,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -70,7 +70,7 @@
    "name": "Flashgitz",
    "type": "youtube",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "resolved": {
     "channelId": "UCNnKprAG-MWLsk-GsbsC2BA",
     "title": "Flashgitz",
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,171 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "OMG: Katie Zacharia Interview DISASTER!",
+   "url": "https://www.youtube.com/watch?v=IVhTCiUqRYQ",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-13T01:35:09.000Z",
+   "summary": "Luke discusses Katie Zacharia reflecting on what went wrong in her tenure as Press Secretary. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/IVhTCiUqRYQ/hqdefault.jpg",
+   "id": "8a57da4139bb",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 599,
+   "duration": "9:59"
+  },
+  {
+   "title": "Hannity VISIBLY STUNNED as Guest Reveals IT’S ALL OVER!",
+   "url": "https://www.youtube.com/watch?v=8ypQtPx3qQE",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-12T22:30:35.000Z",
+   "summary": "Luke discusses a recent Sean Hannity podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i1.ytimg.com/vi/8ypQtPx3qQE/hqdefault.jpg",
+   "id": "135d1c554718",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 806,
+   "duration": "13:26"
+  },
+  {
+   "title": "tagesthemen 21:45 Uhr, 12.12.2026",
+   "url": "https://www.youtube.com/watch?v=hMaisfv7aoQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-12T21:21:35.000Z",
+   "summary": "tagesthemen 21:45 Uhr Mindestens elf Tote und mehr als 1700 Verletzte nach Explosionen und Bränden in serbischer Sprengstofffabrik, Zehntausende demonstrieren bundesweit gegen die AfD, Diskussion über Besetzung der SPD-Doppelspitze beim nächsten Parteitag, Der Sport, Das Wetter…",
+   "thumb": "https://i1.ytimg.com/vi/hMaisfv7aoQ/hqdefault.jpg",
+   "id": "9a1a95fd0e18",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1206,
+   "duration": "20:06"
+  },
+  {
+   "title": "It was FAKE!",
+   "url": "https://www.youtube.com/watch?v=IOR1lDGZ5Xc",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-12T20:30:32.000Z",
+   "summary": "Luke discusses Jared Kushner's blunder. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i2.ytimg.com/vi/IOR1lDGZ5Xc/hqdefault.jpg",
+   "id": "a24090e61e99",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 481,
+   "duration": "8:01"
+  },
+  {
+   "title": "SPACE KING 6 - Boy Hunt",
+   "url": "https://www.youtube.com/watch?v=2dPu30bg8vE",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "cartoon"
+   ],
+   "published": "2026-12-12T20:28:38.000Z",
+   "summary": "NEW LIMITED MERCH ► https://flashgitz.shop Created by ► Tom Hinchliffe & Don Greger Cast ► Captain / Chestnut - Don Greger Bryce / Hatemonger / Hatemace / High Command - Tom Hinchliffe Xander - Albert Hutchins Project Manager ► Melanie Stan Production Coordinator► Melissa I…",
+   "thumb": "https://i3.ytimg.com/vi/2dPu30bg8vE/hqdefault.jpg",
+   "id": "3040c69604a4",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 1754,
+   "duration": "29:14"
+  },
+  {
+   "title": "Streamer Humiliates Short Guy... Cries When He Fights Back",
+   "url": "https://www.youtube.com/watch?v=oB50VuGGtLo",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-12T20:09:42.000Z",
+   "summary": "He are now reaching the level of prankless harm instead of harmless pranks and this girl being a girl is what saved her from (well deserved) consequences. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
+   "thumb": "https://i4.ytimg.com/vi/oB50VuGGtLo/hqdefault.jpg",
+   "id": "74729b249a6c",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 543,
+   "duration": "9:03"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 12.12.2026",
+   "url": "https://www.youtube.com/watch?v=-zu8VuogGzY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-12T19:29:05.000Z",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 0:21 Mindestens elf Tote nach gewaltiger Explosion auf Gelände einer Sprengstofffabrik in Serbien, 3:40 SPD-Präsidium und…",
+   "thumb": "https://i2.ytimg.com/vi/-zu8VuogGzY/hqdefault.jpg",
+   "id": "d046b3d0a654",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 949,
+   "duration": "15:49"
+  },
+  {
+   "title": "Masked Right Winger POSTED THIS VIDEO About Me!",
+   "url": "https://www.youtube.com/watch?v=84QUdUktTJs",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-12T18:30:20.000Z",
+   "summary": "Luke discusses a recent video he came across covering his Nick Fuentes debate. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/84QUdUktTJs/hqdefault.jpg",
+   "id": "07969c8cbdea",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 790,
+   "duration": "13:10"
+  },
   {
    "title": "GTA 6: 10 Updates Rockstar Would REGRET Ignoring",
    "url": "https://www.youtube.com/watch?v=8p0_ecECbI8",
@@ -722,9 +883,9 @@
    "summary": "Here are some fun things and fixes we’d like to see be added to Grand Theft Auto VI. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 1:04 Number 10 3:48 Number 9 5:23 Number 8 6:09 Number 7 7:28 Number 6 8:37 Number 5 9:41 Number 4 11:15…",
    "thumb": "https://i1.ytimg.com/vi/8p0_ecECbI8/hqdefault.jpg",
    "id": "e5bfc1a73804",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1009,
    "duration": "16:49"
   },
@@ -743,9 +904,9 @@
    "summary": "Mehr als neun Jahre nach seiner Flucht nach Belgien ist der katalanische Separatistenführer Carles Puigdemont nach Spanien zurückgekehrt. Unmittelbar nach seiner Landung auf dem Flughafen von Barcelona fuhr der 63-Jährige zum Regionalparlament. Dort sollte er von…",
    "thumb": "https://i3.ytimg.com/vi/67OxViq4lP8/hqdefault.jpg",
    "id": "06a62055cb03",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 172,
    "duration": "2:52"
   },
@@ -763,9 +924,9 @@
    "summary": "Dahlia Rizk enters the Tank seeking $100,000 for 10% of Buckle Me Baby Coats, a patented children's outerwear brand designed to keep kids warm while allowing car seat harnesses to fit safely. From Season 12, Episode 7 Watch Shark Tank US Now:…",
    "thumb": "https://i1.ytimg.com/vi/tm2PixvE3ac/hqdefault.jpg",
    "id": "609bb20735cf",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 680,
    "duration": "11:20"
   },
@@ -783,9 +944,9 @@
    "summary": "Russia’s war in Ukraine is the bloodiest in decades. Is Vladimir Putin losing his grip? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Since September Ukraine has taken more ground than it has ceded on the front line. Russia is losing men faster than it can…",
    "thumb": "https://i3.ytimg.com/vi/VTf3PI3Gips/hqdefault.jpg",
    "id": "ab2a9964edcc",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 602,
    "duration": "10:02"
   },
@@ -803,14 +964,14 @@
    "summary": "Simon Marks joins Iain Dale to discuss Vance's latest insult towards the UK and Simon shares his prediction for the next Republican candidate. The Vice President launched the tirade in which he described patients as \"miserable\" and said the answer to solving the crisis was \"not…",
    "thumb": "https://i4.ytimg.com/vi/kmfx_4V-Gqs/hqdefault.jpg",
    "id": "1368ff69cf49",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 498,
    "duration": "8:18"
   },
   {
-   "title": "Protest in München: Warum Menschen jetzt gegen die AfD aufstehen",
+   "title": "Bundesweite Demos gegen AfD: Warum jetzt viele auf die Straße gehen",
    "url": "https://www.youtube.com/watch?v=OGwfy1vNtmM",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
@@ -824,9 +985,9 @@
    "summary": "Zum ersten Mal ist mit Ulrich Siegmund in Sachsen-Anhalt ein AfD-Politiker zum Ministerpräsidenten gewählt worden. Das treibt am Samstag viele Menschen auf die Straße. Anlass ist die Wahl Ulrich Siegmunds zum Regierungschef in Sachsen-Anhalt und damit zum ersten…",
    "thumb": "https://i4.ytimg.com/vi/OGwfy1vNtmM/hqdefault.jpg",
    "id": "83c31b9e352b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 193,
    "duration": "3:13"
   },
@@ -844,9 +1005,9 @@
    "summary": "US Vice President JD Vance has described the NHS as one of the \"worst healthcare systems in the world\" which is \"impossible to reform\". 00:00 | JD Vance attacks the NHS 00:31 | Marjorie Taylor Greene on soaring US health insurance costs 01:14 | Iain Dale compares UK and US…",
    "thumb": "https://i3.ytimg.com/vi/JZdgqSi71Z4/hqdefault.jpg",
    "id": "edfe94336411",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1437,
    "duration": "23:57"
   },
@@ -864,9 +1025,9 @@
    "summary": "JD Vance has declared the NHS as one of the 'worst healthcare systems' in the world. Rachel Johnson has a few words for him... The Vice President launched the tirade in which he described patients as \"miserable\" and said the answer to solving the crisis was \"not socialism or…",
    "thumb": "https://i2.ytimg.com/vi/-BU3fwEcaHk/hqdefault.jpg",
    "id": "f2504f34af77",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 684,
    "duration": "11:24"
   },
@@ -885,9 +1046,9 @@
    "summary": "Nahe der serbischen Hauptstadt Belgrad hat es mehrere Explosionen in einer Sprengstofffabrik gegeben. In dem Ort Baric wurden nach Behördenangaben mehrere Menschen getötet, mindestens 700 sind verletzt. Bisher gibt es keine Angaben zur Ursache der Explosionen. Der…",
    "thumb": "https://i2.ytimg.com/vi/eaBbDVVAOGw/hqdefault.jpg",
    "id": "cc2a449d3ef1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 331,
    "duration": "5:31"
   },
@@ -906,9 +1067,9 @@
    "summary": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark! Bitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually…",
    "thumb": "https://i2.ytimg.com/vi/Y75duRIVflM/hqdefault.jpg",
    "id": "a6bf1b1ccc1d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2236,
    "duration": "37:16"
   },
@@ -926,53 +1087,11 @@
    "summary": "In this edition of American Week, Simon Marks breaks down the ongoing implications of the Nvidia scandal and reflects on the legacy of American Pie singer Don McLean. 0:00 | Jensen Huang testifies before Senators 6:12 | JD Vance faces the ‘big question’ 7:39 | Rubio sidesteps…",
    "thumb": "https://i4.ytimg.com/vi/WjCMoEuZpHQ/hqdefault.jpg",
    "id": "380399c39f48",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 737,
    "duration": "12:17"
-  },
-  {
-   "title": "Europa vor der Wahl: Gibt es 2027 einen Rechtsruck?",
-   "url": "https://www.youtube.com/watch?v=ehLN-ynam2g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-12T11:18:54.000Z",
-   "summary": "2027 könnte für Europa zu einem politisch entscheidenden Jahr werden. In mehreren EU-Staaten stehen wichtige Wahlen an – unter anderem in Frankreich, Italien und Polen. Dabei rückt eine Frage besonders in den Fokus: Gewinnen rechte Parteien weiter an Einfluss? Und welche Folgen…",
-   "thumb": "https://i2.ytimg.com/vi/ehLN-ynam2g/hqdefault.jpg",
-   "id": "8831fb8ecf97",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 224,
-   "duration": "3:44"
-  },
-  {
-   "title": "Klingbeil zieht sich zurück: Was der Wechsel an der SPD-Spitze bedeutet",
-   "url": "https://www.youtube.com/watch?v=nhr-Wchu0UU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-12T09:14:51.000Z",
-   "summary": "SPD-Chef Lars Klingbeil will künftig nicht mehr an der Spitze der Partei stehen. Er werde auf dem Parteitag im Januar nicht erneut für den Vorsitz kandidieren und habe sich das \"gründlich überlegt\", sagte der Vizekanzler. Bei der SPD geht die Suche nach einer neuen…",
-   "thumb": "https://i3.ytimg.com/vi/nhr-Wchu0UU/hqdefault.jpg",
-   "id": "7c5cc4274d8a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 77,
-   "duration": "1:17"
   },
   {
    "title": "KT: Behind the Tape (Ep: 797 Joe Derosa + Heidi)",
@@ -1014,26 +1133,6 @@
    "why": "0",
    "durationSec": 1287,
    "duration": "21:27"
-  },
-  {
-   "title": "OMG WATCH: He’s REALIZING He’s F***ED!",
-   "url": "https://www.youtube.com/watch?v=RBpdNLf-VCw",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-12T00:30:16.000Z",
-   "summary": "Luke discusses JD Vance's interview with Sean Hannity. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i3.ytimg.com/vi/RBpdNLf-VCw/hqdefault.jpg",
-   "id": "b3d4564183c7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 512,
-   "duration": "8:32"
   },
   {
    "title": "GAME AWARDS SHOCKERS, NEW $80 MILLION GAME GETS SHUT DOWN, & MORE",
@@ -1114,26 +1213,6 @@
    "duration": "8:44"
   },
   {
-   "title": "OH SH*T: Putin FREEZES UP Mid-Interview in HUMILIATING Moment!",
-   "url": "https://www.youtube.com/watch?v=YkOeceV7XdU",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-11T18:02:05.000Z",
-   "summary": "Luke discusses a recent crazy Putin moment. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i2.ytimg.com/vi/YkOeceV7XdU/hqdefault.jpg",
-   "id": "075a602aa404",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 768,
-   "duration": "12:48"
-  },
-  {
    "title": "Top 5 Sweet Treats To Satisfy Your Cravings | Shark Tank US | Shark Tank Global",
    "url": "https://www.youtube.com/watch?v=L5aFI1txEw8",
    "source": "Shark Tank Global",
@@ -1192,26 +1271,6 @@
    "why": "0",
    "durationSec": 4766,
    "duration": "1:19:26"
-  },
-  {
-   "title": "WHAT JUST HAPPENED at This Trump Speech?!",
-   "url": "https://www.youtube.com/watch?v=tvKFfThhlmo",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-11T16:00:07.000Z",
-   "summary": "Luke discusses Trump being named an honorary FBI special agent. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/tvKFfThhlmo/hqdefault.jpg",
-   "id": "ba2e6a246ed7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 593,
-   "duration": "9:53"
   },
   {
    "title": "It Turns Out Layoffs Have Consequences",
@@ -1273,26 +1332,6 @@
    "why": "0",
    "durationSec": 852,
    "duration": "14:12"
-  },
-  {
-   "title": "OMG: Fox Host SHUTS DOWN Co-Host, EXPOSES Trump Official!",
-   "url": "https://www.youtube.com/watch?v=_XmtDKo2oW0",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-11T03:55:29.000Z",
-   "summary": "Luke discusses a recent segment on Fox & Friends. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i4.ytimg.com/vi/_XmtDKo2oW0/hqdefault.jpg",
-   "id": "bd844e7bcef2",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 499,
-   "duration": "8:19"
   },
   {
    "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
@@ -2301,25 +2340,6 @@
    "duration": "19:48"
   },
   {
-   "title": "Turned Her Doctor Into Content... Now She's Crying About Her Lost Surgery",
-   "url": "https://www.youtube.com/watch?v=g0AnHxa9xoY",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-02T22:51:30.000Z",
-   "summary": "Woman cries on camera (Preach's favorite) after her doctor cancelled an important medical procedure due to her social media posts. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach…",
-   "thumb": "https://i4.ytimg.com/vi/g0AnHxa9xoY/hqdefault.jpg",
-   "id": "5a83e41255c6",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 586,
-   "duration": "9:46"
-  },
-  {
    "title": "Nick Clegg: Betting on Trump was “a huge mistake” for big tech | The Economist",
    "url": "https://www.youtube.com/watch?v=iDe2Gdc6mVc",
    "source": "The Economist",
@@ -2646,5 +2666,5 @@
    "duration": "1:13:54"
   }
  ],
- "contentHash": "14233b7523c8"
+ "contentHash": "ca5938d2e380"
 }
