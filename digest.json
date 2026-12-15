@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-14T19:35:25.250Z",
+ "generated": "2026-12-15T15:28:50.288Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
   "items": 97,
   "duplicatesMerged": 1,
-  "lengthsKnown": 95,
-  "lengthLookups": 17,
-  "lengthFailures": 2,
+  "lengthsKnown": 97,
+  "lengthLookups": 18,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 2
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -215,7 +213,7 @@
    "name": "TLDR News",
    "type": "youtube",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
@@ -462,7 +460,7 @@
    "name": "Lenny's Podcast",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UC6t1O76G0jYXOAoYCm153dA",
     "title": "Lenny's Podcast",
@@ -660,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,16 +676,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-germany",
@@ -698,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -707,12 +705,359 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
   {
-   "title": "The Good Liars 2026 - Episode I",
+   "title": "Was Burnham’s Man City gamble worth it?",
+   "url": "https://www.youtube.com/watch?v=hvTKI25d89s",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T15:24:26.000Z",
+   "summary": "Downing Street has released the details of 54 occasions where Andy Burnham met with Manchester City officials when he was mayor of the city. Details of the Prime Minister’s contacts with the club and its Abu Dhabi owners during his time as Greater Manchester mayor were released…",
+   "thumb": "https://i1.ytimg.com/vi/hvTKI25d89s/hqdefault.jpg",
+   "id": "d8a32311c9de",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 547,
+   "duration": "9:07"
+  },
+  {
+   "title": "Regierungserklärung in Sachsen-Anhalt: Opposition lehnt Angebote von Siegmund ab",
+   "url": "https://www.youtube.com/watch?v=2Uh-EyIjgBM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-15T14:19:12.000Z",
+   "summary": "Eine Woche nach seiner Wahl hat Sachsen-Anhalts Ministerpräsident Ulrich Siegmund seine erste Regierungserklärung im Magdeburger Landtag abgeben. Die AfD verfügt dort nicht über eine eigene Mehrheit. Siegmund sieht seine Minderheitsregierung dennoch auf Kurs. Grundlage ist das…",
+   "thumb": "https://i3.ytimg.com/vi/2Uh-EyIjgBM/hqdefault.jpg",
+   "id": "b052383b3043",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 295,
+   "duration": "4:55"
+  },
+  {
+   "title": "Why is AI so dangerous? LBC callers try to explain",
+   "url": "https://www.youtube.com/watch?v=2kz7hiinv5A",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T14:14:27.000Z",
+   "summary": "The AI minister has told LBC that it's 'not appropriate' to point to specific areas that could be impacted by a fallout from artificial intelligence after the PM warned of an impending 'dangerous incident' involving the technology. AI minister Kanishka Narayan said that the…",
+   "thumb": "https://i3.ytimg.com/vi/2kz7hiinv5A/hqdefault.jpg",
+   "id": "3c8baf46bcfd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1876,
+   "duration": "31:16"
+  },
+  {
+   "title": "HE RESPONDED",
+   "url": "https://www.youtube.com/watch?v=vh6j8jbFYTg",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T14:00:39.000Z",
+   "summary": "Luke discusses Piers Morgan's response to the tragedy that took place in Milwaukee. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i3.ytimg.com/vi/vh6j8jbFYTg/hqdefault.jpg",
+   "id": "87d1d9be9b67",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 564,
+   "duration": "9:24"
+  },
+  {
+   "title": "\"Cooked” to model of the year: How on earth did Google take the AI lead?",
+   "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
+   "source": "Lenny's Podcast",
+   "feedId": "yt-lenny-s-podcast",
+   "type": "video",
+   "tags": [
+    "product",
+    "business",
+    "listen"
+   ],
+   "published": "2026-12-15T13:30:30.000Z",
+   "summary": "Just months ago, much of tech had written Google off in the AI race. Today, Gemini’s Neon is one of the most beloved frontier models on the market—many builders are calling it the model of the year. Melvin Johnson oversees post-training for Gemini at Google DeepMind and has…",
+   "thumb": "https://i3.ytimg.com/vi/fWtz2rP38vs/hqdefault.jpg",
+   "id": "913f6009b462",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 4555,
+   "duration": "1:15:55"
+  },
+  {
+   "title": "Sorge vor AfD-Politik: Wie groß ist die Verunsicherung in Sachsen-Anhalt?",
+   "url": "https://www.youtube.com/watch?v=5pDrs4ufkkw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-15T12:54:29.000Z",
+   "summary": "Knappe Kassen, Lehrpläne, Remigration, Gendersprache: Sachsen-Anhalts AfD-Ministerpräsident Siegmund hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage. Eine Woche nach seiner Wahl hat Sachsen-Anhalts…",
+   "thumb": "https://i2.ytimg.com/vi/5pDrs4ufkkw/hqdefault.jpg",
+   "id": "7d72c978e52c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 320,
+   "duration": "5:20"
+  },
+  {
+   "title": "James O'Brien reacts to Andy Burnham's stark AI warning",
+   "url": "https://www.youtube.com/watch?v=0g4WiX3wTwk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T11:35:25.000Z",
+   "summary": "James O'Brien reacts as Andy Burnham warns that an AI incident could be 'weeks away'. The Prime Minister said the risk was becoming \"more and more necessary\" to address after meeting technology bosses in Miami on the eve of the G20 summit. He told reporters that the UK would…",
+   "thumb": "https://i1.ytimg.com/vi/0g4WiX3wTwk/hqdefault.jpg",
+   "id": "e397596254f9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 966,
+   "duration": "16:06"
+  },
+  {
+   "title": "MOMA-Reporter: Stressabbau mit Action-Painting",
+   "url": "https://www.youtube.com/watch?v=wNRPf2eeA-U",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-15T11:15:03.000Z",
+   "summary": "Seid Ihr total gestresst? Dann versucht es doch mal mit Action Painting. Hier wird Kunst komplett auf den Kopf gestellt. Bei den „Action Painters“ wird in einem speziell ausgerüsteten Raum nicht einfach schön gemalt, sondern gespritzt, gekleckert und geworfen. Ausgestattet mit…",
+   "thumb": "https://i4.ytimg.com/vi/wNRPf2eeA-U/hqdefault.jpg",
+   "id": "90a73ddb609f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 306,
+   "duration": "5:06"
+  },
+  {
+   "title": "Did Andy Burnham say more than he meant to at the G20?",
+   "url": "https://www.youtube.com/watch?v=IYeyPECmT5I",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T10:05:30.000Z",
+   "summary": "00:29 LBC's Political Editor Natasha Clark explains the key points from the G20 summit. 02:39 Andy Burnham says he doesn't wish to inflict 'strategic defeat' on Russia 03:30 The Spectator's Lisa Haseldine is asked whether this was a 'slip up' or if newspapers are making a meal…",
+   "thumb": "https://i2.ytimg.com/vi/IYeyPECmT5I/hqdefault.jpg",
+   "id": "ed4c09d5ae3f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 533,
+   "duration": "8:53"
+  },
+  {
+   "title": "Uni Gießen: Wie verletzte Wildtiere wieder fit gemacht werden | tagesthemen mittendrin",
+   "url": "https://www.youtube.com/watch?v=Qk_GLrDDiSQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-15T08:38:47.000Z",
+   "summary": "Der Klimawandel setzt Wildtieren in Deutschland zu, Menschen dringen immer mehr in ihre Lebensräume ein. Auch deshalb kommt es häufiger vor, dass sie sich verletzen und Hilfe brauchen - und die bekommen sie an der Justus-Liebig-Universität in Gießen, in der Wildtierklinik und…",
+   "thumb": "https://i2.ytimg.com/vi/Qk_GLrDDiSQ/hqdefault.jpg",
+   "id": "a7d296352fad",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 252,
+   "duration": "4:12"
+  },
+  {
+   "title": "Neues Design für Euroscheine: Warum bald Vögel auf dem Geld sind",
+   "url": "https://www.youtube.com/watch?v=XaX7aZ-MlM4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-15T08:16:34.000Z",
+   "summary": "Bezahlen mit Storch und Mauerläufer: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt. Mehr Informationen zu diesem Thema:…",
+   "thumb": "https://i1.ytimg.com/vi/XaX7aZ-MlM4/hqdefault.jpg",
+   "id": "4fa555ff5b2d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 104,
+   "duration": "1:44"
+  },
+  {
+   "title": "Republican CRIES on House Floor after BEING FIRED!",
+   "url": "https://www.youtube.com/watch?v=gpVB3SzytCw",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T05:15:34.000Z",
+   "summary": "Luke discusses Virginia Foxx's farewell speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i4.ytimg.com/vi/gpVB3SzytCw/hqdefault.jpg",
+   "id": "640b0e46c7c6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 494,
+   "duration": "8:14"
+  },
+  {
+   "title": "OH SH*T: Netanyahu MELTS DOWN in Public as HIS WORLD COLLAPSES!",
+   "url": "https://www.youtube.com/watch?v=QFt2JlwrSHE",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T03:30:22.000Z",
+   "summary": "Luke is joined by Micah Erfan to discuss Israeli politics, German elections, and more. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/QFt2JlwrSHE/hqdefault.jpg",
+   "id": "08e6ae51280c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2578,
+   "duration": "42:58"
+  },
+  {
+   "title": "KT #798 - RICK INGRAHAM + ORNY ADAMS",
+   "url": "https://www.youtube.com/watch?v=niQewPTY1xM",
+   "source": "Kill Tony",
+   "feedId": "yt-kill-tony",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "standup",
+    "listen"
+   ],
+   "published": "2026-12-15T02:00:10.000Z",
+   "summary": "Rick Ingraham, Orny Adams, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban - RECORDED–…",
+   "thumb": "https://i3.ytimg.com/vi/niQewPTY1xM/hqdefault.jpg",
+   "id": "f9a25eeb396c",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 7405,
+   "duration": "2:03:25"
+  },
+  {
+   "title": "OMG: Talarico VISIBLY P*SSES OFF Leavitt on National TV!",
+   "url": "https://www.youtube.com/watch?v=ldOhZdrSqUA",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-15T00:50:36.000Z",
+   "summary": "Luke discusses Leavitt's response to Talarico's recent speech about Jesus. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/ldOhZdrSqUA/hqdefault.jpg",
+   "id": "2e70aaadedfc",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 954,
+   "duration": "15:54"
+  },
+  {
+   "title": "OH SH*T: World Leaders DO IT To TRUMP’S FACE!",
+   "url": "https://www.youtube.com/watch?v=NOTmJshfSyE",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-14T22:50:27.000Z",
+   "summary": "Luke discusses the latest G20 summit in Florida. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i3.ytimg.com/vi/NOTmJshfSyE/hqdefault.jpg",
+   "id": "69e1eb34efc3",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 793,
+   "duration": "13:13"
+  },
+  {
+   "title": "If I'd said this a decade ago, you'd have thought I was mad… | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=tePep-cXP-A",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-14T22:00:10.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 14th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC is the home of live debate around news and current…",
+   "thumb": "https://i1.ytimg.com/vi/tePep-cXP-A/hqdefault.jpg",
+   "id": "7c1e9b40a74b",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 9147,
+   "duration": "2:32:27"
+  },
+  {
+   "title": "THE GOOD LIARS 2026 - Episode I",
    "url": "https://www.youtube.com/watch?v=8fPUnP1zi58",
    "source": "The Good Liars",
    "feedId": "yt-the-good-liars",
@@ -726,71 +1071,11 @@
    "summary": "The Good Liars revisit some of the best (and worst) of 2026 https://linktr.ee/thegoodliars",
    "thumb": "https://i1.ytimg.com/vi/8fPUnP1zi58/hqdefault.jpg",
    "id": "06445a8727b0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
-  },
-  {
-   "title": "Machtverlust beim G20-Gipfel: Warum Europas Stimme immer leiser wird",
-   "url": "https://www.youtube.com/watch?v=vkOe2FjJgGM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-14T19:29:04.000Z",
-   "summary": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Die offizielle Zusage aus dem chinesischen Außenministerium kam wie so oft…",
-   "thumb": "https://i3.ytimg.com/vi/vkOe2FjJgGM/hqdefault.jpg",
-   "id": "977d3dbdaaed",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 277,
-   "duration": "4:37"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 14.12.2026",
-   "url": "https://www.youtube.com/watch?v=GYopwyPKxJA",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-14T19:28:01.000Z",
-   "summary": "tagesschau 20:00 Uhr G20-Gipfel im Luxus-Golf-Ressort von US-Präsident Trump in Miami, EU beschließt weiteres Sanktionspaket gegen Russland, Neue israelische Regierung beschließt Untersuchung der Hintergründe des Hamas-Überfalls 2023, Expertenkommission im Auftrag von…",
-   "thumb": "https://i4.ytimg.com/vi/GYopwyPKxJA/hqdefault.jpg",
-   "id": "386ca404921c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 941,
-   "duration": "15:41"
-  },
-  {
-   "title": "Andy Burnham calls out Putin at G20 summit",
-   "url": "https://www.youtube.com/watch?v=nQFm2Ndm97M",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T18:39:54.000Z",
-   "summary": "Andy Burnham urged Vladimir Putin to “end this war now” as the Prime Minister raised the issue of the Ukraine war in his opening speech at the G20 summit. \"I want to make clear that the United Kingdom condemns the illegal invasion of Ukraine unreservedly, and we will stand by…",
-   "thumb": "https://i3.ytimg.com/vi/nQFm2Ndm97M/hqdefault.jpg",
-   "id": "4c4ff3793f3b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 706,
-   "duration": "11:46"
+   "why": "0",
+   "durationSec": 1346,
+   "duration": "22:26"
   },
   {
    "title": "Top 20 NEW Games of 2027 (First Half)",
@@ -805,9 +1090,9 @@
    "summary": "The first half of 2027 is already stacked with new game releases for PC, PS5, Xbox Series X/S, and Nintendo Switch 2. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:42 Stranger Than Heaven 2:12 Metro 2039 4:06 Tomb Raider: Legacy of…",
    "thumb": "https://i3.ytimg.com/vi/jURwC-OPHgk/hqdefault.jpg",
    "id": "ccf42100cc54",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1866,
    "duration": "31:06"
   },
@@ -825,9 +1110,9 @@
    "summary": "Orange County founders Aarica Griner and Nick Murray enter the Tank seeking $100,000 for 10% of Hot Girl Soda, an aloe vera-infused prebiotic drink designed to make wellness a little more fun. But with only $8,500 in sales, no retail partnerships and Aarica's mother taking out…",
    "thumb": "https://i2.ytimg.com/vi/I7uE2gAGdM8/hqdefault.jpg",
    "id": "651f84373e08",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 554,
    "duration": "9:14"
   },
@@ -844,132 +1129,11 @@
    "summary": "Speaking at the G20 summit, Andy Burnham calls on Vladimir Putin to end the war in Ukraine, insisting that Russia is not winning and that a permanent ceasefire is within the Russian president's power to deliver. He also sets out Britain's plans to tackle debt and structural…",
    "thumb": "https://i2.ytimg.com/vi/ixXx3W-dONw/hqdefault.jpg",
    "id": "bb57b2d39fcd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 481,
    "duration": "8:01"
-  },
-  {
-   "title": "Musterung für 18-Jährige: Pistorius eröffnet Zentrum in Schwerin",
-   "url": "https://www.youtube.com/watch?v=KxZMGKB_c2g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-14T17:22:27.000Z",
-   "summary": "15 Jahre nach dem Aussetzen der Wehrpflicht hat Verteidigungsminister Boris Pistorius (SPD) in Schwerin das bundesweit erste Musterungszentrum für den neuen Wehrdienst eröffnet. Es befindet sich in einem Einkaufszentrum. In der Mitte der Gesellschaft sei der „Neue Wehrdienst“…",
-   "thumb": "https://i4.ytimg.com/vi/KxZMGKB_c2g/hqdefault.jpg",
-   "id": "e4f609bc624b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 106,
-   "duration": "1:46"
-  },
-  {
-   "title": "Mietrecht vor Reform: Was die neuen Pläne für deinen Mietvertrag bedeuten",
-   "url": "https://www.youtube.com/watch?v=OZkijwJ2I2w",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-14T17:21:21.000Z",
-   "summary": "Rund 30 Ideen für neue Regeln im Mietrecht hat eine Expertengruppe vorgestellt. Eine Empfehlung: Es soll einfacher werden, Bußgelder für überhöhte Mieten zu verhängen. Nachgeschärft werden soll bei Untervermietung und Eigenbedarf. Behörden sollen nach dem Vorschlag einer…",
-   "thumb": "https://i4.ytimg.com/vi/OZkijwJ2I2w/hqdefault.jpg",
-   "id": "ec75938913f6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 106,
-   "duration": "1:46"
-  },
-  {
-   "title": "If I'd said this a decade ago, you'd have thought I was mad… | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=tePep-cXP-A",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T17:05:16.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 14th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC is the home of live debate around news and current…",
-   "thumb": "https://i1.ytimg.com/vi/tePep-cXP-A/hqdefault.jpg",
-   "id": "7c1e9b40a74b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
-  },
-  {
-   "title": "Why Simon Marks believes Trump will make money from the G20 Summit",
-   "url": "https://www.youtube.com/watch?v=XEbubue_pNI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T17:00:37.000Z",
-   "summary": "Putin is due to join the G20 Summit by video link, after Donald Trump invited the Russian leader but not Volodymyr Zelenskyy. The G20 summit is being held in Miami at Trump’s personal resort, Doral Resort, with sessions on growth and deregulation. James O’Brien talks to Simon…",
-   "thumb": "https://i1.ytimg.com/vi/XEbubue_pNI/hqdefault.jpg",
-   "id": "53973408a028",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 743,
-   "duration": "12:23"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 14.12.2026",
-   "url": "https://www.youtube.com/watch?v=ccUwzgY-9hU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-14T16:48:45.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr G20: Treffen in Miami, Bundeswehr: Neue Soldaten gesucht, Nach Explosion: Trauer in Serbien, Nordsee: Viele Kegelrobben geboren, Das Wetter https://www.tagesschau.de",
-   "thumb": "https://i4.ytimg.com/vi/ccUwzgY-9hU/hqdefault.jpg",
-   "id": "f9ea9a0c1330",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 463,
-   "duration": "7:43"
-  },
-  {
-   "title": "Why is your Christmas dinner getting more expensive?",
-   "url": "https://www.youtube.com/watch?v=HqW_bADtrr4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T16:00:29.000Z",
-   "summary": "LBC's George Icke and Talia Keane head to the 'Rural Capital of Food', Melton Mowbray, to speak to farmers and butchers about the price increases across their industries. Consumers face paying 3.3% more for Christmas dinner than they did last year, figures show - as grocery…",
-   "thumb": "https://i1.ytimg.com/vi/HqW_bADtrr4/hqdefault.jpg",
-   "id": "f1243713051b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 533,
-   "duration": "8:53"
   },
   {
    "title": "45 tonnes, 2000rpm, no brakes.",
@@ -984,31 +1148,11 @@
    "summary": "With a storm approaching, a take the jump seat on board the Isle of Wight's hovercraft. | 🔐 AD: Keep your personal data safe with Incogni: https://incogni.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/ 🟥 MORE FROM TOM: https://www.tomscott.com/ (you…",
    "thumb": "https://i4.ytimg.com/vi/KGX3NoVxPEM/hqdefault.jpg",
    "id": "9832cc0bfe52",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1415,
    "duration": "23:35"
-  },
-  {
-   "title": "‘Trump brings Putin in from the cold’ | Jon Sopel and Christiane Amanpour",
-   "url": "https://www.youtube.com/watch?v=CNXfrWY7kb4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T15:35:12.000Z",
-   "summary": "00:57 Christiane Amanpour speaks to Shelagh Fogarty 08:28 Shelagh hears from the News Agents' Jon Sopel Andy Burnham has promised to confront Vladimir Putin at the G20 - after President Trump invited the Russian leader to speak via video call. Is this the right course of…",
-   "thumb": "https://i4.ytimg.com/vi/CNXfrWY7kb4/hqdefault.jpg",
-   "id": "064da7458ef3",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 856,
-   "duration": "14:16"
   },
   {
    "title": "Why US Military Gear Shocks North Korean Tank Commanders Marathon",
@@ -1023,9 +1167,9 @@
    "summary": "Ex-North Korean Tank Commanders Kwon Hyo-jin & Jung Min-woo Shocked by US vs North Korean Military Gear Comparison 00:00 Compare USA vs North Korea Military Gear 18:31 React to U.S RuckSack 37:14 React to USA vs North Korea Military Comparison Copyright © The NK Guys. All…",
    "thumb": "https://i4.ytimg.com/vi/Wk-pXllGzCc/hqdefault.jpg",
    "id": "101487d7cc4c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3143,
    "duration": "52:23"
   },
@@ -1044,31 +1188,11 @@
    "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 Why, despite being in the midst of a housing crisis, are house prices…",
    "thumb": "https://i1.ytimg.com/vi/T69_ZxoHqtU/hqdefault.jpg",
    "id": "14a577c30322",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 482,
-   "duration": "8:02"
-  },
-  {
-   "title": "This is actually horrifying",
-   "url": "https://www.youtube.com/watch?v=Qp0SgyZpt3s",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T00:30:20.000Z",
-   "summary": "Luke discusses Zeteo's interview with Ex-Google DeepMind researcher Alex Turner. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/Qp0SgyZpt3s/hqdefault.jpg",
-   "id": "0865e066a0d0",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 552,
-   "duration": "9:12"
+   "durationSec": 482,
+   "duration": "8:02"
   },
   {
    "title": "& It Gets Worse!",
@@ -1088,46 +1212,6 @@
    "why": "0",
    "durationSec": 1142,
    "duration": "19:02"
-  },
-  {
-   "title": "INSANE: Republican LOSES IT at Reporter, RUNS OFF!",
-   "url": "https://www.youtube.com/watch?v=FotERHeA4o0",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-13T21:30:13.000Z",
-   "summary": "Luke discusses Dan Meuser's shocking interview with a Zeteo reporter. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/FotERHeA4o0/hqdefault.jpg",
-   "id": "f4fde75b5f2e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 625,
-   "duration": "10:25"
-  },
-  {
-   "title": "Visibly SHAKEN Haley Stevens Just ENDED Her Career AGAIN on Live TV!",
-   "url": "https://www.youtube.com/watch?v=TNAwNBS1GxI",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-13T18:30:33.000Z",
-   "summary": "Luke discusses Haley Stevens' appearance on Fox News. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
-   "thumb": "https://i1.ytimg.com/vi/TNAwNBS1GxI/hqdefault.jpg",
-   "id": "549b1f3a2cf2",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 745,
-   "duration": "12:25"
   },
   {
    "title": "Learn German From The Streets of Munich",
@@ -1248,46 +1332,6 @@
    "why": "0",
    "durationSec": 4648,
    "duration": "1:17:28"
-  },
-  {
-   "title": "OMG: Katie Zacharia Interview DISASTER!",
-   "url": "https://www.youtube.com/watch?v=IVhTCiUqRYQ",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-13T01:35:09.000Z",
-   "summary": "Luke discusses Katie Zacharia reflecting on what went wrong in her tenure as Press Secretary. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/IVhTCiUqRYQ/hqdefault.jpg",
-   "id": "8a57da4139bb",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 599,
-   "duration": "9:59"
-  },
-  {
-   "title": "Hannity VISIBLY STUNNED as Guest Reveals IT’S ALL OVER!",
-   "url": "https://www.youtube.com/watch?v=8ypQtPx3qQE",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-12T22:30:35.000Z",
-   "summary": "Luke discusses a recent Sean Hannity podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i1.ytimg.com/vi/8ypQtPx3qQE/hqdefault.jpg",
-   "id": "135d1c554718",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 806,
-   "duration": "13:26"
   },
   {
    "title": "SPACE KING 6 - Boy Hunt",
@@ -2598,49 +2642,7 @@
    "why": "0",
    "durationSec": 1594,
    "duration": "26:34"
-  },
-  {
-   "title": "Can the UK End New HIV Cases by 2030?",
-   "url": "https://www.youtube.com/watch?v=6AwKJUTx1eM",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-01T11:04:45.000Z",
-   "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required Order Too Long: Winter 2026: https://toolong.news/TL010 The government recently released its latest data on reported new HIV diagnoses in the last year. We go through the history of HIV in the UK and…",
-   "thumb": "https://i3.ytimg.com/vi/6AwKJUTx1eM/hqdefault.jpg",
-   "id": "682d217a2f9e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 499,
-   "duration": "8:19"
-  },
-  {
-   "title": "KT #796 - KELLY (ADAM RAY) + MIKE FEENEY + TIM BUTTERLY",
-   "url": "https://www.youtube.com/watch?v=H1NLpZm5zXA",
-   "source": "Kill Tony",
-   "feedId": "yt-kill-tony",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "standup",
-    "listen"
-   ],
-   "published": "2026-12-01T02:00:09.000Z",
-   "summary": "Adam Ray, Mike Feeney, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban -…",
-   "thumb": "https://i1.ytimg.com/vi/H1NLpZm5zXA/hqdefault.jpg",
-   "id": "7e93a38a3a62",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 8772,
-   "duration": "2:26:12"
   }
  ],
- "contentHash": "b9c4a8b7fdd2"
+ "contentHash": "dd42db82d3da"
 }
