@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-16T19:30:04.292Z",
+ "generated": "2026-12-17T01:48:41.217Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 93,
+  "items": 94,
   "duplicatesMerged": 1,
-  "lengthsKnown": 92,
-  "lengthLookups": 17,
-  "lengthFailures": 1,
+  "lengthsKnown": 94,
+  "lengthLookups": 9,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 1
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -85,7 +83,7 @@
    "name": "The Good Liars",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCUNOwz9KTDIhhTTN3_ptUDA",
     "title": "The Good Liars",
@@ -660,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -689,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -707,10 +705,194 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "People are now getting cross about saving thirty quid | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=GdO4hxD1Vq0",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-16T23:00:10.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 16th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC",
+   "thumb": "https://i4.ytimg.com/vi/GdO4hxD1Vq0/hqdefault.jpg",
+   "id": "53d16ad89d3a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 9381,
+   "duration": "2:36:21"
+  },
+  {
+   "title": "tagesthemen 22:15 Uhr, 16.12.2026",
+   "url": "https://www.youtube.com/watch?v=oqheLJTYLc8",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-16T22:31:49.000Z",
+   "summary": "tagesthemen 22:15 Uhr SPD-Gremien nominieren nach Schwesig auch Heil für neue Doppelspitze, Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge, EU und Indien setzen auf Freihandel, Weitere Meldungen im Überblick, Dunesday“ im Kino „Dune: Part Three“ und…",
+   "thumb": "https://i4.ytimg.com/vi/oqheLJTYLc8/hqdefault.jpg",
+   "id": "282672bf2e32",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2143,
+   "duration": "35:43"
+  },
+  {
+   "title": "Jurist: \"Öffentlich-rechtlicher Rundfunk kann nicht abgeschafft werden\" | tagesthemen-interview",
+   "url": "https://www.youtube.com/watch?v=J48ZiAGytaA",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-16T22:11:07.000Z",
+   "summary": "In Sachsen-Anhalt sollen die Rundfunk- und Medienstaatsverträge zum 31. Dezember 2029 gekündigt werden. Der Landtag hat mit den Stimmen von AfD und BSW die AfD-Minderheitsregierung aufgefordert, entsprechende Schritte einzuleiten. Geht das so einfach und was wären die Folgen…",
+   "thumb": "https://i3.ytimg.com/vi/J48ZiAGytaA/hqdefault.jpg",
+   "id": "6b12174419e8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 249,
+   "duration": "4:09"
+  },
+  {
+   "title": "Politologe: \"Schwesig wird die starke Person in diesem Team sein\" | tagesthemen-interview",
+   "url": "https://www.youtube.com/watch?v=8YHtObM8qJQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-16T22:01:10.000Z",
+   "summary": "Der frühere Bundesarbeitsminister Hubertus Heil soll künftig an der Seite von Manuela Schwesig an der Spitze der SPD stehen. Das SPD-Präsidium hat Heil in einer digitalen Sitzung einstimmig nominiert. Heil hat als ehemaliger SPD-Generalsekretär, Arbeitsminister und…",
+   "thumb": "https://i1.ytimg.com/vi/8YHtObM8qJQ/hqdefault.jpg",
+   "id": "e0645c6de073",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 184,
+   "duration": "3:04"
+  },
+  {
+   "title": "Wikipedia founder: Why I’m an AI sceptic",
+   "url": "https://www.youtube.com/watch?v=eu3JJuRH_3Y",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-16T21:45:59.000Z",
+   "summary": "Andrew Marr is joined by Wikipedia founder Jimmy Wales in an exclusive interview for LBC. The pair discuss everything surrounding the new technology landscape including AI, source verification and social media regulations. This comes after Andy Burnham said that a dangerous…",
+   "thumb": "https://i2.ytimg.com/vi/eu3JJuRH_3Y/hqdefault.jpg",
+   "id": "e39b80e634f0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 840,
+   "duration": "14:00"
+  },
+  {
+   "title": "Clavicular vs 20 Anti LooksMaxxers & He Destroyed Them",
+   "url": "https://www.youtube.com/watch?v=_hJToDQESbI",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-16T21:21:19.000Z",
+   "summary": "Clavicular joined Jubilees Surrounded series for a debate vs 20 Anti-Looksmaxxers. In effort to defend Looksmaxxers, Clavicular wrekt them in what is the most embarassing debate performance in a 20v1 yet. ———————————— Spotify:…",
+   "thumb": "https://i4.ytimg.com/vi/_hJToDQESbI/hqdefault.jpg",
+   "id": "6bdce71574a4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2333,
+   "duration": "38:53"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 16.12.2026",
+   "url": "https://www.youtube.com/watch?v=5D-zwpXqrvE",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-16T19:34:29.000Z",
+   "summary": "tagesschau 20:00 Uhr Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen, Heil soll mit Schwesig neues SPD-Spitzenduo bilden, Abschluss des G20-Gipfels bei Trump, Ukraine und Russland tauschen hunderte weitere Kriegsgefangene aus, Freihandelsabkommen zwischen…",
+   "thumb": "https://i2.ytimg.com/vi/5D-zwpXqrvE/hqdefault.jpg",
+   "id": "767c2f976197",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 943,
+   "duration": "15:43"
+  },
+  {
+   "title": "IMMIGRATION 2026 - THE GOOD LIARS",
+   "url": "https://www.youtube.com/watch?v=Tu4ChUbhppQ",
+   "source": "The Good Liars",
+   "feedId": "yt-the-good-liars",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-16T19:30:21.000Z",
+   "summary": "The Good Liars revisit some of 2026's best (and worst) clips on immigration in Episode II of their 2026 recap. https://www.youtube.com/channel/UCUNOwz9KTDIhhTTN3_ptUDA/join https://linktr.ee/thegoodliars",
+   "thumb": "https://i1.ytimg.com/vi/Tu4ChUbhppQ/hqdefault.jpg",
+   "id": "5d9f11899a0c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1404,
+   "duration": "23:24"
+  },
+  {
+   "title": "Is Trump finally about to break Iran’s economy?",
+   "url": "https://www.youtube.com/watch?v=T_b8LXnMDik",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-16T19:30:01.000Z",
+   "summary": "Joseph Draper takes a look at the White House's claim that Iran's economy is on the brink of collapse. Donald Trump's Operation Economic Outcast has been ramped up with extra sanctions, on top of a naval blockade that has hampered Iran's oil trade. Listen to the full show on…",
+   "thumb": "https://i1.ytimg.com/vi/T_b8LXnMDik/hqdefault.jpg",
+   "id": "b2c96e32e75f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 493,
+   "duration": "8:13"
+  },
   {
    "title": "Lori Greiner on Turning Your Influence into a Business | Shark Tank Global",
    "url": "https://www.youtube.com/watch?v=3ZVvsEf3tUY",
@@ -732,7 +914,7 @@
    "duration": "7:57"
   },
   {
-   "title": "LBC callers react as US ambassador blames Trump for ongoing Ukraine war",
+   "title": "Another US ambassador gets into hot water... | LBC callers react",
    "url": "https://www.youtube.com/watch?v=SYSWsft7SMU",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -769,24 +951,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 881,
    "duration": "14:41"
-  },
-  {
-   "title": "People are now getting cross about saving thirty quid | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=GdO4hxD1Vq0",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T17:02:31.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 16th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC",
-   "thumb": "https://i4.ytimg.com/vi/GdO4hxD1Vq0/hqdefault.jpg",
-   "id": "53d16ad89d3a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
   },
   {
    "title": "Anti-Looksmaxxers Discuss Their Clavicular Debate | Surrounded Follow Up",
@@ -890,110 +1054,6 @@
    "duration": "19:26"
   },
   {
-   "title": "AfD und BSW stimmen in Sachsen-Anhalt für die Kündigung von Medienstaatsverträgen",
-   "url": "https://www.youtube.com/watch?v=PBju48ZGpYg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T16:04:16.000Z",
-   "summary": "Für ARD und ZDF, also den öffentlich-rechtlichen Rundfunk sind in Deutschland die 16 Bundesländer zuständig. In verschiedenen Verträgen legen sie die Rahmenbedingungen fest. Die AfD in Sachsen-Anhalt hatte im Wahlkampf angekündigt, als erste Amtshandlung die Verträge zu…",
-   "thumb": "https://i1.ytimg.com/vi/PBju48ZGpYg/hqdefault.jpg",
-   "id": "59904b04bbff",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 453,
-   "duration": "7:33"
-  },
-  {
-   "title": "Sachsen-Anhalt: Votum gegen den MDR – ARD-Rechtsexperte Bräutigam ordnet ein",
-   "url": "https://www.youtube.com/watch?v=sIPEpG5Knfg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T15:38:10.000Z",
-   "summary": "Sachsen-Anhalts Landtag hat sich mit den Stimmen von AfD und BSW für die Kündigung der Rundfunk- und Medienstaatsverträge zum Ablauf des 31. Dezember 2029 ausgesprochen. In dem Antrag der AfD-Fraktion wird die Landesregierung aufgefordert, die Kündigung der Staatsverträge…",
-   "thumb": "https://i4.ytimg.com/vi/sIPEpG5Knfg/hqdefault.jpg",
-   "id": "15892230ee57",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 71,
-   "duration": "1:11"
-  },
-  {
-   "title": "„Wirklich in trockenen Tüchern“ — ARD-Korrespondent zu neuem EU-Freihandelsabkommen mit Indien",
-   "url": "https://www.youtube.com/watch?v=iyyAR1ZL7j0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T14:52:05.000Z",
-   "summary": "Jahrelang wurde verhandelt, im Januar stand die Einigung, nun folgt die Unterschrift: Die EU und Indien unterzeichnen ein Freihandelsabkommen. Mit dem gemeinsamen Abkommen sollen Zölle auf 96,6 Prozent der EU-Warenexporte nach Indien abgeschafft oder gesenkt werden. Insgesamt…",
-   "thumb": "https://i2.ytimg.com/vi/iyyAR1ZL7j0/hqdefault.jpg",
-   "id": "83693f342c56",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 312,
-   "duration": "5:12"
-  },
-  {
-   "title": "Why is the government withholding asylum crime data?",
-   "url": "https://www.youtube.com/watch?v=BF_BvVLk6cI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T14:45:00.000Z",
-   "summary": "Asylum seekers and illegal migrants have been jailed for a combined total of at least 700 years for crimes against women and girls since the start of 2025, according to an investigation by The Sun. Nick Ferrari speaks to investigative journalist David Shipley about the…",
-   "thumb": "https://i3.ytimg.com/vi/BF_BvVLk6cI/hqdefault.jpg",
-   "id": "70c947b3441e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1085,
-   "duration": "18:05"
-  },
-  {
-   "title": "Jahrelange Verhandlungen: EU und Indien unterzeichnen Freihandelsabkommen",
-   "url": "https://www.youtube.com/watch?v=RH-D6lq42JU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T14:32:24.000Z",
-   "summary": "Mit 1,4 Milliarden Menschen ist Indien das bevölkerungsreichste Land der Welt, die Volkswirtschaft wächst rasant. Ein reizvoller Absatzmarkt für europäische Unternehmen. Der Handel soll nun weiter erleichtert werden: Mit einem neuen Freihandelsabkommen wollen Indien und die EU…",
-   "thumb": "https://i3.ytimg.com/vi/RH-D6lq42JU/hqdefault.jpg",
-   "id": "35c122545c54",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 782,
-   "duration": "13:02"
-  },
-  {
    "title": "DAMN: Liberal Fox Host SHUTS UP MAGA Co-Hosts, EXPOSES THEIR BULLSH*T!",
    "url": "https://www.youtube.com/watch?v=xrLOLlkSsX4",
    "source": "Luke Beasley",
@@ -1014,26 +1074,6 @@
    "duration": "10:12"
   },
   {
-   "title": "'They should hang their heads in shame' | PMQs analysed",
-   "url": "https://www.youtube.com/watch?v=yK2Y327iABo",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T13:45:09.000Z",
-   "summary": "James O’Brien and LBC’s political editor Natasha Clark react to deputy PM Louise Haigh and Conservative Alex Burghart performance in today’s Prime Minister’s Questions. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien…",
-   "thumb": "https://i2.ytimg.com/vi/yK2Y327iABo/hqdefault.jpg",
-   "id": "9056470052d1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 593,
-   "duration": "9:53"
-  },
-  {
    "title": "Louise Haigh CLASHES With Tory Stand-In Over BBC Funding at Deputy PMQs",
    "url": "https://www.youtube.com/watch?v=SlxFMx3LLw0",
    "source": "PoliticsJOE",
@@ -1046,9 +1086,9 @@
    "summary": "While the Prime Minister is away on G20 duties in Miami, Louise Haigh steps up in Burnham's place to face the Tories' Alex Burghart. Like PoliticsJOE? We need your support: https://www.patreon.com/PoliticsJOE",
    "thumb": "https://i4.ytimg.com/vi/SlxFMx3LLw0/hqdefault.jpg",
    "id": "b02d9d23e8e1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 569,
    "duration": "9:29"
   },
@@ -1190,7 +1230,7 @@
    "duration": "2:17"
   },
   {
-   "title": "How on earth does Google keep taking the AI lead?",
+   "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
    "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
    "source": "Lenny's Podcast",
    "feedId": "yt-lenny-s-podcast",
@@ -1808,25 +1848,6 @@
    "why": "0",
    "durationSec": 4073,
    "duration": "1:07:53"
-  },
-  {
-   "title": "We Were Right All Along.",
-   "url": "https://www.youtube.com/watch?v=ykpyzqU2ZAk",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-10T18:46:37.000Z",
-   "summary": "We made videos years ago discussing how high level politicians like Donald Trump were using comedians/podcasters like Joe Rogan and Andrew Schulz to influence their audiences for their vote. Many claimed we were just hating but now these podcasters themselves seem to be moving…",
-   "thumb": "https://i2.ytimg.com/vi/ykpyzqU2ZAk/hqdefault.jpg",
-   "id": "db8403304467",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1207,
-   "duration": "20:07"
   },
   {
    "title": "I ADAPTED CHAIREM ANIME INTO A REAL MANGA",
@@ -2564,5 +2585,5 @@
    "duration": "19:48"
   }
  ],
- "contentHash": "4923ab055297"
+ "contentHash": "17ed3f25d076"
 }
