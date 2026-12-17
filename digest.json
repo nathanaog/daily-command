@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:48:41.217Z",
+ "generated": "2026-12-17T10:01:36.929Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 94,
   "duplicatesMerged": 1,
   "lengthsKnown": 94,
-  "lengthLookups": 9,
+  "lengthLookups": 6,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,135 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Schwesig und Heil sollen SPD führen: Wohin steuert die Partei?",
+   "url": "https://www.youtube.com/watch?v=OyBSUyqyHKU",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T09:36:54.000Z",
+   "summary": "Manuela Schwesig und Hubertus Heil kandidieren gemeinsam für den SPD-Vorsitz. Der frühere Arbeitsminister wurde am Abend von Vorstand und Präsidium der SPD nominiert. Auf einem Parteitag der Sozialdemokraten im Januar soll über die Neuaufstellung abgestimmt werden. Im…",
+   "thumb": "https://i4.ytimg.com/vi/OyBSUyqyHKU/hqdefault.jpg",
+   "id": "e88f654b99cb",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 190,
+   "duration": "3:10"
+  },
+  {
+   "title": "Kündigung Medienstaatsverträge, Abschaffung Rundfunkgebühren — Landtag Sachsen-Anhalt stimmt dafür",
+   "url": "https://www.youtube.com/watch?v=Pod1PN1n1m4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T09:32:36.000Z",
+   "summary": "Kündigung der Medienstaatsverträge und Abschaffung der Rundfunkgebühren: Das waren Forderungen der AfD im Landtagswahlkampf von Sachsen-Anhalt. Jetzt, in der Regierung, will die Partei das umsetzen. Der erste Schritt wurde heute gemacht. Im Landtag haben sich AfD und BSW für…",
+   "thumb": "https://i1.ytimg.com/vi/Pod1PN1n1m4/hqdefault.jpg",
+   "id": "b317f353fa77",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 245,
+   "duration": "4:05"
+  },
+  {
+   "title": "MOMA-Reporter: Weihnachtsfreude schenken | ARD Morgenmagazin",
+   "url": "https://www.youtube.com/watch?v=QR9hG8SmpjU",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T09:07:24.000Z",
+   "summary": "Weihnachtsbaum, Geschenke und gutes Essen, das gehört zum Weihnachtsfest dazu. Was für viele von uns selbstverständlich ist, ist für andere purer Luxus. Allein die Tafeln in Deutschland versorgen nach eigenen Angaben durchschnittlich 1,5 Millionen Menschen mit notwendigen…",
+   "thumb": "https://i2.ytimg.com/vi/QR9hG8SmpjU/hqdefault.jpg",
+   "id": "25eda1d73fb1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 289,
+   "duration": "4:49"
+  },
+  {
+   "title": "Inside Heathrow: What would a third runway really mean?",
+   "url": "https://www.youtube.com/watch?v=jQ50ZQBgq-k",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-17T08:46:19.000Z",
+   "summary": "The debate around Heathrow expansion has been going on for decades. The first proposals actually date back to 1946. Catching a rare glimpse of the campus on the roof of Terminal 5 it's difficult to comprehend the scale of one of the world's busiest airports. Henry Riley goes…",
+   "thumb": "https://i3.ytimg.com/vi/jQ50ZQBgq-k/hqdefault.jpg",
+   "id": "0c2c632aa5b7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1193,
+   "duration": "19:53"
+  },
+  {
+   "title": "AfD und Hells Angels: Wie tief gehen die Verbindungen? I 11KM - der tagesschau-Podcast",
+   "url": "https://www.youtube.com/watch?v=mElcygvKAlw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T05:08:02.000Z",
+   "summary": "Die AfD pflegt Verbindungen zu den Hells Angels – und damit auch ins rechtsextreme Milieu. Davon erzählt WDR-Journalistin Julia Regis im Gespräch mit 11KM-Host Elena Kuch. Julia hat recherchiert, welche Überschneidungen es zwischen den Rockern und der gewaltbereiten…",
+   "thumb": "https://i2.ytimg.com/vi/mElcygvKAlw/hqdefault.jpg",
+   "id": "476b7220552c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2038,
+   "duration": "33:58"
+  },
+  {
+   "title": "Neues Duo für SPD-Spitze / Olympia-Aus für Reiten und Hockey? / So gesund ist Sauna wirklich",
+   "url": "https://www.youtube.com/watch?v=1tsSE1_7zNI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T05:00:18.000Z",
+   "summary": "Unsere Infos heute (00:00:06) Themenübersicht (00:00:34) Neue SPD-Spitze Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig will den SPD-Parteivorsitz gemeinsam mit dem früheren Bundesarbeitsminister Hubertus Heil übernehmen. Beide wollen im Januar für den…",
+   "thumb": "https://i2.ytimg.com/vi/1tsSE1_7zNI/hqdefault.jpg",
+   "id": "757839077bfe",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 883,
+   "duration": "14:43"
+  },
   {
    "title": "People are now getting cross about saving thirty quid | James O’Brien - The Whole Show",
    "url": "https://www.youtube.com/watch?v=GdO4hxD1Vq0",
@@ -730,69 +855,6 @@
    "duration": "2:36:21"
   },
   {
-   "title": "tagesthemen 22:15 Uhr, 16.12.2026",
-   "url": "https://www.youtube.com/watch?v=oqheLJTYLc8",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T22:31:49.000Z",
-   "summary": "tagesthemen 22:15 Uhr SPD-Gremien nominieren nach Schwesig auch Heil für neue Doppelspitze, Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge, EU und Indien setzen auf Freihandel, Weitere Meldungen im Überblick, Dunesday“ im Kino „Dune: Part Three“ und…",
-   "thumb": "https://i4.ytimg.com/vi/oqheLJTYLc8/hqdefault.jpg",
-   "id": "282672bf2e32",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 2143,
-   "duration": "35:43"
-  },
-  {
-   "title": "Jurist: \"Öffentlich-rechtlicher Rundfunk kann nicht abgeschafft werden\" | tagesthemen-interview",
-   "url": "https://www.youtube.com/watch?v=J48ZiAGytaA",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T22:11:07.000Z",
-   "summary": "In Sachsen-Anhalt sollen die Rundfunk- und Medienstaatsverträge zum 31. Dezember 2029 gekündigt werden. Der Landtag hat mit den Stimmen von AfD und BSW die AfD-Minderheitsregierung aufgefordert, entsprechende Schritte einzuleiten. Geht das so einfach und was wären die Folgen…",
-   "thumb": "https://i3.ytimg.com/vi/J48ZiAGytaA/hqdefault.jpg",
-   "id": "6b12174419e8",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 249,
-   "duration": "4:09"
-  },
-  {
-   "title": "Politologe: \"Schwesig wird die starke Person in diesem Team sein\" | tagesthemen-interview",
-   "url": "https://www.youtube.com/watch?v=8YHtObM8qJQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T22:01:10.000Z",
-   "summary": "Der frühere Bundesarbeitsminister Hubertus Heil soll künftig an der Seite von Manuela Schwesig an der Spitze der SPD stehen. Das SPD-Präsidium hat Heil in einer digitalen Sitzung einstimmig nominiert. Heil hat als ehemaliger SPD-Generalsekretär, Arbeitsminister und…",
-   "thumb": "https://i1.ytimg.com/vi/8YHtObM8qJQ/hqdefault.jpg",
-   "id": "e0645c6de073",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 184,
-   "duration": "3:04"
-  },
-  {
    "title": "Wikipedia founder: Why I’m an AI sceptic",
    "url": "https://www.youtube.com/watch?v=eu3JJuRH_3Y",
    "source": "LBC",
@@ -806,9 +868,9 @@
    "summary": "Andrew Marr is joined by Wikipedia founder Jimmy Wales in an exclusive interview for LBC. The pair discuss everything surrounding the new technology landscape including AI, source verification and social media regulations. This comes after Andy Burnham said that a dangerous…",
    "thumb": "https://i2.ytimg.com/vi/eu3JJuRH_3Y/hqdefault.jpg",
    "id": "e39b80e634f0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 840,
    "duration": "14:00"
   },
@@ -825,32 +887,11 @@
    "summary": "Clavicular joined Jubilees Surrounded series for a debate vs 20 Anti-Looksmaxxers. In effort to defend Looksmaxxers, Clavicular wrekt them in what is the most embarassing debate performance in a 20v1 yet. ———————————— Spotify:…",
    "thumb": "https://i4.ytimg.com/vi/_hJToDQESbI/hqdefault.jpg",
    "id": "6bdce71574a4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2333,
    "duration": "38:53"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 16.12.2026",
-   "url": "https://www.youtube.com/watch?v=5D-zwpXqrvE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T19:34:29.000Z",
-   "summary": "tagesschau 20:00 Uhr Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen, Heil soll mit Schwesig neues SPD-Spitzenduo bilden, Abschluss des G20-Gipfels bei Trump, Ukraine und Russland tauschen hunderte weitere Kriegsgefangene aus, Freihandelsabkommen zwischen…",
-   "thumb": "https://i2.ytimg.com/vi/5D-zwpXqrvE/hqdefault.jpg",
-   "id": "767c2f976197",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 943,
-   "duration": "15:43"
   },
   {
    "title": "IMMIGRATION 2026 - THE GOOD LIARS",
@@ -867,9 +908,9 @@
    "summary": "The Good Liars revisit some of 2026's best (and worst) clips on immigration in Episode II of their 2026 recap. https://www.youtube.com/channel/UCUNOwz9KTDIhhTTN3_ptUDA/join https://linktr.ee/thegoodliars",
    "thumb": "https://i1.ytimg.com/vi/Tu4ChUbhppQ/hqdefault.jpg",
    "id": "5d9f11899a0c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1404,
    "duration": "23:24"
   },
@@ -887,9 +928,9 @@
    "summary": "Joseph Draper takes a look at the White House's claim that Iran's economy is on the brink of collapse. Donald Trump's Operation Economic Outcast has been ramped up with extra sanctions, on top of a naval blockade that has hampered Iran's oil trade. Listen to the full show on…",
    "thumb": "https://i1.ytimg.com/vi/T_b8LXnMDik/hqdefault.jpg",
    "id": "b2c96e32e75f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 493,
    "duration": "8:13"
   },
@@ -907,9 +948,9 @@
    "summary": "Join Lori Greiner as she gives advice to a live audience on what it takes to build a successful business. Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now: http://aan.sonypictures.com/SharkTankAustralia Watch Dragons’ Den UK…",
    "thumb": "https://i4.ytimg.com/vi/3ZVvsEf3tUY/hqdefault.jpg",
    "id": "bdcc4364b66f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 477,
    "duration": "7:57"
   },
@@ -927,9 +968,9 @@
    "summary": "LBC callers react to the US ambassadors leaked memo, in which he blamed Donald Trump's friendship with Putin for blocking peace in Ukraine. 00:00 - Donald Trump defends his relationship with Putin 00:13 - Shelagh Fogarty questions repeated diplomatic leaks 01:10 - Daniel calls…",
    "thumb": "https://i4.ytimg.com/vi/SYSWsft7SMU/hqdefault.jpg",
    "id": "756b1848f0b2",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1711,
    "duration": "28:31"
   },
@@ -946,9 +987,9 @@
    "summary": "2026 brought down lots of trends and institutions in the gaming world. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:27 Number 10 2:14 Number 9 3:22 Number 8 5:45 Number 7 6:51 Number 6 8:14 Number 5 9:17 Number 4 10:28 Number 3 11:42…",
    "thumb": "https://i2.ytimg.com/vi/9-_A3-oYIzM/hqdefault.jpg",
    "id": "39589832cf5c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 881,
    "duration": "14:41"
   },
@@ -966,32 +1007,11 @@
    "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
    "thumb": "https://i1.ytimg.com/vi/TrY9eulO9M4/hqdefault.jpg",
    "id": "d61a90f9f0da",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 4495,
    "duration": "1:14:55"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 16.12.2026",
-   "url": "https://www.youtube.com/watch?v=i_0FjXRq2f0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-16T16:50:51.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Abschluss des G20-Gipfels, Selenskyj bietet Rückzug bei Kriegsende an, Landtag Sachsen-Anhalt für Kündigung der Medienstaatsverträge, Hubertus Heil soll SPD Co-Vorsitzender werden, Das Wetter Die \"tagesschau in Einfacher Sprache\" –…",
-   "thumb": "https://i2.ytimg.com/vi/i_0FjXRq2f0/hqdefault.jpg",
-   "id": "62c975f97489",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 498,
-   "duration": "8:18"
   },
   {
    "title": "WATCH: Judge SLATES Tommy Robinson During Sentencing for Harassing Journalists",
@@ -1006,31 +1026,11 @@
    "summary": "Stephen Yaxley-Lennon, alias Tommy Robinson has been handed a suspended prison sentence after being convicted of harassing journalists Andrew Young and Jacob Dirnhuber and putting them in fear of violence. In this footage, the judge delivers the sentence, explaining why Stephen…",
    "thumb": "https://i2.ytimg.com/vi/5Q58JAyD3sQ/hqdefault.jpg",
    "id": "fa8703f61599",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 719,
    "duration": "11:59"
-  },
-  {
-   "title": "Burnham: Leak of Ambassador’s Trump memo could lead to criminal sanctions",
-   "url": "https://www.youtube.com/watch?v=RblZmB5LMec",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T16:21:44.000Z",
-   "summary": "Donald Trump said he has been \"tough on Putin\" after he was asked about a leaked memo by the British ambassador stating his friendship with the Russian president was blocking an end to the war in Ukraine. The reporter probed Mr Trump on his response to critics of his…",
-   "thumb": "https://i3.ytimg.com/vi/RblZmB5LMec/hqdefault.jpg",
-   "id": "df8914c25d44",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 782,
-   "duration": "13:02"
   },
   {
    "title": "The Wells Fargo Banking Scandal",
@@ -1047,9 +1047,9 @@
    "summary": "Try Mammouth now at http://mammouth.ai The Wells Fargo scandal is one of the biggest frauds in history. Creating millions of fake customer accounts to charge clients fictitious fees. This year, the Fed closed their case against the bank but did the punishment work? In this…",
    "thumb": "https://i1.ytimg.com/vi/x30_deipx-w/hqdefault.jpg",
    "id": "e34eb101666c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1166,
    "duration": "19:26"
   },
@@ -1067,9 +1067,9 @@
    "summary": "Luke discusses a recent segment from Fox News' The Five. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i1.ytimg.com/vi/xrLOLlkSsX4/hqdefault.jpg",
    "id": "c6df7447d2c5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 612,
    "duration": "10:12"
   },
@@ -1528,7 +1528,7 @@
    "duration": "38:01"
   },
   {
-   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+   "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
    "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
    "source": "Lenny's Podcast",
    "feedId": "yt-lenny-s-podcast",
@@ -2585,5 +2585,5 @@
    "duration": "19:48"
   }
  ],
- "contentHash": "17ed3f25d076"
+ "contentHash": "746b1cc03005"
 }
