@@ -1,16 +1,18 @@
 {
- "generated": "2026-12-17T17:57:34.363Z",
+ "generated": "2026-12-17T22:13:40.190Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 95,
+  "items": 94,
   "duplicatesMerged": 1,
-  "lengthsKnown": 95,
-  "lengthLookups": 17,
-  "lengthFailures": 0,
+  "lengthsKnown": 93,
+  "lengthLookups": 11,
+  "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {}
+  "lengthFailReasons": {
+   "not returned by API (live/private?)": 1
+  }
  },
  "feeds": [
   {
@@ -382,7 +384,7 @@
    "name": "The Onion",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
@@ -395,7 +397,7 @@
    "name": "The Economist",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
     "title": "The Economist",
@@ -473,7 +475,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -658,18 +660,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +687,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +707,228 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "The legacy of Thatcher's council house sell-off | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=_7ZXIft4jwc",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-17T22:00:10.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 17th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #lbc LBC is the home of live debate around news and…",
+   "thumb": "https://i4.ytimg.com/vi/_7ZXIft4jwc/hqdefault.jpg",
+   "id": "618cde94fe1f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1"
+  },
+  {
+   "title": "Mieterschutz: Bundesregierung will Schlupflöcher schließen | tagesthemen-interview",
+   "url": "https://www.youtube.com/watch?v=a_goAFdOq3g",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T21:41:30.000Z",
+   "summary": "Deutschland ist Mieterland Nummer 1 in Europa, mehr als Hälfte der Menschen hierzulande wohnt zur Miete. Zum Vergleich: Der EU-Durchschnitt liegt bei unter einem Drittel der Menschen. Die schwarz-rote Bundesregierung hat nun das Mietrecht weiter verschärft, um den Mieterschutz…",
+   "thumb": "https://i2.ytimg.com/vi/a_goAFdOq3g/hqdefault.jpg",
+   "id": "b61630c68d5c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 300,
+   "duration": "5:00"
+  },
+  {
+   "title": "OH SH*T: Melania Video USED AGAINST TRUMP, It’s EMBARRASSING!",
+   "url": "https://www.youtube.com/watch?v=NuBryyc3WoM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-17T21:25:33.000Z",
+   "summary": "Luke discusses Trump's veto of the Epstein Transparency Act II. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i3.ytimg.com/vi/NuBryyc3WoM/hqdefault.jpg",
+   "id": "77e60a9af4df",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 642,
+   "duration": "10:42"
+  },
+  {
+   "title": "Why Toys “R” Us Is Suddenly Everywhere Again",
+   "url": "https://www.youtube.com/watch?v=YpyiU-hpA_Q",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
+   "type": "video",
+   "tags": [
+    "business"
+   ],
+   "published": "2026-12-17T20:00:14.000Z",
+   "summary": "Toys \"R\" Us went bankrupt, shut down 800+ stores, and vanished from American malls. Now it's opening 120 new ones. The Toys \"R\" Us comeback has less to do with toys than with who's actually running the stores. Tory takes a deep dive into the retail strategies behind the Toys…",
+   "thumb": "https://i2.ytimg.com/vi/YpyiU-hpA_Q/hqdefault.jpg",
+   "id": "8dfab88dc797",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 924,
+   "duration": "15:24"
+  },
+  {
+   "title": "„Bittere Niederlage“: US-Kongress stellt sich gegen Donald Trump",
+   "url": "https://www.youtube.com/watch?v=ADWW-Hi7Y58",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T19:55:29.000Z",
+   "summary": "Nach dem US-Repräsentantenhaus hat auch der Senat das Veto von Präsident Trump überstimmt: Damit kann ein Gesetz zur weiteren Aufarbeitung des Skandals rund um den verstorbenen Sexualstraftäter Epstein in Kraft treten. Insgesamt 98 der 100 Senator:innen stimmten für das Gesetz…",
+   "thumb": "https://i2.ytimg.com/vi/ADWW-Hi7Y58/hqdefault.jpg",
+   "id": "82d5946433c3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 62,
+   "duration": "1:02"
+  },
+  {
+   "title": "„Eklig und schrecklich“: Wie Berliner Jugendliche vor Böllern gewarnt werden",
+   "url": "https://www.youtube.com/watch?v=2uvf2vHr6gQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T19:52:50.000Z",
+   "summary": "Ein kurzer, unaufmerksamer Moment – und schon wird die Silvesterfeier zum Albtraum. Jedes Jahr landen zahlreiche Menschen mit schweren Verletzungen durch Feuerwerk in den Notaufnahmen. Besonders gefährlich sind illegale Böller. Ein Projekt aus Berlin will junge Menschen über…",
+   "thumb": "https://i3.ytimg.com/vi/2uvf2vHr6gQ/hqdefault.jpg",
+   "id": "7ecd017e6987",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 128,
+   "duration": "2:08"
+  },
+  {
+   "title": "WATCH IN FULL: Andy Burnham Unveils his REVOLUTIONARY Plan For Britain",
+   "url": "https://www.youtube.com/watch?v=0oorg-EbJlI",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-17T19:49:29.000Z",
+   "summary": "Just before the Commons breaks for Christmas, Andy Burnham stood up in the House to unveil his grand plan for the next ten years of British politics, and it was JAM PACKED. Like PoliticsJOE? We need your support: https://www.patreon.com/PoliticsJOE Chapters 0:00 Opening clip…",
+   "thumb": "https://i1.ytimg.com/vi/0oorg-EbJlI/hqdefault.jpg",
+   "id": "67ce1c8f7912",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1153,
+   "duration": "19:13"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 17.12.2026",
+   "url": "https://www.youtube.com/watch?v=DAEAYOpstmg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T19:29:08.000Z",
+   "summary": "tagesschau 20:00 Uhr Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt, Schwesig will mit Heil an SPD-Spitze, EZB erhöht Leitzins und erwartet mehr Inflation, US-Repräsentantenhaus und US-Senat überstimmen…",
+   "thumb": "https://i1.ytimg.com/vi/DAEAYOpstmg/hqdefault.jpg",
+   "id": "78434361ae2c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 917,
+   "duration": "15:17"
+  },
+  {
+   "title": "Andy Burnham's LBC phone-in: Analysed",
+   "url": "https://www.youtube.com/watch?v=MbbmDfMuybo",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-17T19:17:01.000Z",
+   "summary": "Tom Swarbrick's joined by guests to give their analysis on how Andy Burnham's performance was during an LBC phone-in. Tom was joined by the PM to answer LBC caller's questions during a phone-in special in the aftermath of his 10-year plan: 'Hope for Britain'. 02:28 | LBC's…",
+   "thumb": "https://i2.ytimg.com/vi/MbbmDfMuybo/hqdefault.jpg",
+   "id": "82ff38573215",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 838,
+   "duration": "13:58"
+  },
+  {
+   "title": "GTA 6: 20 Secret Cars & Vehicles You'll REGRET Not Stealing",
+   "url": "https://www.youtube.com/watch?v=sdmWl6JjrbY",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-17T18:48:30.000Z",
+   "summary": "We all need a good getaway car. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:25 Number 20 2:01 Number 19 3:21 Number 18 4:43 Number 17 6:19 Number 16 7:25 Number 15 8:40 Number 14 9:34 Number 13 11:15 Number 12 12:51 Number 11 14:28…",
+   "thumb": "https://i4.ytimg.com/vi/sdmWl6JjrbY/hqdefault.jpg",
+   "id": "928e0fe626da",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1645,
+   "duration": "27:25"
+  },
+  {
+   "title": "Heaven | Toonout [Animated Shorts]",
+   "url": "https://www.youtube.com/watch?v=RB9xrr64xoc",
+   "source": "Dropout",
+   "feedId": "yt-dropout",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-17T18:30:17.000Z",
+   "summary": "After flatlining in the hospital, young April learns paradise is a LOT wilder than she'd thought. To watch more episode of Toonout and other animated series, sign up for Dropout: https://www.dropout.tv/plans Welcome to the Dropout channel! You can support us by signing up for…",
+   "thumb": "https://i3.ytimg.com/vi/RB9xrr64xoc/hqdefault.jpg",
+   "id": "dd2e25606efb",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 271,
+   "duration": "4:31"
+  },
   {
    "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 17.12.2026",
    "url": "https://www.youtube.com/watch?v=ybcyqpd-_RE",
@@ -721,7 +941,7 @@
     "listen"
    ],
    "published": "2026-12-17T17:53:30.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr SPD-Chefs: Schwesig und Heil sollen es werden, Wohnen: Strengere Regeln für Mieten, Flüchtlinge: Behörde will Syrer überprüfen, Das Wetter https://www.tagesschau.de",
+   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr SPD-Chefs: Schwesig und Heil sollen es werden, Wohnen: Strengere Regeln für Mieten, Flüchtlinge: Behörde will Syrer überprüfen, Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um 19:00 Uhr bei tagesschau24…",
    "thumb": "https://i2.ytimg.com/vi/ybcyqpd-_RE/hqdefault.jpg",
    "id": "2b96fb0f8082",
    "score": 1,
@@ -731,7 +951,7 @@
    "duration": "5:23"
   },
   {
-   "title": "Andy Burnham defends his 10-year plan | Prime Minister takes your calls",
+   "title": "Highlights: Andy Burnham takes your calls on LBC",
    "url": "https://www.youtube.com/watch?v=CWODdMD2obk",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -749,27 +969,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1780,
    "duration": "29:40"
-  },
-  {
-   "title": "Leitzins steigt auf 2,75% – Lohnt sich Sparen jetzt wieder?",
-   "url": "https://www.youtube.com/watch?v=PGstN_gY5mM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T17:43:45.000Z",
-   "summary": "Die Europäische Zentralbank EZB achtet auf die Inflation in Europa. Und weil die immer noch zu hoch ist, hat die EZB zum dritten Mal in diesem Jahr den Leitzins angehoben, auf 2,75 Prozent. Aber was bedeutet das für euch? Für euer Tagesgeldkonto, für eure Aktienfonds – und…",
-   "thumb": "https://i1.ytimg.com/vi/PGstN_gY5mM/hqdefault.jpg",
-   "id": "f228aaba197a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 357,
-   "duration": "5:57"
   },
   {
    "title": "This Entrepreneur Wants $500K for Custom Luxury Hats | Shark Tank US | Shark Tank Global",
@@ -790,27 +989,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 417,
    "duration": "6:57"
-  },
-  {
-   "title": "Rekordstrafe der EU-Kommission: TikTok muss 1,9 Milliarden Euro zahlen",
-   "url": "https://www.youtube.com/watch?v=7ijQLKUdWnU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T16:58:52.000Z",
-   "summary": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzer:innen. Mehr zum Thema:…",
-   "thumb": "https://i4.ytimg.com/vi/7ijQLKUdWnU/hqdefault.jpg",
-   "id": "e0efcbf260a0",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 92,
-   "duration": "1:32"
   },
   {
    "title": "Labour axes the House of Lords in ‘enormous’ change to UK",
@@ -854,27 +1032,6 @@
    "duration": "33:30"
   },
   {
-   "title": "Mietrechts-Reform: Was sich für Mieter und Vermieter ändert",
-   "url": "https://www.youtube.com/watch?v=6xdAiRZwTFE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T16:01:34.000Z",
-   "summary": "Der Bundestag hat eine Reform des Mietrechts beschlossen. Die Bundesregierung will Mieter besser schützen und Schlupflöcher bei der Mietpreisbremse schließen. Bundesjustizministerin Stefanie Hubig (SPD) betonte in ihrer Rede im Bundestag, dass Mieter:innen und Vermieter:innen…",
-   "thumb": "https://i3.ytimg.com/vi/6xdAiRZwTFE/hqdefault.jpg",
-   "id": "a1b95e9e0425",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 116,
-   "duration": "1:56"
-  },
-  {
    "title": "Andy Burnham's 10-year plan: LBC callers give their verdict",
    "url": "https://www.youtube.com/watch?v=deiMsaDXH_c",
    "source": "LBC",
@@ -893,27 +1050,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1485,
    "duration": "24:45"
-  },
-  {
-   "title": "Klinik-Mitarbeiter warnt vor illegalem Feuerwerk: Zerstörte Hände an Silvester",
-   "url": "https://www.youtube.com/watch?v=J0ltKjko1V4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T16:00:12.000Z",
-   "summary": "Ein kurzer, unaufmerksamer Moment – und schon wird die Silvesterfeier zum Albtraum. Jedes Jahr landen zahlreiche Menschen mit schweren Verletzungen durch Feuerwerk in den Notaufnahmen. Besonders gefährlich sind illegale Böller. Ein Projekt aus Berlin will junge Menschen über…",
-   "thumb": "https://i3.ytimg.com/vi/J0ltKjko1V4/hqdefault.jpg",
-   "id": "effb64366e3c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 306,
-   "duration": "5:06"
   },
   {
    "title": "Das Video zu Jeffrey Epstein",
@@ -975,26 +1111,6 @@
    "duration": "9:01"
   },
   {
-   "title": "Trump vetoes Epstein bill requiring release of more files",
-   "url": "https://www.youtube.com/watch?v=YepvKK42tQU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T15:30:29.000Z",
-   "summary": "Emily Maitlis joins James O'Brien ahead of the release of her new documentary Epstein: Secrets, Power and Lies. This comes as Donald Trump vetoes a bill that would have forced his government to publish more files linked to the late convicted sex offender Jeffrey Epstein. His…",
-   "thumb": "https://i2.ytimg.com/vi/YepvKK42tQU/hqdefault.jpg",
-   "id": "75c7b0e9f777",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 571,
-   "duration": "9:31"
-  },
-  {
    "title": "Starbucks Needs to be Stopped",
    "url": "https://www.youtube.com/watch?v=05tQAa_M_n0",
    "source": "Levi Hildebrand",
@@ -1013,26 +1129,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1107,
    "duration": "18:27"
-  },
-  {
-   "title": "Andrew Marr: Why a 2027 election is off the table",
-   "url": "https://www.youtube.com/watch?v=hoi_CX0XWJU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T14:30:03.000Z",
-   "summary": "Andrew Marr joins Shelagh Fogarty to give his verdict on Burnham's 10-year plan for Britian. The Prime Minister said he wanted to return the hope felt in London during the 2012 Olympics, as he addressed a press conference on Thursday morning. After a 9am address in East London,…",
-   "thumb": "https://i1.ytimg.com/vi/hoi_CX0XWJU/hqdefault.jpg",
-   "id": "b91db1b38471",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 640,
-   "duration": "10:40"
   },
   {
    "title": "ANALYSIS: Going Deep on Andy Burnham's Ten Year Plan",
@@ -1290,26 +1386,6 @@
    "why": "0",
    "durationSec": 1115,
    "duration": "18:35"
-  },
-  {
-   "title": "WATCH TRUMP’S FACE as German Leader HUMILIATES Him!",
-   "url": "https://www.youtube.com/watch?v=mpTdycaemgw",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-15T23:40:36.000Z",
-   "summary": "Luke discusses the latest updates on the goings-on at the G20. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/mpTdycaemgw/hqdefault.jpg",
-   "id": "f84efeddafaa",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 640,
-   "duration": "10:40"
   },
   {
    "title": "Path of Exile 2 1.0 - Before You Buy",
@@ -1586,25 +1662,6 @@
    "why": "0",
    "durationSec": 905,
    "duration": "15:05"
-  },
-  {
-   "title": "20 Hardest Bosses in Recent Games That Felt Impossible",
-   "url": "https://www.youtube.com/watch?v=6r39fa99jmw",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-13T17:54:31.000Z",
-   "summary": "2026 gave us plenty of brutally challenging boss fights. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:42 The King in Yellow - Saros 2:10 The Galactic League Championship - Star Wars Galactic Racer 3:49 The Astral Boss - Doom: The Dark…",
-   "thumb": "https://i3.ytimg.com/vi/6r39fa99jmw/hqdefault.jpg",
-   "id": "7033381d95f4",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1860,
-   "duration": "31:00"
   },
   {
    "title": "A Mother-Daughter Duo Built a $6.1M Swim Goggles Business | Shark Tank US | Shark Tank Global",
@@ -2049,25 +2106,6 @@
    "duration": "21:58"
   },
   {
-   "title": "Labour Have a Problem With AI | How Power Works",
-   "url": "https://www.youtube.com/watch?v=evx50TTwWCU",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-10T13:22:50.000Z",
-   "summary": "Labour's AI revolution was supposed to transform the British economy. But how did the government arrive at this strategy, who helped shape it, and whose interests are being served? Journalist Ben Smoke has spent 18 months investigating the Labour government's AI policy,…",
-   "thumb": "https://i2.ytimg.com/vi/evx50TTwWCU/hqdefault.jpg",
-   "id": "71809f53152b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 889,
-   "duration": "14:49"
-  },
-  {
    "title": "Ana Kasparian Vs Nick Matau | Is Israel Committing Genocide in Gaza?",
    "url": "https://www.youtube.com/watch?v=Ckvrpk2ZEhM",
    "source": "Modern-Day Debate",
@@ -2508,25 +2546,6 @@
    "duration": "46:20"
   },
   {
-   "title": "Chicken Cutlet by Puce ft. Brent Montez (Official Music Video) | MP3 [New Dropout Series]",
-   "url": "https://www.youtube.com/watch?v=F0YHaYWoepc",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-04T18:30:01.000Z",
-   "summary": "Here's the official music video for Chicken Cutlet by Puce ft. Brent Montez (Katie Marovitch and Gabe Gibbs) Visit https://watch.dropout.tv/mp3 for full episodes of MP3 Stream \"Chicken Cutlet\" 🟢Spotify: https://open.spotify.com/track/1LLrlda6078zg9iUl35hEI?si=7da917963aa6472d…",
-   "thumb": "https://i3.ytimg.com/vi/F0YHaYWoepc/hqdefault.jpg",
-   "id": "c728382d8b94",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 255,
-   "duration": "4:15"
-  },
-  {
    "title": "The Massive Pizza Chain You've Never Heard Of",
    "url": "https://www.youtube.com/watch?v=tiLi_7tT4MA",
    "source": "The Hustle",
@@ -2564,46 +2583,7 @@
    "why": "0",
    "durationSec": 981,
    "duration": "16:21"
-  },
-  {
-   "title": "Football will never be the same. The Onion Holiday Bowl: December 28, 5 p.m. ET.",
-   "url": "https://www.youtube.com/watch?v=Yv5SAWrIxWQ",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-03T20:00:27.000Z",
-   "summary": "Become an Onion member while it's still optional: https://onionmembership.com/sports",
-   "thumb": "https://i2.ytimg.com/vi/Yv5SAWrIxWQ/hqdefault.jpg",
-   "id": "b76c818ca147",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 31,
-   "duration": "0:31"
-  },
-  {
-   "title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist",
-   "url": "https://www.youtube.com/watch?v=6Qyp2vygWo4",
-   "source": "The Economist",
-   "feedId": "yt-the-economist",
-   "type": "video",
-   "tags": [
-    "finance",
-    "business"
-   ],
-   "published": "2026-12-03T19:09:24.000Z",
-   "summary": "Bill Gates warns that AI-powered bioterrorism could kill tens of thousands, and that cyber attacks on hospitals, power and water suppliers will happen “at a level never seen before”. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Gates, the co-founder of…",
-   "thumb": "https://i3.ytimg.com/vi/6Qyp2vygWo4/hqdefault.jpg",
-   "id": "ec2e02e92bdb",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 538,
-   "duration": "8:58"
   }
  ],
- "contentHash": "c618feb01c14"
+ "contentHash": "0d712f044c5d"
 }
