@@ -1,16 +1,18 @@
 {
- "generated": "2026-12-18T12:58:13.533Z",
+ "generated": "2026-12-18T19:49:33.782Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
   "items": 94,
   "duplicatesMerged": 1,
-  "lengthsKnown": 94,
-  "lengthLookups": 7,
-  "lengthFailures": 0,
+  "lengthsKnown": 93,
+  "lengthLookups": 15,
+  "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {}
+  "lengthFailReasons": {
+   "not returned by API (live/private?)": 1
+  }
  },
  "feeds": [
   {
@@ -18,7 +20,7 @@
    "name": "Map Men",
    "type": "youtube",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "resolved": {
     "channelId": "UCbbQalJ4OaC0oQ0AqRaOJ9g",
     "title": "Map Men",
@@ -395,7 +397,7 @@
    "name": "The Economist",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
     "title": "The Economist",
@@ -473,7 +475,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -590,7 +592,7 @@
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
@@ -658,18 +660,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +687,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,13 +707,13 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
   {
-   "title": "Gaza: Viele Probleme vor dem vierten Kriegswinter",
-   "url": "https://www.youtube.com/watch?v=IxEO52q2y9M",
+   "title": "tagesschau 20:00 Uhr, 18.12.2026",
+   "url": "https://www.youtube.com/watch?v=t_GoYy7oSVQ",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -720,18 +722,299 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-18T12:41:14.000Z",
-   "summary": "Seit Oktober 2025 gilt im Gaza-Krieg zwischen Israel und der Hamas zwar offiziell eine Waffenruhe. Beide Seiten werfen sich jedoch immer wieder gegenseitig vor, die Feuerpause zu verletzen. Winterliches Wetter und heftige Regenfälle verschlimmern die Situation der Bevölkerung…",
-   "thumb": "https://i2.ytimg.com/vi/IxEO52q2y9M/hqdefault.jpg",
-   "id": "b4d4e9498ff6",
+   "published": "2026-12-18T19:34:15.000Z",
+   "summary": "tagesschau 20:00 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bundestag beschließt…",
+   "thumb": "https://i1.ytimg.com/vi/t_GoYy7oSVQ/hqdefault.jpg",
+   "id": "9618a372b49f",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 187,
-   "duration": "3:07"
+   "durationSec": 971,
+   "duration": "16:11"
   },
   {
-   "title": "Trump ally takes the fall for Nvidia scandal",
+   "title": "‘AI will replace all jobs’ warns ex-OpenAI researcher",
+   "url": "https://www.youtube.com/watch?v=ZVssXMxqXaQ",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T19:21:40.000Z",
+   "summary": "Tom Swarbrick talks to former OpenAI researcher Daniel Kokotajlo about the risk that the technology poses. Mr Kokotajlo told Tom that AI is going to replace all jobs and that we could 'lose control of civilisation' because the companies developing the tech don't know how to…",
+   "thumb": "https://i3.ytimg.com/vi/ZVssXMxqXaQ/hqdefault.jpg",
+   "id": "ef28e5e9288d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 545,
+   "duration": "9:05"
+  },
+  {
+   "title": "AfD: Bund-Länder-Arbeitsgruppe soll Verbotsverfahren prüfen",
+   "url": "https://www.youtube.com/watch?v=IW_tVLAwLIw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T18:47:58.000Z",
+   "summary": "Der Bundesrat hat sich für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung des rechtlichen Umgangs mit der AfD ausgesprochen. Sie soll ergebnisoffen prüfen, welche verfassungs- und verwaltungsrechtlichen Möglichkeiten es im Umgang mit der AfD gibt. Dazu zählt neben…",
+   "thumb": "https://i2.ytimg.com/vi/IW_tVLAwLIw/hqdefault.jpg",
+   "id": "45c1bf94e5c6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 192,
+   "duration": "3:12"
+  },
+  {
+   "title": "'A low point in US history' | Simon Marks' American Week",
+   "url": "https://www.youtube.com/watch?v=CT56COKamuk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T18:30:33.000Z",
+   "summary": "In this edition of American Week, Simon Marks reflects on the G20 summit and reacts to the overruling of Trump's Epstein veto. 0:00 | Trump shouts down CNN reporter 2:12 | Trump embraces Putin at G20 summit 3:42 | Top officials cozy up to Putin aide 6:11 | Trump calls for…",
+   "thumb": "https://i4.ytimg.com/vi/CT56COKamuk/hqdefault.jpg",
+   "id": "a963175146c4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1"
+  },
+  {
+   "title": "Preparing for Christmas With The Sharks | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=cAC9NwUmAOU",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-18T17:29:52.000Z",
+   "summary": "The holiday spirit has arrived in the Tank! These entrepreneurs are bringing creative Christmas products designed to make the season brighter, easier, and more magical. 00:00 - Bauble Stockings 08:20 - Ready Festive 19:07 - Holiball 27:30 - Easy Treezy 37:51 - Lite-Netics Watch…",
+   "thumb": "https://i4.ytimg.com/vi/cAC9NwUmAOU/hqdefault.jpg",
+   "id": "9b7f294e4234",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2816,
+   "duration": "46:56"
+  },
+  {
+   "title": "10 Years of Map Men Mistakes",
+   "url": "https://www.youtube.com/watch?v=NWLjgryF9oM",
+   "source": "Map Men",
+   "feedId": "yt-map-men",
+   "type": "video",
+   "tags": [
+    "education",
+    "british",
+    "comedy"
+   ],
+   "published": "2026-12-18T17:06:43.000Z",
+   "summary": "🦈 Go to https://surfshark.com/mapmen or use code MAPMEN at checkout to get 4 extra months of Surfshark VPN! See new episodes early and exclusive bonus content https://www.patreon.com/mapmen 📕 Buy the MAP MEN BOOK 'This Way Up - When Maps Go Wrong' https://lnk.to/mapmen…",
+   "thumb": "https://i3.ytimg.com/vi/NWLjgryF9oM/hqdefault.jpg",
+   "id": "7d37a0109448",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 904,
+   "duration": "15:04"
+  },
+  {
+   "title": "Can we Survive a Nuclear War? Ask a Doomsday Expert Anything (ft. Annie Jacobsen)",
+   "url": "https://www.youtube.com/watch?v=QqEwkgJJt_k",
+   "source": "Jubilee",
+   "feedId": "yt-jubilee",
+   "type": "video",
+   "tags": [
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-18T17:00:07.000Z",
+   "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee - no fees unless you win! Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in…",
+   "thumb": "https://i2.ytimg.com/vi/QqEwkgJJt_k/hqdefault.jpg",
+   "id": "dab1e7725174",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 3307,
+   "duration": "55:07"
+  },
+  {
+   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 18.12.2026",
+   "url": "https://www.youtube.com/watch?v=PRezogumPz4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T16:53:00.000Z",
+   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Bundesrat: Prüfung von Verbot von AfD, Abstimmung: Bundesrat für Spritpreisdeckel, Peru: Mehrere Tote bei Erdrutsch, Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um 19:00 Uhr bei tagesschau24 und rund um…",
+   "thumb": "https://i1.ytimg.com/vi/PRezogumPz4/hqdefault.jpg",
+   "id": "4776d3c9a8cf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 480,
+   "duration": "8:00"
+  },
+  {
+   "title": "Andy Burnham vs the King | Lewis Goodall reacts to House of Lords row",
+   "url": "https://www.youtube.com/watch?v=jQJFfVNX3Fc",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T16:11:14.000Z",
+   "summary": "Lewis Goodall reacts as Buckingham Palace wades into row over Burnham's plan to scrap the House of Lords. Buckingham Palace and the Government have entered talks and are discussing “the practicalities” of Mr Burnham’s plan to abolish the House, a spokesperson said. His 10-year…",
+   "thumb": "https://i3.ytimg.com/vi/jQJFfVNX3Fc/hqdefault.jpg",
+   "id": "b520a6b6a6dd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 700,
+   "duration": "11:40"
+  },
+  {
+   "title": "\"Das ist ein Kompromiss\" – So baut der DFB die Regionalliga um",
+   "url": "https://www.youtube.com/watch?v=uYm2Gp1NgfI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T15:56:26.000Z",
+   "summary": "Bei einem außerordentlichen DFB-Bundestag im Congress Center in Frankfurt am Main stimmten deutlich mehr als die erforderlichen zwei Drittel der Delegierten für die Reform der Regionalliga. Es gab nur eine Gegenstimme vom FSV Frankfurt sowie zwei Enthaltungen. 249 der 252…",
+   "thumb": "https://i2.ytimg.com/vi/uYm2Gp1NgfI/hqdefault.jpg",
+   "id": "f0dca2dc37a0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 443,
+   "duration": "7:23"
+  },
+  {
+   "title": "Soll die AfD verboten werden? Das sagt eine Juristin",
+   "url": "https://www.youtube.com/watch?v=VWtu5AybaC0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T15:53:38.000Z",
+   "summary": "Der Bundesrat hat sich für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung des rechtlichen Umgangs mit der AfD ausgesprochen. Sie soll ergebnisoffen prüfen, welche verfassungs- und verwaltungsrechtlichen Möglichkeiten es im Umgang mit der AfD gibt. Dazu zählt neben…",
+   "thumb": "https://i3.ytimg.com/vi/VWtu5AybaC0/hqdefault.jpg",
+   "id": "f6314a16743e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 579,
+   "duration": "9:39"
+  },
+  {
+   "title": "Girls Expose Their Teacher With Video?",
+   "url": "https://www.youtube.com/watch?v=wBK0qLNBehE",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-18T15:31:41.000Z",
+   "summary": "Female students take a huge issue with their male PE teacher barging in through their locker room to clear it. Is he wrong for this? ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
+   "thumb": "https://i4.ytimg.com/vi/wBK0qLNBehE/hqdefault.jpg",
+   "id": "04740e6ced30",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 913,
+   "duration": "15:13"
+  },
+  {
+   "title": "Why Hungary is The Economist's country of the year 2026",
+   "url": "https://www.youtube.com/watch?v=jUiR0yvQyjA",
+   "source": "The Economist",
+   "feedId": "yt-the-economist",
+   "type": "video",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "published": "2026-12-18T15:00:09.000Z",
+   "summary": "Hungary is The Economist’s country of the year for 2026. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Adam Roberts, The Economist’s foreign editor, joins Zanny Minton Beddoes, the editor-in-chief, to explain why Hungary beat Canada, Serbia, Nepal and…",
+   "thumb": "https://i3.ytimg.com/vi/jUiR0yvQyjA/hqdefault.jpg",
+   "id": "21fe60592637",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 544,
+   "duration": "9:04"
+  },
+  {
+   "title": "Going Deep on Burnham's BBC Licence Fee Overhaul",
+   "url": "https://www.youtube.com/watch?v=Dqsz_Se7RUE",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-18T14:53:26.000Z",
+   "summary": "The BBC licence fee is being cut from £180 to £150 a year, with the government announcing plans for a new national media licence paid by all households, alongside a £100 concessionary rate and a hardship fund. But has the government managed to turn a relatively straightforward…",
+   "thumb": "https://i1.ytimg.com/vi/Dqsz_Se7RUE/hqdefault.jpg",
+   "id": "acccc4aad0b3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2168,
+   "duration": "36:08"
+  },
+  {
+   "title": "MAGA Fox Hosts VISIBLY PANIC as Co-Host HUMILIATES TRUMP!",
+   "url": "https://www.youtube.com/watch?v=OBDH86WtmW4",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T14:00:13.000Z",
+   "summary": "Luke discusses Brian Kilmeade's defense of Ukraine. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i4.ytimg.com/vi/OBDH86WtmW4/hqdefault.jpg",
+   "id": "6e9721764e07",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 726,
+   "duration": "12:06"
+  },
+  {
+   "title": "‘An act of defiance’: Congress overrides Trump veto on Epstein Files",
    "url": "https://www.youtube.com/watch?v=5uyJTd1yBQo",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -749,90 +1032,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 478,
    "duration": "7:58"
-  },
-  {
-   "title": "Reform im Fußball: Künftig gibt es nur noch vier Regionalligen",
-   "url": "https://www.youtube.com/watch?v=8Fl7YtU8Mcg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T12:36:38.000Z",
-   "summary": "Der Deutsche Fußball-Bund (DFB) hat eine viel diskutierte Regionalliga-Reform beschlossen. Auf dem Außerordentlichen Bundestag in Frankfurt erhielt der Antrag auf die Einführung des sogenannten Kompassmodells, bei dem alle vier Regionalliga-Meister direkt aufsteigen, am Freitag…",
-   "thumb": "https://i1.ytimg.com/vi/8Fl7YtU8Mcg/hqdefault.jpg",
-   "id": "20c1ad296e1b",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 54,
-   "duration": "0:54"
-  },
-  {
-   "title": "Wie sich Netzwerke für den Klimaschutz engagieren | KlimaZeit vom 18.12.2026",
-   "url": "https://www.youtube.com/watch?v=N2fofRhSqGo",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T12:19:50.000Z",
-   "summary": "KlimaZeit 19:45 Uhr https://www.tagesschau.de",
-   "thumb": "https://i3.ytimg.com/vi/N2fofRhSqGo/hqdefault.jpg",
-   "id": "58d96e79188a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 952,
-   "duration": "15:52"
-  },
-  {
-   "title": "Zwischen Schanze und Schule: Alltag an der Elite-Sportschule Klingenthal | tagesthemen mittendrin",
-   "url": "https://www.youtube.com/watch?v=xl7JWwFt6Ao",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T10:55:01.000Z",
-   "summary": "In Deutschland gibt es mehr als 40 sogenannte Eliteschulen des Sports - eine davon in Klingenthal in Sachsen für den Wintersport. Wie der Alltag für die die möglichen künftigen Teilnehmerinnen und Teilnehmer von Olympia aussieht - wir waren mittendrin. Mehr tagesthemen…",
-   "thumb": "https://i1.ytimg.com/vi/xl7JWwFt6Ao/hqdefault.jpg",
-   "id": "24d20c1afa69",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 245,
-   "duration": "4:05"
-  },
-  {
-   "title": "tagesthemen 22:15 Uhr, 17.12.2026",
-   "url": "https://www.youtube.com/watch?v=8sQ3Q6NgYig",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T10:24:48.000Z",
-   "summary": "tagesthemen 22:15 Uhr EU verhängt Rekordstrafe gegen TikTok, Bundestag beschließt mehr Schutz für Mieter, Bewährungsstrafe für Ex-Verkehrsminister Scheuer wegen Falschaussage, Stimmung vor dem Jahreswechsel in der Ukraine: Wie geht es weiter mit den EU-Hilfen?, Auch US-Senat…",
-   "thumb": "https://i1.ytimg.com/vi/8sQ3Q6NgYig/hqdefault.jpg",
-   "id": "9c15c3388342",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 2138,
-   "duration": "35:38"
   },
   {
    "title": "UK will be 'worse off' without a House of Lords | LBC reaction",
@@ -868,9 +1067,9 @@
    "summary": "Luke discusses Mitch McConnell's farewell speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i2.ytimg.com/vi/iShURZIAhEI/hqdefault.jpg",
    "id": "0e2c7748d527",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 518,
    "duration": "8:38"
   },
@@ -888,9 +1087,9 @@
    "summary": "Luke discusses The Five's coverage of the federal agent who fatally shot Alex Pretti. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/r9T7cuhj9zk/hqdefault.jpg",
    "id": "1d17b2fdbdcd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1092,
    "duration": "18:12"
   },
@@ -913,26 +1112,6 @@
    "why": "0",
    "durationSec": 1048,
    "duration": "17:28"
-  },
-  {
-   "title": "The legacy of Thatcher's council house sell-off | James O’Brien - The Whole Show",
-   "url": "https://www.youtube.com/watch?v=_7ZXIft4jwc",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T22:00:10.000Z",
-   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 17th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #lbc LBC is the home of live debate around news and…",
-   "thumb": "https://i4.ytimg.com/vi/_7ZXIft4jwc/hqdefault.jpg",
-   "id": "618cde94fe1f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 9471,
-   "duration": "2:37:51"
   },
   {
    "title": "OH SH*T: Melania Video USED AGAINST TRUMP, It’s EMBARRASSING!",
@@ -993,26 +1172,6 @@
    "duration": "19:13"
   },
   {
-   "title": "Andy Burnham's LBC phone-in: Analysed",
-   "url": "https://www.youtube.com/watch?v=MbbmDfMuybo",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T19:17:01.000Z",
-   "summary": "Tom Swarbrick's joined by guests to give their analysis on how Andy Burnham's performance was during an LBC phone-in. Tom was joined by the PM to answer LBC caller's questions during a phone-in special in the aftermath of his 10-year plan: 'Hope for Britain'. 02:28 | LBC's…",
-   "thumb": "https://i2.ytimg.com/vi/MbbmDfMuybo/hqdefault.jpg",
-   "id": "82ff38573215",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 838,
-   "duration": "13:58"
-  },
-  {
    "title": "GTA 6: 20 Secret Cars & Vehicles You'll REGRET Not Stealing",
    "url": "https://www.youtube.com/watch?v=sdmWl6JjrbY",
    "source": "GameRanx",
@@ -1049,26 +1208,6 @@
    "why": "0",
    "durationSec": 271,
    "duration": "4:31"
-  },
-  {
-   "title": "Highlights: Andy Burnham takes your calls on LBC",
-   "url": "https://www.youtube.com/watch?v=CWODdMD2obk",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T17:49:35.000Z",
-   "summary": "Prime Minister Andy Burnham joins Tom Swarbrick to take your calls. 02:15: Louise asks what mandate Andy Burnham has for his 10-year plan without calling a general election. 05:50: Jenny in Berkhamsted asks whether parents should decide if their children have smartphones.…",
-   "thumb": "https://i4.ytimg.com/vi/CWODdMD2obk/hqdefault.jpg",
-   "id": "ff100bf1c3c8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1780,
-   "duration": "29:40"
   },
   {
    "title": "This Entrepreneur Wants $500K for Custom Luxury Hats | Shark Tank US | Shark Tank Global",
@@ -1349,26 +1488,6 @@
    "duration": "19:26"
   },
   {
-   "title": "DAMN: Liberal Fox Host SHUTS UP MAGA Co-Hosts, EXPOSES THEIR BULLSH*T!",
-   "url": "https://www.youtube.com/watch?v=xrLOLlkSsX4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T14:00:11.000Z",
-   "summary": "Luke discusses a recent segment from Fox News' The Five. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/xrLOLlkSsX4/hqdefault.jpg",
-   "id": "c6df7447d2c5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 612,
-   "duration": "10:12"
-  },
-  {
    "title": "Louise Haigh CLASHES With Tory Stand-In Over BBC Funding at Deputy PMQs",
    "url": "https://www.youtube.com/watch?v=SlxFMx3LLw0",
    "source": "PoliticsJOE",
@@ -1545,25 +1664,6 @@
    "why": "0",
    "durationSec": 554,
    "duration": "9:14"
-  },
-  {
-   "title": "Andy Burnham SLATES Putin in front of Trump in G20 speech",
-   "url": "https://www.youtube.com/watch?v=ixXx3W-dONw",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-14T17:28:50.000Z",
-   "summary": "Speaking at the G20 summit, Andy Burnham calls on Vladimir Putin to end the war in Ukraine, insisting that Russia is not winning and that a permanent ceasefire is within the Russian president's power to deliver. He also sets out Britain's plans to tackle debt and structural…",
-   "thumb": "https://i2.ytimg.com/vi/ixXx3W-dONw/hqdefault.jpg",
-   "id": "bb57b2d39fcd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 481,
-   "duration": "8:01"
   },
   {
    "title": "45 tonnes, 2000rpm, no brakes.",
@@ -1784,26 +1884,6 @@
    "duration": "9:03"
   },
   {
-   "title": "The Coat That Could Make Car Rides Safer for Kids | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=tm2PixvE3ac",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-12T17:29:55.000Z",
-   "summary": "Dahlia Rizk enters the Tank seeking $100,000 for 10% of Buckle Me Baby Coats, a patented children's outerwear brand designed to keep kids warm while allowing car seat harnesses to fit safely. From Season 12, Episode 7 Watch Shark Tank US Now:…",
-   "thumb": "https://i1.ytimg.com/vi/tm2PixvE3ac/hqdefault.jpg",
-   "id": "609bb20735cf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 680,
-   "duration": "11:20"
-  },
-  {
    "title": "Putin's war in Ukraine is wrecking Russia | The Economist",
    "url": "https://www.youtube.com/watch?v=VTf3PI3Gips",
    "source": "The Economist",
@@ -1966,25 +2046,6 @@
    "why": "0",
    "durationSec": 519,
    "duration": "8:39"
-  },
-  {
-   "title": "Legendary Gaslighting.",
-   "url": "https://www.youtube.com/watch?v=M0MTPg_29aU",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-11T08:23:06.000Z",
-   "summary": "The political influencer sphere got real weird as Unf_ck America tour executive director Zee Cohen Sanchez started rumors about notsoErudite (one of her tour's speaker) sleeping around with other men like Destiny when she is full on married. ———————————— Spotify:…",
-   "thumb": "https://i2.ytimg.com/vi/M0MTPg_29aU/hqdefault.jpg",
-   "id": "649fc97d7636",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 852,
-   "duration": "14:12"
   },
   {
    "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
@@ -2422,26 +2483,6 @@
    "duration": "14:32"
   },
   {
-   "title": "1 Anti-Communist vs 20 Communists (ft. Konstantin Kisin) | Surrounded",
-   "url": "https://www.youtube.com/watch?v=69w_pB3w-OY",
-   "source": "Jubilee",
-   "feedId": "yt-jubilee",
-   "type": "video",
-   "tags": [
-    "politics",
-    "debates"
-   ],
-   "published": "2026-12-06T17:00:22.000Z",
-   "summary": "Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok: https://www.tiktok.com/@jubilee?lang=en Website: https://www.jubileemedia.com OUR LOVE + DATING CHANNEL 🍑 YouTube:…",
-   "thumb": "https://i3.ytimg.com/vi/69w_pB3w-OY/hqdefault.jpg",
-   "id": "fc10c3d7522d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 6513,
-   "duration": "1:48:33"
-  },
-  {
    "title": "2026 war viel zu wild",
    "url": "https://www.youtube.com/watch?v=7HxkY_QPg7U",
    "source": "Simplicissimus",
@@ -2544,46 +2585,7 @@
    "why": "0",
    "durationSec": 2780,
    "duration": "46:20"
-  },
-  {
-   "title": "The Massive Pizza Chain You've Never Heard Of",
-   "url": "https://www.youtube.com/watch?v=tiLi_7tT4MA",
-   "source": "The Hustle",
-   "feedId": "yt-the-hustle",
-   "type": "video",
-   "tags": [
-    "business"
-   ],
-   "published": "2026-12-04T16:00:28.000Z",
-   "summary": "Casey's started in a three-bay garage in Boone, Iowa, and now sells more pizza than almost anyone in America. It has nearly 3,000 stores, a spot in the S&P 500, and a reputation that has people in the Midwest flocking to a gas station every morning for breakfast pizza. *Find…",
-   "thumb": "https://i1.ytimg.com/vi/tiLi_7tT4MA/hqdefault.jpg",
-   "id": "87385a2b1e41",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 734,
-   "duration": "12:14"
-  },
-  {
-   "title": "Japan's $63 Billion Plan to Hide Inflation",
-   "url": "https://www.youtube.com/watch?v=T0RtxzsT9j8",
-   "source": "Economics Explained",
-   "feedId": "yt-economics-explained",
-   "type": "video",
-   "tags": [
-    "finance",
-    "listen"
-   ],
-   "published": "2026-12-04T15:22:48.000Z",
-   "summary": "Use Code EE5 To get 75% off Merlin AI- https://www.getmerlin.in/pricing?ref=m2y2mtc&coupon=EE5&tm_economics+explained=EE5 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This video was made…",
-   "thumb": "https://i1.ytimg.com/vi/T0RtxzsT9j8/hqdefault.jpg",
-   "id": "63626d0d848d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 981,
-   "duration": "16:21"
   }
  ],
- "contentHash": "b3ff004ff8b5"
+ "contentHash": "ee1d50bf4e3b"
 }
