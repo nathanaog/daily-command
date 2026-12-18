@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-17T22:13:40.190Z",
+ "generated": "2026-12-18T05:35:10.671Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
   "items": 94,
   "duplicatesMerged": 1,
-  "lengthsKnown": 93,
-  "lengthLookups": 11,
-  "lengthFailures": 1,
+  "lengthsKnown": 94,
+  "lengthLookups": 7,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 1
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -633,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -651,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -687,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -707,10 +705,133 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Advent, Advent, die Weiche klemmt: Der große Deutsche-Bahn-Irrtum",
+   "url": "https://www.youtube.com/watch?v=wl5vixQIlec",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T05:09:44.000Z",
+   "summary": "Im großen Stil saniert die Deutsche Bahn veraltete Gleise und Schienentechnik. Die Probleme werden trotzdem auch im Jahr 2027 erstmal nicht kleiner werden. WDR-Bahnexperte Niklas Hoth erklärt im Gespräch mit 11KM-Host Nadja Mitzkat, wie fehlende Baukapazitäten und kurzfristige…",
+   "thumb": "https://i4.ytimg.com/vi/wl5vixQIlec/hqdefault.jpg",
+   "id": "51f52118f632",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1847,
+   "duration": "30:47"
+  },
+  {
+   "title": "Milliardenstrafe gegen TikTok / Mehr Mieterschutz – was sich ändert / Kampf gegen Schrottimmobilien",
+   "url": "https://www.youtube.com/watch?v=FixOU6ThLUc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T05:00:16.000Z",
+   "summary": "Unsere Infos heute (00:00:07) Themenübersicht (00:00:44) Rekordstrafe gegen TikTok Die EU-Kommission hat gegen TikTok eine Rekordstrafe von 1,91 Milliarden Euro wegen schädlicher Suchtmechanismen verhängt. Die Videoplattform soll unter anderem das endlose Scrollen abschalten,…",
+   "thumb": "https://i3.ytimg.com/vi/FixOU6ThLUc/hqdefault.jpg",
+   "id": "5240f59a34b9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 865,
+   "duration": "14:25"
+  },
+  {
+   "title": "So, this happened",
+   "url": "https://www.youtube.com/watch?v=iShURZIAhEI",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T03:25:14.000Z",
+   "summary": "Luke discusses Mitch McConnell's farewell speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i2.ytimg.com/vi/iShURZIAhEI/hqdefault.jpg",
+   "id": "0e2c7748d527",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 518,
+   "duration": "8:38"
+  },
+  {
+   "title": "MAGA FOX HOSTS SCREAM at Co-Host as She EXPOSES ALL OF THEM at Once!",
+   "url": "https://www.youtube.com/watch?v=r9T7cuhj9zk",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T01:25:00.000Z",
+   "summary": "Luke discusses The Five's coverage of the federal agent who fatally shot Alex Pretti. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i3.ytimg.com/vi/r9T7cuhj9zk/hqdefault.jpg",
+   "id": "1d17b2fdbdcd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1092,
+   "duration": "18:12"
+  },
+  {
+   "title": "OMG: Marjorie Greene Posts SHOCK VIDEO after EPSTEIN VETO!",
+   "url": "https://www.youtube.com/watch?v=gA244G7iRCk",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-17T23:25:08.000Z",
+   "summary": "Luke discusses the responses to Trump's veto of the Epstein Files Transparency Act II. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i4.ytimg.com/vi/gA244G7iRCk/hqdefault.jpg",
+   "id": "7a464c6baaf3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1048,
+   "duration": "17:28"
+  },
+  {
+   "title": "tagesthemen 22:15 Uhr, 17.12.2026",
+   "url": "https://www.youtube.com/watch?v=aVsPnq2qq8g",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-17T22:20:47.000Z",
+   "summary": "tagesthemen 22:15 Uhr EU verhängt Rekordstrafe gegen TikTok, Bundestag beschließt mehr Schutz für Mieter, Bewährungsstrafe für Ex-Verkehrsminister Scheuer wegen Falschaussage, Stimmung vor dem Jahreswechsel in der Ukraine: Wie geht es weiter mit den EU-Hilfen?, Auch US-Senat…",
+   "thumb": "https://i2.ytimg.com/vi/aVsPnq2qq8g/hqdefault.jpg",
+   "id": "6800e6086657",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2136,
+   "duration": "35:36"
+  },
   {
    "title": "The legacy of Thatcher's council house sell-off | James O’Brien - The Whole Show",
    "url": "https://www.youtube.com/watch?v=_7ZXIft4jwc",
@@ -727,7 +848,9 @@
    "id": "618cde94fe1f",
    "score": 1,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 9471,
+   "duration": "2:37:51"
   },
   {
    "title": "Mieterschutz: Bundesregierung will Schlupflöcher schließen | tagesthemen-interview",
@@ -811,27 +934,6 @@
    "duration": "1:02"
   },
   {
-   "title": "„Eklig und schrecklich“: Wie Berliner Jugendliche vor Böllern gewarnt werden",
-   "url": "https://www.youtube.com/watch?v=2uvf2vHr6gQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T19:52:50.000Z",
-   "summary": "Ein kurzer, unaufmerksamer Moment – und schon wird die Silvesterfeier zum Albtraum. Jedes Jahr landen zahlreiche Menschen mit schweren Verletzungen durch Feuerwerk in den Notaufnahmen. Besonders gefährlich sind illegale Böller. Ein Projekt aus Berlin will junge Menschen über…",
-   "thumb": "https://i3.ytimg.com/vi/2uvf2vHr6gQ/hqdefault.jpg",
-   "id": "7ecd017e6987",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 128,
-   "duration": "2:08"
-  },
-  {
    "title": "WATCH IN FULL: Andy Burnham Unveils his REVOLUTIONARY Plan For Britain",
    "url": "https://www.youtube.com/watch?v=0oorg-EbJlI",
    "source": "PoliticsJOE",
@@ -849,27 +951,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1153,
    "duration": "19:13"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 17.12.2026",
-   "url": "https://www.youtube.com/watch?v=DAEAYOpstmg",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T19:29:08.000Z",
-   "summary": "tagesschau 20:00 Uhr Bundestag stimmt für mehr Mieterschutz, Ex-Minister Scheuer wegen Falschaussage zur gescheiterten Pkw-Maut verurteilt, Schwesig will mit Heil an SPD-Spitze, EZB erhöht Leitzins und erwartet mehr Inflation, US-Repräsentantenhaus und US-Senat überstimmen…",
-   "thumb": "https://i1.ytimg.com/vi/DAEAYOpstmg/hqdefault.jpg",
-   "id": "78434361ae2c",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 917,
-   "duration": "15:17"
   },
   {
    "title": "Andy Burnham's LBC phone-in: Analysed",
@@ -930,27 +1011,6 @@
    "duration": "4:31"
   },
   {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 17.12.2026",
-   "url": "https://www.youtube.com/watch?v=ybcyqpd-_RE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-17T17:53:30.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr SPD-Chefs: Schwesig und Heil sollen es werden, Wohnen: Strengere Regeln für Mieten, Flüchtlinge: Behörde will Syrer überprüfen, Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um 19:00 Uhr bei tagesschau24…",
-   "thumb": "https://i2.ytimg.com/vi/ybcyqpd-_RE/hqdefault.jpg",
-   "id": "2b96fb0f8082",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 323,
-   "duration": "5:23"
-  },
-  {
    "title": "Highlights: Andy Burnham takes your calls on LBC",
    "url": "https://www.youtube.com/watch?v=CWODdMD2obk",
    "source": "LBC",
@@ -984,9 +1044,9 @@
    "summary": "Max Nelson from Los Angeles enters the Tank seeking $500,000 for 5% of Hood Hat, a luxury headwear brand creating customizable caps inspired by hometowns and neighborhood culture. With $1.9 million in lifetime sales and hats made from premium materials like cashmere, corduroy…",
    "thumb": "https://i1.ytimg.com/vi/dSLLYqYTaBo/hqdefault.jpg",
    "id": "7b6050497db8",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 417,
    "duration": "6:57"
   },
@@ -1004,9 +1064,9 @@
    "summary": "Lewis Goodall joined Shelagh Fogarty to explain what Andy Burnham's decsion to scrap the House of Lords means for the UK. The Prime Minister's 10-year Plan for Britain is set to usher in one of the biggest shake-ups to Parliament in a generation. Mr Burnham says legislation to…",
    "thumb": "https://i1.ytimg.com/vi/l5aVyVeRW00/hqdefault.jpg",
    "id": "662b0d2a5268",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 678,
    "duration": "11:18"
   },
@@ -1025,9 +1085,9 @@
    "summary": "A year in review. SUBSCRIBE: https://www.youtube.com/jjmccullough?sub_confirmation=1 FOLLOW ME: ✋🏻 Support me on PATREON! https://www.patreon.com/jjmccullough 📷 Follow me on INSTAGRAM! https://www.instagram.com/jjmccullough/ ✏️ Read my SUBSTACK:…",
    "thumb": "https://i3.ytimg.com/vi/jtafrSarNiQ/hqdefault.jpg",
    "id": "6e0d5b148c20",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2010,
    "duration": "33:30"
   },
@@ -1045,9 +1105,9 @@
    "summary": "Is Andy Burnham's 10-year plan the vision Britain needs? Shelagh Fogarty hears from LBC callers their verdict on Burnham's proposals, debating everything from the future of the House of Lords and the state of Britain's economy to climate change, homelessness and opportunities…",
    "thumb": "https://i1.ytimg.com/vi/deiMsaDXH_c/hqdefault.jpg",
    "id": "521bdf95f0e8",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1485,
    "duration": "24:45"
   },
@@ -1065,9 +1125,9 @@
    "summary": "Über die CLARK App kannst du bestehende Versicherungen hochladen sowie neue vergleichen und abschließen. Mit dem Code „SIMPLI“ erhältst du Gutscheine im Wert von bis zu 45 € für die ersten drei hochgeladenen Versicherungen unter https://simpli.deals/clark126 (Werbung) NordVPN…",
    "thumb": "https://i4.ytimg.com/vi/w5bn2X0OKzY/hqdefault.jpg",
    "id": "46d58349fb91",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3407,
    "duration": "56:47"
   },
@@ -1084,9 +1144,9 @@
    "summary": "Cyberpunk 2077 has transformed over the years. From CD Projekt Red fixing it, to some incredible and creative modders, it's worth revisiting now! Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
    "thumb": "https://i4.ytimg.com/vi/gfhjFdF7fMI/hqdefault.jpg",
    "id": "27ddcd8fc556",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1025,
    "duration": "17:05"
   },
@@ -1104,9 +1164,9 @@
    "summary": "Get 50% off an annual Nebula subscription by signing up at http://go.nebula.tv/hai Suggest a video: http://halfasinteresting.com/suggest Follow Sam from Half as Interesting on Instagram: http://Instagram.com/Sam.From.Wendover Follow Half as Interesting on Twitter:…",
    "thumb": "https://i2.ytimg.com/vi/Q3EZF-UYdLE/hqdefault.jpg",
    "id": "17a3f476ad13",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 541,
    "duration": "9:01"
   },
@@ -1124,9 +1184,9 @@
    "summary": "Go to https://www.odoo.com/r/08C5 to get started on your free 15 day trial or book a consulting session with an Odoo expert (no credit card required)! Subscribe! https://www.youtube.com/channel/UC-OJ-24roEfQ_-PCnLJSckg?sub_confirmation=1 Join our Patreon:…",
    "thumb": "https://i1.ytimg.com/vi/05tQAa_M_n0/hqdefault.jpg",
    "id": "58f8ab69c87b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1107,
    "duration": "18:27"
   },
@@ -1143,9 +1203,9 @@
    "summary": "Ava and Seán dialled in to run through Andy Burnham's plan for Britain just MOMENTS before he stood up to address the Commons. Like PoliticsJOE? We need your support: https://www.patreon.com/PoliticsJOE",
    "thumb": "https://i4.ytimg.com/vi/OTJP3hUgzWU/hqdefault.jpg",
    "id": "5a7d7a5cc975",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1809,
    "duration": "30:09"
   },
@@ -1326,66 +1386,6 @@
    "why": "0",
    "durationSec": 569,
    "duration": "9:29"
-  },
-  {
-   "title": "This is just embarrassing",
-   "url": "https://www.youtube.com/watch?v=MDLZPNKrGdA",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T05:40:26.000Z",
-   "summary": "Luke discusses Haley Stevens' latest goings-on. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i2.ytimg.com/vi/MDLZPNKrGdA/hqdefault.jpg",
-   "id": "f1d5db82d110",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 546,
-   "duration": "9:06"
-  },
-  {
-   "title": "Visibly SHAKEN Don Jr. Posts EMBARRASSING VIDEO!",
-   "url": "https://www.youtube.com/watch?v=Gh4zY3-9wSo",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T03:40:18.000Z",
-   "summary": "Luke discusses a recent episode of Donald Trump Jr.'s podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i4.ytimg.com/vi/Gh4zY3-9wSo/hqdefault.jpg",
-   "id": "068ace71f670",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1117,
-   "duration": "18:37"
-  },
-  {
-   "title": "This is a DISASTER",
-   "url": "https://www.youtube.com/watch?v=p3PqJX4Fuj8",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-16T01:40:30.000Z",
-   "summary": "Luke discusses all the right-wing discourse surrounding AmFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/p3PqJX4Fuj8/hqdefault.jpg",
-   "id": "648023326bdf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1115,
-   "duration": "18:35"
   },
   {
    "title": "Path of Exile 2 1.0 - Before You Buy",
@@ -2585,5 +2585,5 @@
    "duration": "16:21"
   }
  ],
- "contentHash": "0d712f044c5d"
+ "contentHash": "23d9b18e2153"
 }
