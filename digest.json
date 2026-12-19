@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:38:47.806Z",
+ "generated": "2026-12-19T09:23:52.338Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 94,
   "duplicatesMerged": 1,
   "lengthsKnown": 93,
-  "lengthLookups": 8,
+  "lengthLookups": 4,
   "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {
@@ -633,18 +633,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -653,16 +651,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-xbox",
@@ -671,7 +671,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,7 +680,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -711,6 +711,67 @@
   }
  ],
  "items": [
+  {
+   "title": "OH SH*T: Hillary Drops SHOCK Trump BLACKMAIL Bomb!",
+   "url": "https://www.youtube.com/watch?v=aZ1oYR3Z9uc",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T03:30:05.000Z",
+   "summary": "Luke discusses Hillary Clinton's take on Trump and Putin's relationship. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/aZ1oYR3Z9uc/hqdefault.jpg",
+   "id": "09b86b3f1d96",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 787,
+   "duration": "13:07"
+  },
+  {
+   "title": "KT: Behind the Tape (Ep: 798 Rick Ingraham + Orny Adams)",
+   "url": "https://www.youtube.com/watch?v=dpMo4_gkSWA",
+   "source": "Kill Tony",
+   "feedId": "yt-kill-tony",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "standup",
+    "listen"
+   ],
+   "published": "2026-12-19T02:00:09.000Z",
+   "summary": "An exclusive, behind-the-scenes look from KT Episode 798 Rick Ingraham + Orny Adams Rick Ingraham, Orny Adams, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt…",
+   "thumb": "https://i1.ytimg.com/vi/dpMo4_gkSWA/hqdefault.jpg",
+   "id": "6552a9003d32",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2949,
+   "duration": "49:09"
+  },
+  {
+   "title": "Host STUNNED as Trump F***ES UP, CAN’T RECOVER in Interview!",
+   "url": "https://www.youtube.com/watch?v=CwCaQiGbchk",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T01:30:05.000Z",
+   "summary": "Luke discusses Trump's interview with Maria Bartiromo. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i4.ytimg.com/vi/CwCaQiGbchk/hqdefault.jpg",
+   "id": "ebce4dfd3b0a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 589,
+   "duration": "9:49"
+  },
   {
    "title": "This was painful to watch",
    "url": "https://www.youtube.com/watch?v=ylQ91qoGsuE",
@@ -807,9 +868,9 @@
    "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden. Hintergrund ist die angespannte Sicherheitslage im Zuge des…",
    "thumb": "https://i1.ytimg.com/vi/8U1jXWI0upc/hqdefault.jpg",
    "id": "60f65eff4185",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 108,
    "duration": "1:48"
   },
@@ -828,9 +889,9 @@
    "summary": "Der Bundestag hat eine anlasslose Speicherung von Kommunikationsdaten für drei Monate beschlossen. Damit findet ein seit 20 Jahren andauernder politischer Streit um das Spannungsverhältnis zwischen Ermittlerinteressen und Datenschutz ein vorläufiges Ende. Die Speicherung soll…",
    "thumb": "https://i3.ytimg.com/vi/ZWPQYTDQF30/hqdefault.jpg",
    "id": "12fcde08e194",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 120,
    "duration": "2:00"
   },
@@ -848,9 +909,9 @@
    "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 18th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
    "thumb": "https://i2.ytimg.com/vi/YOh9pC2PXNA/hqdefault.jpg",
    "id": "fa59f370d917",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 9089,
    "duration": "2:31:29"
   },
@@ -869,9 +930,9 @@
    "summary": "tagesschau 20:00 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bundestag beschließt…",
    "thumb": "https://i1.ytimg.com/vi/t_GoYy7oSVQ/hqdefault.jpg",
    "id": "9618a372b49f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 971,
    "duration": "16:11"
   },
@@ -889,9 +950,9 @@
    "summary": "Tom Swarbrick talks to former OpenAI researcher Daniel Kokotajlo about the risk that the technology poses. Mr Kokotajlo told Tom that AI is going to replace all jobs and that we could 'lose control of civilisation' because the companies developing the tech don't know how to…",
    "thumb": "https://i3.ytimg.com/vi/ZVssXMxqXaQ/hqdefault.jpg",
    "id": "ef28e5e9288d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 545,
    "duration": "9:05"
   },
@@ -909,9 +970,9 @@
    "summary": "In this edition of American Week, Simon Marks reflects on the G20 summit and reacts to the overruling of Trump's Epstein veto. 0:00 | Trump shouts down CNN reporter 2:12 | Trump embraces Putin at G20 summit 3:42 | Top officials cozy up to Putin aide 6:11 | Trump calls for…",
    "thumb": "https://i4.ytimg.com/vi/CT56COKamuk/hqdefault.jpg",
    "id": "a963175146c4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
+   "why": "0"
   },
   {
    "title": "Preparing for Christmas With The Sharks | Shark Tank US | Shark Tank Global",
@@ -927,9 +988,9 @@
    "summary": "The holiday spirit has arrived in the Tank! These entrepreneurs are bringing creative Christmas products designed to make the season brighter, easier, and more magical. 00:00 - Bauble Stockings 08:20 - Ready Festive 19:07 - Holiball 27:30 - Easy Treezy 37:51 - Lite-Netics Watch…",
    "thumb": "https://i4.ytimg.com/vi/cAC9NwUmAOU/hqdefault.jpg",
    "id": "9b7f294e4234",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2816,
    "duration": "46:56"
   },
@@ -948,9 +1009,9 @@
    "summary": "🦈 Go to https://surfshark.com/mapmen or use code MAPMEN at checkout to get 4 extra months of Surfshark VPN! See new episodes early and exclusive bonus content https://www.patreon.com/mapmen 📕 Buy the MAP MEN BOOK 'This Way Up - When Maps Go Wrong' https://lnk.to/mapmen…",
    "thumb": "https://i3.ytimg.com/vi/NWLjgryF9oM/hqdefault.jpg",
    "id": "7d37a0109448",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 904,
    "duration": "15:04"
   },
@@ -968,9 +1029,9 @@
    "summary": "Injured in an accident? You may be owed serious money. You can start your claim with Morgan & Morgan: https://forthepeople.com/jubilee - no fees unless you win! Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in…",
    "thumb": "https://i2.ytimg.com/vi/QqEwkgJJt_k/hqdefault.jpg",
    "id": "dab1e7725174",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3307,
    "duration": "55:07"
   },
@@ -988,9 +1049,9 @@
    "summary": "Lewis Goodall reacts as Buckingham Palace wades into row over Burnham's plan to scrap the House of Lords. Buckingham Palace and the Government have entered talks and are discussing “the practicalities” of Mr Burnham’s plan to abolish the House, a spokesperson said. His 10-year…",
    "thumb": "https://i3.ytimg.com/vi/jQJFfVNX3Fc/hqdefault.jpg",
    "id": "b520a6b6a6dd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 700,
    "duration": "11:40"
   },
@@ -1007,9 +1068,9 @@
    "summary": "Female students take a huge issue with their male PE teacher barging in through their locker room to clear it. Is he wrong for this? ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
    "thumb": "https://i4.ytimg.com/vi/wBK0qLNBehE/hqdefault.jpg",
    "id": "04740e6ced30",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 913,
    "duration": "15:13"
   },
@@ -1027,9 +1088,9 @@
    "summary": "Hungary is The Economist’s country of the year for 2026. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Adam Roberts, The Economist’s foreign editor, joins Zanny Minton Beddoes, the editor-in-chief, to explain why Hungary beat Canada, Serbia, Nepal and…",
    "thumb": "https://i3.ytimg.com/vi/jUiR0yvQyjA/hqdefault.jpg",
    "id": "21fe60592637",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 544,
    "duration": "9:04"
   },
@@ -1046,9 +1107,9 @@
    "summary": "The BBC licence fee is being cut from £180 to £150 a year, with the government announcing plans for a new national media licence paid by all households, alongside a £100 concessionary rate and a hardship fund. But has the government managed to turn a relatively straightforward…",
    "thumb": "https://i1.ytimg.com/vi/Dqsz_Se7RUE/hqdefault.jpg",
    "id": "acccc4aad0b3",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2168,
    "duration": "36:08"
   },
@@ -1066,9 +1127,9 @@
    "summary": "Luke discusses Brian Kilmeade's defense of Ukraine. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i4.ytimg.com/vi/OBDH86WtmW4/hqdefault.jpg",
    "id": "6e9721764e07",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 726,
    "duration": "12:06"
   },
@@ -1111,46 +1172,6 @@
    "why": "0",
    "durationSec": 518,
    "duration": "8:38"
-  },
-  {
-   "title": "MAGA FOX HOSTS SCREAM at Co-Host as She EXPOSES ALL OF THEM at Once!",
-   "url": "https://www.youtube.com/watch?v=r9T7cuhj9zk",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T01:25:00.000Z",
-   "summary": "Luke discusses The Five's coverage of the federal agent who fatally shot Alex Pretti. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/r9T7cuhj9zk/hqdefault.jpg",
-   "id": "1d17b2fdbdcd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1092,
-   "duration": "18:12"
-  },
-  {
-   "title": "OMG: Marjorie Greene Posts SHOCK VIDEO after EPSTEIN VETO!",
-   "url": "https://www.youtube.com/watch?v=gA244G7iRCk",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T23:25:08.000Z",
-   "summary": "Luke discusses the responses to Trump's veto of the Epstein Files Transparency Act II. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i4.ytimg.com/vi/gA244G7iRCk/hqdefault.jpg",
-   "id": "7a464c6baaf3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1048,
-   "duration": "17:28"
   },
   {
    "title": "Why Toys “R” Us Is Suddenly Everywhere Again",
@@ -2564,28 +2585,7 @@
    "why": "0",
    "durationSec": 483,
    "duration": "8:03"
-  },
-  {
-   "title": "KT: Behind the Tape (Ep: 796 Kelly (Adam Ray) + Mike Feeney + Tim Butterly)",
-   "url": "https://www.youtube.com/watch?v=cOulf_VvffI",
-   "source": "Kill Tony",
-   "feedId": "yt-kill-tony",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "standup",
-    "listen"
-   ],
-   "published": "2026-12-05T02:00:07.000Z",
-   "summary": "An exclusive, behind-the-scenes look from KT Episode 796 KT guest Kelly (Adam Ray) + Mike Feeney + Tim Butterly Adam Ray, Mike Feeney, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe…",
-   "thumb": "https://i4.ytimg.com/vi/cOulf_VvffI/hqdefault.jpg",
-   "id": "510c4382c606",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2780,
-   "duration": "46:20"
   }
  ],
- "contentHash": "2ffd09c46834"
+ "contentHash": "659e56e011c9"
 }
