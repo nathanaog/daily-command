@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-19T09:23:52.338Z",
+ "generated": "2026-12-19T17:10:47.554Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 94,
+  "items": 93,
   "duplicatesMerged": 1,
   "lengthsKnown": 93,
-  "lengthLookups": 4,
-  "lengthFailures": 1,
+  "lengthLookups": 9,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 1
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -124,7 +122,7 @@
    "name": "Patrick Boyle",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UCASM0cgfkJxQ1ICmRilfHLw",
     "title": "Patrick Boyle",
@@ -657,12 +655,10 @@
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -671,7 +667,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -689,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -707,10 +705,193 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Simon Marks’ Washington 2026 round up",
+   "url": "https://www.youtube.com/watch?v=3w2E65eM6Us",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T15:00:08.000Z",
+   "summary": "Simon Marks joins Matt Frei to give his round-up of all the most entertaining American news this year. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #mattfrei #donaldtrump #usa #Americannews #simonmarks #LBC #Trump #USnews…",
+   "thumb": "https://i4.ytimg.com/vi/3w2E65eM6Us/hqdefault.jpg",
+   "id": "28fd958f7256",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1437,
+   "duration": "23:57"
+  },
+  {
+   "title": "Terrorismusexperte über Attentat am Breitscheidplatz: „Hundertprozentige Sicherheit gibt es nicht“",
+   "url": "https://www.youtube.com/watch?v=doHCAh6FImY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-19T14:50:06.000Z",
+   "summary": "In Berlin wird heute der Opfer des Anschlags auf den Weihnachtsmarkt am Breitscheidplatz vor zehn Jahren gedacht. Politiker:innen, Angehörige und Opfer nehmen an einer Andacht am Mahnmal und in der Gedächtniskirche teil. 2016 hatte ein islamistischer Terrorist einen LKW…",
+   "thumb": "https://i1.ytimg.com/vi/doHCAh6FImY/hqdefault.jpg",
+   "id": "1f0d3e985449",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 565,
+   "duration": "9:25"
+  },
+  {
+   "title": "King Charles ‘felt it was his duty’ to challenge House of Lords plans",
+   "url": "https://www.youtube.com/watch?v=jld2GIHQ1uU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T14:00:25.000Z",
+   "summary": "Matt Frei and Andrew Marr dissect the dispute that Andy Burnham has found himself locked in with the King over his plans to abolish the House of Lords. The Prime Minister has pushed back against an unusual intervention by Buckingham Palace, insisting Britain cannot be a “museum…",
+   "thumb": "https://i3.ytimg.com/vi/jld2GIHQ1uU/hqdefault.jpg",
+   "id": "267891932899",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 858,
+   "duration": "14:18"
+  },
+  {
+   "title": "Forscher warnt vor KI-Biowaffen: „Viel gefährlicher als je zuvor“",
+   "url": "https://www.youtube.com/watch?v=mkyHeD4Ooss",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-19T13:16:51.000Z",
+   "summary": "Führende KI-Entwickler:innen haben Ende September vor dem UN-Sicherheitsrat eindringlich vor den Gefahren künstlicher Intelligenz gewarnt. So könnte KI auch zur Entwicklung biologischer Waffen missbraucht werden. Wie real diese Gefahr ist, zeigt ein Experiment in Ghana.…",
+   "thumb": "https://i2.ytimg.com/vi/mkyHeD4Ooss/hqdefault.jpg",
+   "id": "feaa8f326411",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 202,
+   "duration": "3:22"
+  },
+  {
+   "title": "Is Trump's Epstein veto 'political suicide'?",
+   "url": "https://www.youtube.com/watch?v=x0yN3bZ_c2w",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T13:00:37.000Z",
+   "summary": "Matt Frei is joined by The News Agents co-host Emily Maitlis to discuss Trump's Epstein bill veto as well as her new documentary exploring. the 'institutional cover-up' behind the paedophile. Trump has said he has 'nothing to hide' after a majority Republican Congress overrode…",
+   "thumb": "https://i1.ytimg.com/vi/x0yN3bZ_c2w/hqdefault.jpg",
+   "id": "8a6dc87727ce",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 789,
+   "duration": "13:09"
+  },
+  {
+   "title": "'A low point in US history' | Simon Marks' American Week",
+   "url": "https://www.youtube.com/watch?v=CT56COKamuk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T12:00:09.000Z",
+   "summary": "In this edition of American Week, Simon Marks reflects on the G20 summit and reacts to the overruling of Trump's Epstein veto. 0:00 | Trump shouts down CNN reporter 2:12 | Trump embraces Putin at G20 summit 3:42 | Top officials cozy up to Putin aide 6:11 | Trump calls for…",
+   "thumb": "https://i4.ytimg.com/vi/CT56COKamuk/hqdefault.jpg",
+   "id": "a963175146c4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 729,
+   "duration": "12:09"
+  },
+  {
+   "title": "Tödliche Schüsse auf US-Krankenkassenchef: Mehr als 35 Jahre Haft für Mangione",
+   "url": "https://www.youtube.com/watch?v=5fjG84ahsKI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-19T10:33:13.000Z",
+   "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Mehr zum Thema:…",
+   "thumb": "https://i2.ytimg.com/vi/5fjG84ahsKI/hqdefault.jpg",
+   "id": "01400e88d22a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 275,
+   "duration": "4:35"
+  },
+  {
+   "title": "Burnham’s 10 Year Plan Explained",
+   "url": "https://www.youtube.com/watch?v=ijacj7Dp0wY",
+   "source": "TLDR News",
+   "feedId": "yt-tldr-news",
+   "type": "video",
+   "tags": [
+    "news",
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T10:00:38.000Z",
+   "summary": "Take back your privacy - start using Proton Mail for free: http://proton.me/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 It’s finally here: we now have PM Burnham's full 10-year plan, which covers public transport, AI, social housing, and a bombshell proposal to…",
+   "thumb": "https://i2.ytimg.com/vi/ijacj7Dp0wY/hqdefault.jpg",
+   "id": "9b76846b0234",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 523,
+   "duration": "8:43"
+  },
+  {
+   "title": "Can Andy Burnham Save Britain's Privatised Utilities?",
+   "url": "https://www.youtube.com/watch?v=Q8F4_C3BwjM",
+   "source": "PoliticsJOE",
+   "feedId": "yt-politicsjoe",
+   "type": "video",
+   "tags": [
+    "comedy"
+   ],
+   "published": "2026-12-19T10:00:15.000Z",
+   "summary": "Is Andy Burnham about to disappoint voters by failing to deliver public ownership? Cat Hobbs, director of We Own It, joins us to discuss why the public want essential services like water, energy, rail and buses brought back into public ownership – and why the government's…",
+   "thumb": "https://i2.ytimg.com/vi/Q8F4_C3BwjM/hqdefault.jpg",
+   "id": "f309d3d37837",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2139,
+   "duration": "35:39"
+  },
   {
    "title": "OH SH*T: Hillary Drops SHOCK Trump BLACKMAIL Bomb!",
    "url": "https://www.youtube.com/watch?v=aZ1oYR3Z9uc",
@@ -725,9 +906,9 @@
    "summary": "Luke discusses Hillary Clinton's take on Trump and Putin's relationship. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i2.ytimg.com/vi/aZ1oYR3Z9uc/hqdefault.jpg",
    "id": "09b86b3f1d96",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 787,
    "duration": "13:07"
   },
@@ -746,9 +927,9 @@
    "summary": "An exclusive, behind-the-scenes look from KT Episode 798 Rick Ingraham + Orny Adams Rick Ingraham, Orny Adams, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt…",
    "thumb": "https://i1.ytimg.com/vi/dpMo4_gkSWA/hqdefault.jpg",
    "id": "6552a9003d32",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2949,
    "duration": "49:09"
   },
@@ -766,9 +947,9 @@
    "summary": "Luke discusses Trump's interview with Maria Bartiromo. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i4.ytimg.com/vi/CwCaQiGbchk/hqdefault.jpg",
    "id": "ebce4dfd3b0a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 589,
    "duration": "9:49"
   },
@@ -786,9 +967,9 @@
    "summary": "Luke discusses TPUSA's AmFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i2.ytimg.com/vi/ylQ91qoGsuE/hqdefault.jpg",
    "id": "d421e33563ab",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1480,
    "duration": "24:40"
   },
@@ -807,9 +988,9 @@
    "summary": "tagesthemen 21:55 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza, Weitere Meldungen im Überblick, Lieferboom per Drohne in 20 Regionen in den USA, Lebensmittelspenden für Tafeln: Schlechtester…",
    "thumb": "https://i1.ytimg.com/vi/lfWHDKh0ubo/hqdefault.jpg",
    "id": "80fd9f2dbb18",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2066,
    "duration": "34:26"
   },
@@ -826,14 +1007,14 @@
    "summary": "Click this link https://boot.dev/?promo=GAMERANX and use my code GAMERANX to get 25% off your first payment for boot.dev Thanks to Boot.dev for sponsoring this video! ~~SOURCES~~ PS6- delayed? https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/…",
    "thumb": "https://i4.ytimg.com/vi/kbeCAAypy-E/hqdefault.jpg",
    "id": "7655d58ac562",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 966,
    "duration": "16:06"
   },
   {
-   "title": "Warum Hamburgs Bürgermeister über ein AfD-Verbot nachdenkt |tagesthemen-Interview",
+   "title": "Tschentscher zur Prüfung eines AfD-Verbots |tagesthemen-Interview",
    "url": "https://www.youtube.com/watch?v=9hiG3xiBU3c",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
@@ -847,53 +1028,11 @@
    "summary": "Der Bundesrat hat sich dafür ausgesprochen zu prüfen, ob ein Verbotsverfahren gegen die AfD Aussichten auf Erfolg hat. Dafür stimmten 12 der 16 Bundesländer. Ein Jahr lang sollen Bund und Länder untersuchen, ob die Voraussetzungen für einen Verbotsantrag erfüllt sind. Dazu…",
    "thumb": "https://i2.ytimg.com/vi/9hiG3xiBU3c/hqdefault.jpg",
    "id": "1e744520db3d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 413,
    "duration": "6:53"
-  },
-  {
-   "title": "Neue Dienstpflicht: Bundeswehr will Reservisten auf 200.000 aufstocken",
-   "url": "https://www.youtube.com/watch?v=8U1jXWI0upc",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T20:16:59.000Z",
-   "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden. Hintergrund ist die angespannte Sicherheitslage im Zuge des…",
-   "thumb": "https://i1.ytimg.com/vi/8U1jXWI0upc/hqdefault.jpg",
-   "id": "60f65eff4185",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 108,
-   "duration": "1:48"
-  },
-  {
-   "title": "Neue IP-Speicherpflicht: Was das Gesetz für User ändert",
-   "url": "https://www.youtube.com/watch?v=ZWPQYTDQF30",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T20:13:13.000Z",
-   "summary": "Der Bundestag hat eine anlasslose Speicherung von Kommunikationsdaten für drei Monate beschlossen. Damit findet ein seit 20 Jahren andauernder politischer Streit um das Spannungsverhältnis zwischen Ermittlerinteressen und Datenschutz ein vorläufiges Ende. Die Speicherung soll…",
-   "thumb": "https://i3.ytimg.com/vi/ZWPQYTDQF30/hqdefault.jpg",
-   "id": "12fcde08e194",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 120,
-   "duration": "2:00"
   },
   {
    "title": "It’s something about the House of Lords, innit? | James O’Brien - The Whole Show",
@@ -914,65 +1053,6 @@
    "why": "0",
    "durationSec": 9089,
    "duration": "2:31:29"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 18.12.2026",
-   "url": "https://www.youtube.com/watch?v=t_GoYy7oSVQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T19:34:15.000Z",
-   "summary": "tagesschau 20:00 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Bundestag beschließt präventive Speicherung von IP-Adressen durch Internetanbieter, Bundestag beschließt Reservistenreform, Die Linke nominiert Seda Basay-Yildiz für Bundespräsidentenwahl, DFB-Bundestag beschließt…",
-   "thumb": "https://i1.ytimg.com/vi/t_GoYy7oSVQ/hqdefault.jpg",
-   "id": "9618a372b49f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 971,
-   "duration": "16:11"
-  },
-  {
-   "title": "‘AI will replace all jobs’ warns ex-OpenAI researcher",
-   "url": "https://www.youtube.com/watch?v=ZVssXMxqXaQ",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T19:21:40.000Z",
-   "summary": "Tom Swarbrick talks to former OpenAI researcher Daniel Kokotajlo about the risk that the technology poses. Mr Kokotajlo told Tom that AI is going to replace all jobs and that we could 'lose control of civilisation' because the companies developing the tech don't know how to…",
-   "thumb": "https://i3.ytimg.com/vi/ZVssXMxqXaQ/hqdefault.jpg",
-   "id": "ef28e5e9288d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 545,
-   "duration": "9:05"
-  },
-  {
-   "title": "'A low point in US history' | Simon Marks' American Week",
-   "url": "https://www.youtube.com/watch?v=CT56COKamuk",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T18:30:33.000Z",
-   "summary": "In this edition of American Week, Simon Marks reflects on the G20 summit and reacts to the overruling of Trump's Epstein veto. 0:00 | Trump shouts down CNN reporter 2:12 | Trump embraces Putin at G20 summit 3:42 | Top officials cozy up to Putin aide 6:11 | Trump calls for…",
-   "thumb": "https://i4.ytimg.com/vi/CT56COKamuk/hqdefault.jpg",
-   "id": "a963175146c4",
-   "score": 0,
-   "matched": [],
-   "why": "0"
   },
   {
    "title": "Preparing for Christmas With The Sharks | Shark Tank US | Shark Tank Global",
@@ -1034,26 +1114,6 @@
    "why": "0",
    "durationSec": 3307,
    "duration": "55:07"
-  },
-  {
-   "title": "Andy Burnham vs the King | Lewis Goodall reacts to House of Lords row",
-   "url": "https://www.youtube.com/watch?v=jQJFfVNX3Fc",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T16:11:14.000Z",
-   "summary": "Lewis Goodall reacts as Buckingham Palace wades into row over Burnham's plan to scrap the House of Lords. Buckingham Palace and the Government have entered talks and are discussing “the practicalities” of Mr Burnham’s plan to abolish the House, a spokesperson said. His 10-year…",
-   "thumb": "https://i3.ytimg.com/vi/jQJFfVNX3Fc/hqdefault.jpg",
-   "id": "b520a6b6a6dd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 700,
-   "duration": "11:40"
   },
   {
    "title": "Girls Expose Their Teacher With Video?",
@@ -1132,26 +1192,6 @@
    "why": "0",
    "durationSec": 726,
    "duration": "12:06"
-  },
-  {
-   "title": "‘An act of defiance’: Congress overrides Trump veto on Epstein Files",
-   "url": "https://www.youtube.com/watch?v=5uyJTd1yBQo",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T12:36:41.000Z",
-   "summary": "Simon Marks talks to LBC's reporter Nick Harper about the latest from the Nvidia Senate hearing, as well as the Epstein files. It was Secretary of Commerce Howard Lutnick's turn to face bipartisan scrutiny from the Senate. When questioned on Nvidia's chip exports to China,…",
-   "thumb": "https://i2.ytimg.com/vi/5uyJTd1yBQo/hqdefault.jpg",
-   "id": "b66365bf5b3f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 478,
-   "duration": "7:58"
   },
   {
    "title": "So, this happened",
@@ -1526,25 +1566,6 @@
    "why": "0",
    "durationSec": 1166,
    "duration": "19:26"
-  },
-  {
-   "title": "Louise Haigh CLASHES With Tory Stand-In Over BBC Funding at Deputy PMQs",
-   "url": "https://www.youtube.com/watch?v=SlxFMx3LLw0",
-   "source": "PoliticsJOE",
-   "feedId": "yt-politicsjoe",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-16T13:05:46.000Z",
-   "summary": "While the Prime Minister is away on G20 duties in Miami, Louise Haigh steps up in Burnham's place to face the Tories' Alex Burghart. Like PoliticsJOE? We need your support: https://www.patreon.com/PoliticsJOE",
-   "thumb": "https://i4.ytimg.com/vi/SlxFMx3LLw0/hqdefault.jpg",
-   "id": "b02d9d23e8e1",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 569,
-   "duration": "9:29"
   },
   {
    "title": "Path of Exile 2 1.0 - Before You Buy",
@@ -2543,49 +2564,7 @@
    "why": "0",
    "durationSec": 5625,
    "duration": "1:33:45"
-  },
-  {
-   "title": "How Economists Finally Cracked Warren Buffett",
-   "url": "https://www.youtube.com/watch?v=7mD_ZMv9TZQ",
-   "source": "Patrick Boyle",
-   "feedId": "yt-patrick-boyle",
-   "type": "video",
-   "tags": [
-    "finance",
-    "education",
-    "listen"
-   ],
-   "published": "2026-12-05T11:52:53.000Z",
-   "summary": "Go to http://ground.news/pb for a better way to stay informed. Subscribe for 40% off unlimited access to worldwide coverage through my link. Warren Buffett, who died this week at the age of 96, spent fifty years being told by economists and professors that his investment record…",
-   "thumb": "https://i4.ytimg.com/vi/7mD_ZMv9TZQ/hqdefault.jpg",
-   "id": "f2dd77c6a0bd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2099,
-   "duration": "34:59"
-  },
-  {
-   "title": "Why the UK’s Plan for a ‘Netflix Tax’ is Backfiring",
-   "url": "https://www.youtube.com/watch?v=rVdHWOrE4N0",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-05T09:30:03.000Z",
-   "summary": "Check out Assembly Required: https://toolong.news/products/assembly-required Order Too Long: Winter 2026: https://toolong.news/TL010 Public opposition has been growing in response to reports that the UK Government is considering a change to the TV licence fee that could extend…",
-   "thumb": "https://i3.ytimg.com/vi/rVdHWOrE4N0/hqdefault.jpg",
-   "id": "9cb6f188256c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 483,
-   "duration": "8:03"
   }
  ],
- "contentHash": "659e56e011c9"
+ "contentHash": "8f67b77db343"
 }
