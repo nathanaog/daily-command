@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:49:33.782Z",
+ "generated": "2026-12-19T00:38:47.806Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 94,
   "duplicatesMerged": 1,
   "lengthsKnown": 93,
-  "lengthLookups": 15,
+  "lengthLookups": 8,
   "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {
@@ -633,16 +633,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -651,7 +653,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -687,18 +689,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -707,10 +707,153 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "This was painful to watch",
+   "url": "https://www.youtube.com/watch?v=ylQ91qoGsuE",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T22:40:11.000Z",
+   "summary": "Luke discusses TPUSA's AmFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i2.ytimg.com/vi/ylQ91qoGsuE/hqdefault.jpg",
+   "id": "d421e33563ab",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1480,
+   "duration": "24:40"
+  },
+  {
+   "title": "tagesthemen 21:55 Uhr, 18.12.2026",
+   "url": "https://www.youtube.com/watch?v=lfWHDKh0ubo",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T22:12:15.000Z",
+   "summary": "tagesthemen 21:55 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza, Weitere Meldungen im Überblick, Lieferboom per Drohne in 20 Regionen in den USA, Lebensmittelspenden für Tafeln: Schlechtester…",
+   "thumb": "https://i1.ytimg.com/vi/lfWHDKh0ubo/hqdefault.jpg",
+   "id": "80fd9f2dbb18",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2066,
+   "duration": "34:26"
+  },
+  {
+   "title": "PS6 DELAYED, HUGE GAME SEQUEL ANNOUNCED & MORE",
+   "url": "https://www.youtube.com/watch?v=kbeCAAypy-E",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-18T22:10:10.000Z",
+   "summary": "Click this link https://boot.dev/?promo=GAMERANX and use my code GAMERANX to get 25% off your first payment for boot.dev Thanks to Boot.dev for sponsoring this video! ~~SOURCES~~ PS6- delayed? https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/…",
+   "thumb": "https://i4.ytimg.com/vi/kbeCAAypy-E/hqdefault.jpg",
+   "id": "7655d58ac562",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 966,
+   "duration": "16:06"
+  },
+  {
+   "title": "Warum Hamburgs Bürgermeister über ein AfD-Verbot nachdenkt |tagesthemen-Interview",
+   "url": "https://www.youtube.com/watch?v=9hiG3xiBU3c",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T21:31:56.000Z",
+   "summary": "Der Bundesrat hat sich dafür ausgesprochen zu prüfen, ob ein Verbotsverfahren gegen die AfD Aussichten auf Erfolg hat. Dafür stimmten 12 der 16 Bundesländer. Ein Jahr lang sollen Bund und Länder untersuchen, ob die Voraussetzungen für einen Verbotsantrag erfüllt sind. Dazu…",
+   "thumb": "https://i2.ytimg.com/vi/9hiG3xiBU3c/hqdefault.jpg",
+   "id": "1e744520db3d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 413,
+   "duration": "6:53"
+  },
+  {
+   "title": "Neue Dienstpflicht: Bundeswehr will Reservisten auf 200.000 aufstocken",
+   "url": "https://www.youtube.com/watch?v=8U1jXWI0upc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T20:16:59.000Z",
+   "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden. Hintergrund ist die angespannte Sicherheitslage im Zuge des…",
+   "thumb": "https://i1.ytimg.com/vi/8U1jXWI0upc/hqdefault.jpg",
+   "id": "60f65eff4185",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 108,
+   "duration": "1:48"
+  },
+  {
+   "title": "Neue IP-Speicherpflicht: Was das Gesetz für User ändert",
+   "url": "https://www.youtube.com/watch?v=ZWPQYTDQF30",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-18T20:13:13.000Z",
+   "summary": "Der Bundestag hat eine anlasslose Speicherung von Kommunikationsdaten für drei Monate beschlossen. Damit findet ein seit 20 Jahren andauernder politischer Streit um das Spannungsverhältnis zwischen Ermittlerinteressen und Datenschutz ein vorläufiges Ende. Die Speicherung soll…",
+   "thumb": "https://i3.ytimg.com/vi/ZWPQYTDQF30/hqdefault.jpg",
+   "id": "12fcde08e194",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 120,
+   "duration": "2:00"
+  },
+  {
+   "title": "It’s something about the House of Lords, innit? | James O’Brien - The Whole Show",
+   "url": "https://www.youtube.com/watch?v=YOh9pC2PXNA",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-18T20:00:24.000Z",
+   "summary": "This is a catch-up version of James O'Brien's live, daily show on LBC Radio from the 18th of December 2026. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #jamesobrien #politics #LBC LBC is the home of live debate around news and…",
+   "thumb": "https://i2.ytimg.com/vi/YOh9pC2PXNA/hqdefault.jpg",
+   "id": "fa59f370d917",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 9089,
+   "duration": "2:31:29"
+  },
   {
    "title": "tagesschau 20:00 Uhr, 18.12.2026",
    "url": "https://www.youtube.com/watch?v=t_GoYy7oSVQ",
@@ -751,27 +894,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 545,
    "duration": "9:05"
-  },
-  {
-   "title": "AfD: Bund-Länder-Arbeitsgruppe soll Verbotsverfahren prüfen",
-   "url": "https://www.youtube.com/watch?v=IW_tVLAwLIw",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T18:47:58.000Z",
-   "summary": "Der Bundesrat hat sich für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung des rechtlichen Umgangs mit der AfD ausgesprochen. Sie soll ergebnisoffen prüfen, welche verfassungs- und verwaltungsrechtlichen Möglichkeiten es im Umgang mit der AfD gibt. Dazu zählt neben…",
-   "thumb": "https://i2.ytimg.com/vi/IW_tVLAwLIw/hqdefault.jpg",
-   "id": "45c1bf94e5c6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 192,
-   "duration": "3:12"
   },
   {
    "title": "'A low point in US history' | Simon Marks' American Week",
@@ -833,7 +955,7 @@
    "duration": "15:04"
   },
   {
-   "title": "Can we Survive a Nuclear War? Ask a Doomsday Expert Anything (ft. Annie Jacobsen)",
+   "title": "20 People Ask a Doomsday Expert Anything (ft. Annie Jacobsen)",
    "url": "https://www.youtube.com/watch?v=QqEwkgJJt_k",
    "source": "Jubilee",
    "feedId": "yt-jubilee",
@@ -851,27 +973,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 3307,
    "duration": "55:07"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 18.12.2026",
-   "url": "https://www.youtube.com/watch?v=PRezogumPz4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T16:53:00.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Bundesrat: Prüfung von Verbot von AfD, Abstimmung: Bundesrat für Spritpreisdeckel, Peru: Mehrere Tote bei Erdrutsch, Das Wetter Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um 19:00 Uhr bei tagesschau24 und rund um…",
-   "thumb": "https://i1.ytimg.com/vi/PRezogumPz4/hqdefault.jpg",
-   "id": "4776d3c9a8cf",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 480,
-   "duration": "8:00"
   },
   {
    "title": "Andy Burnham vs the King | Lewis Goodall reacts to House of Lords row",
@@ -892,48 +993,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 700,
    "duration": "11:40"
-  },
-  {
-   "title": "\"Das ist ein Kompromiss\" – So baut der DFB die Regionalliga um",
-   "url": "https://www.youtube.com/watch?v=uYm2Gp1NgfI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T15:56:26.000Z",
-   "summary": "Bei einem außerordentlichen DFB-Bundestag im Congress Center in Frankfurt am Main stimmten deutlich mehr als die erforderlichen zwei Drittel der Delegierten für die Reform der Regionalliga. Es gab nur eine Gegenstimme vom FSV Frankfurt sowie zwei Enthaltungen. 249 der 252…",
-   "thumb": "https://i2.ytimg.com/vi/uYm2Gp1NgfI/hqdefault.jpg",
-   "id": "f0dca2dc37a0",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 443,
-   "duration": "7:23"
-  },
-  {
-   "title": "Soll die AfD verboten werden? Das sagt eine Juristin",
-   "url": "https://www.youtube.com/watch?v=VWtu5AybaC0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T15:53:38.000Z",
-   "summary": "Der Bundesrat hat sich für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung des rechtlichen Umgangs mit der AfD ausgesprochen. Sie soll ergebnisoffen prüfen, welche verfassungs- und verwaltungsrechtlichen Möglichkeiten es im Umgang mit der AfD gibt. Dazu zählt neben…",
-   "thumb": "https://i3.ytimg.com/vi/VWtu5AybaC0/hqdefault.jpg",
-   "id": "f6314a16743e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 579,
-   "duration": "9:39"
   },
   {
    "title": "Girls Expose Their Teacher With Video?",
@@ -1027,31 +1086,11 @@
    "summary": "Simon Marks talks to LBC's reporter Nick Harper about the latest from the Nvidia Senate hearing, as well as the Epstein files. It was Secretary of Commerce Howard Lutnick's turn to face bipartisan scrutiny from the Senate. When questioned on Nvidia's chip exports to China,…",
    "thumb": "https://i2.ytimg.com/vi/5uyJTd1yBQo/hqdefault.jpg",
    "id": "b66365bf5b3f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 478,
    "duration": "7:58"
-  },
-  {
-   "title": "UK will be 'worse off' without a House of Lords | LBC reaction",
-   "url": "https://www.youtube.com/watch?v=ZUaxiwxFXlI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T09:53:03.000Z",
-   "summary": "The House of Lords will be abolished within the next 10 years and replaced with an entirely elected second chamber, Andy Burnham has announced. The Prime Minister's 10-year Plan for Britain is set to usher in one of the biggest shake-ups to Parliament in a generation. 00:00 |…",
-   "thumb": "https://i3.ytimg.com/vi/ZUaxiwxFXlI/hqdefault.jpg",
-   "id": "9afb33f5acb1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1087,
-   "duration": "18:07"
   },
   {
    "title": "So, this happened",
@@ -1112,26 +1151,6 @@
    "why": "0",
    "durationSec": 1048,
    "duration": "17:28"
-  },
-  {
-   "title": "OH SH*T: Melania Video USED AGAINST TRUMP, It’s EMBARRASSING!",
-   "url": "https://www.youtube.com/watch?v=NuBryyc3WoM",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-17T21:25:33.000Z",
-   "summary": "Luke discusses Trump's veto of the Epstein Transparency Act II. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i3.ytimg.com/vi/NuBryyc3WoM/hqdefault.jpg",
-   "id": "77e60a9af4df",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 642,
-   "duration": "10:42"
   },
   {
    "title": "Why Toys “R” Us Is Suddenly Everywhere Again",
@@ -1625,25 +1644,6 @@
    "why": "0",
    "durationSec": 1346,
    "duration": "22:26"
-  },
-  {
-   "title": "Top 20 NEW Games of 2027 (First Half)",
-   "url": "https://www.youtube.com/watch?v=jURwC-OPHgk",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-14T18:15:44.000Z",
-   "summary": "The first half of 2027 is already stacked with new game releases for PC, PS5, Xbox Series X/S, and Nintendo Switch 2. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:42 Stranger Than Heaven 2:12 Metro 2039 4:06 Tomb Raider: Legacy of…",
-   "thumb": "https://i3.ytimg.com/vi/jURwC-OPHgk/hqdefault.jpg",
-   "id": "ccf42100cc54",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1866,
-   "duration": "31:06"
   },
   {
    "title": "Hot Girl Soda Wants to Make Wellness More Fun | Shark Tank US | Shark Tank Global",
@@ -2587,5 +2587,5 @@
    "duration": "46:20"
   }
  ],
- "contentHash": "ee1d50bf4e3b"
+ "contentHash": "2ffd09c46834"
 }
