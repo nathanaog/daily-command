@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T17:10:47.554Z",
+ "generated": "2026-12-19T21:27:33.482Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 93,
+  "items": 95,
   "duplicatesMerged": 1,
-  "lengthsKnown": 93,
-  "lengthLookups": 9,
+  "lengthsKnown": 95,
+  "lengthLookups": 8,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -70,7 +70,7 @@
    "name": "Flashgitz",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCNnKprAG-MWLsk-GsbsC2BA",
     "title": "Flashgitz",
@@ -486,7 +486,7 @@
    "name": "History Marche",
    "type": "youtube",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "resolved": {
     "channelId": "UC8MX9ECowgDMTOnFTE8EUJw",
     "title": "HistoryMarche",
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,171 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "It’s finally happening",
+   "url": "https://www.youtube.com/watch?v=R3u-hc1AF8A",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T20:30:05.000Z",
+   "summary": "Luke discusses everything surrounding the potential abolition of the Senate filibuster. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i3.ytimg.com/vi/R3u-hc1AF8A/hqdefault.jpg",
+   "id": "3cd863302832",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 481,
+   "duration": "8:01"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 19.12.2026",
+   "url": "https://www.youtube.com/watch?v=5wng0FyLCAQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-19T19:28:41.000Z",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de 0:00 Guten Abend! 0:22 Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin 3:22 Festnahme eines Mannes aus…",
+   "thumb": "https://i2.ytimg.com/vi/5wng0FyLCAQ/hqdefault.jpg",
+   "id": "1330f87c8a8b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 917,
+   "duration": "15:17"
+  },
+  {
+   "title": "SPACE KING: The Psycho Warrior Who Stole Kingsmas",
+   "url": "https://www.youtube.com/watch?v=16MMUCSy2s0",
+   "source": "Flashgitz",
+   "feedId": "yt-flashgitz",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "cartoon"
+   ],
+   "published": "2026-12-19T18:47:55.000Z",
+   "summary": "SUPPORT SPACE KING ► https://flashgitz.shop Created by ► Tom Hinchliffe & Don Greger LIVE ACTION PUPPETRY TEAM ► WYNOT Productions https://instagram.com/wynot_productions Fabrication/Puppeteers - Cory Moosman https://instagram.com/corymoosman Sammy Gleason…",
+   "thumb": "https://i2.ytimg.com/vi/16MMUCSy2s0/hqdefault.jpg",
+   "id": "3cd8b645c73d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 422,
+   "duration": "7:02"
+  },
+  {
+   "title": "OMG: He Just HUMILIATED Natalie Harp",
+   "url": "https://www.youtube.com/watch?v=diLI7yEqNKo",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-19T18:30:28.000Z",
+   "summary": "Luke discusses the response to Natalie Harp's email to the Federal Reserve Board of Governors. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/diLI7yEqNKo/hqdefault.jpg",
+   "id": "4246a4ceed97",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 472,
+   "duration": "7:52"
+  },
+  {
+   "title": "20 MOST Disappointing Games of 2026",
+   "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-19T17:41:44.000Z",
+   "summary": "2026 brought us good and bad games, but a select few truly disappointed us. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:24 God of War: Sons of Sparta 1:59 Marvel's Wolverine 4:07 Beast of Reincarnation 5:30 Highguard 6:57 Edge of…",
+   "thumb": "https://i2.ytimg.com/vi/iArDzz2IujQ/hqdefault.jpg",
+   "id": "36221ccb3a44",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1982,
+   "duration": "33:02"
+  },
+  {
+   "title": "Bismarck's War: How the Winners Lost Twice as Many Men: Gravelotte 1870 - Franco-Prussian War",
+   "url": "https://www.youtube.com/watch?v=Rg8byr95qd0",
+   "source": "History Marche",
+   "feedId": "yt-history-marche",
+   "type": "video",
+   "tags": [
+    "education",
+    "history"
+   ],
+   "published": "2026-12-19T17:32:39.000Z",
+   "summary": "Take control of your data with 60% off Incogni Annual plans using my link https://incogni.com/historymarche and code HISTORYMARCHE, with a 30 day money back guarantee 🚩 Related videos: Battle of Koniggratz 1866: https://youtu.be/2iY1DrjsdEk 🔔 Subscribe for more history 📢…",
+   "thumb": "https://i3.ytimg.com/vi/Rg8byr95qd0/hqdefault.jpg",
+   "id": "f5bdcfb41caf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2075,
+   "duration": "34:35"
+  },
+  {
+   "title": "They Turned a Car-Scratching Problem Into a $3M Business | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=61IIIdv9Fbc",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-19T17:29:52.000Z",
+   "summary": "Steven Graf and Zhach Pham enter the Tank seeking $300,000 for 7.5% of RigStrips, an innovative brand creating magnetic and adhesive strips that protect vehicles from scratches caused by skis, snowboards and fishing rods. From Season 16, Episode 2 Watch Shark Tank US Now:…",
+   "thumb": "https://i3.ytimg.com/vi/61IIIdv9Fbc/hqdefault.jpg",
+   "id": "60bee13e25f8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 497,
+   "duration": "8:17"
+  },
+  {
+   "title": "Armut in Deutschland: 40 Prozent der Tafeln haben zu wenige Lebensmittel zum Verteilen",
+   "url": "https://www.youtube.com/watch?v=1ueG2KQ3D18",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-19T17:15:15.000Z",
+   "summary": "Sie helfen in ganz Deutschland, wo es am nötigsten ist: die Tafeln. Anderthalb Millionen Menschen bekommen dort regelmäßig Lebensmittel. Aber die Unterstützung wird immer mehr zu einer Herausforderung. Denn die Zahl der Bedürftigen steigt und die der Lebensmittel-Spenden nimmt…",
+   "thumb": "https://i2.ytimg.com/vi/1ueG2KQ3D18/hqdefault.jpg",
+   "id": "0c0dca9f1ddc",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 166,
+   "duration": "2:46"
+  },
   {
    "title": "Simon Marks’ Washington 2026 round up",
    "url": "https://www.youtube.com/watch?v=3w2E65eM6Us",
@@ -974,27 +1135,6 @@
    "duration": "24:40"
   },
   {
-   "title": "tagesthemen 21:55 Uhr, 18.12.2026",
-   "url": "https://www.youtube.com/watch?v=lfWHDKh0ubo",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T22:12:15.000Z",
-   "summary": "tagesthemen 21:55 Uhr Bundesrat will AfD-Verbotsverfahren prüfen, Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza, Weitere Meldungen im Überblick, Lieferboom per Drohne in 20 Regionen in den USA, Lebensmittelspenden für Tafeln: Schlechtester…",
-   "thumb": "https://i1.ytimg.com/vi/lfWHDKh0ubo/hqdefault.jpg",
-   "id": "80fd9f2dbb18",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2066,
-   "duration": "34:26"
-  },
-  {
    "title": "PS6 DELAYED, HUGE GAME SEQUEL ANNOUNCED & MORE",
    "url": "https://www.youtube.com/watch?v=kbeCAAypy-E",
    "source": "GameRanx",
@@ -1012,27 +1152,6 @@
    "why": "0",
    "durationSec": 966,
    "duration": "16:06"
-  },
-  {
-   "title": "Tschentscher zur Prüfung eines AfD-Verbots |tagesthemen-Interview",
-   "url": "https://www.youtube.com/watch?v=9hiG3xiBU3c",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-18T21:31:56.000Z",
-   "summary": "Der Bundesrat hat sich dafür ausgesprochen zu prüfen, ob ein Verbotsverfahren gegen die AfD Aussichten auf Erfolg hat. Dafür stimmten 12 der 16 Bundesländer. Ein Jahr lang sollen Bund und Länder untersuchen, ob die Voraussetzungen für einen Verbotsantrag erfüllt sind. Dazu…",
-   "thumb": "https://i2.ytimg.com/vi/9hiG3xiBU3c/hqdefault.jpg",
-   "id": "1e744520db3d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 413,
-   "duration": "6:53"
   },
   {
    "title": "It’s something about the House of Lords, innit? | James O’Brien - The Whole Show",
@@ -1172,46 +1291,6 @@
    "why": "0",
    "durationSec": 2168,
    "duration": "36:08"
-  },
-  {
-   "title": "MAGA Fox Hosts VISIBLY PANIC as Co-Host HUMILIATES TRUMP!",
-   "url": "https://www.youtube.com/watch?v=OBDH86WtmW4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T14:00:13.000Z",
-   "summary": "Luke discusses Brian Kilmeade's defense of Ukraine. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i4.ytimg.com/vi/OBDH86WtmW4/hqdefault.jpg",
-   "id": "6e9721764e07",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 726,
-   "duration": "12:06"
-  },
-  {
-   "title": "So, this happened",
-   "url": "https://www.youtube.com/watch?v=iShURZIAhEI",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-18T03:25:14.000Z",
-   "summary": "Luke discusses Mitch McConnell's farewell speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i2.ytimg.com/vi/iShURZIAhEI/hqdefault.jpg",
-   "id": "0e2c7748d527",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 518,
-   "duration": "8:38"
   },
   {
    "title": "Why Toys “R” Us Is Suddenly Everywhere Again",
@@ -1568,25 +1647,6 @@
    "duration": "19:26"
   },
   {
-   "title": "Path of Exile 2 1.0 - Before You Buy",
-   "url": "https://www.youtube.com/watch?v=s2VfwpHhJN8",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-15T20:41:51.000Z",
-   "summary": "Path of Exile 2 is now fully released and we've got some early first impressions of the final game.",
-   "thumb": "https://i4.ytimg.com/vi/s2VfwpHhJN8/hqdefault.jpg",
-   "id": "d3a04b28eeb0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 916,
-   "duration": "15:16"
-  },
-  {
    "title": "This Cop Was So Bad... His Whole Police Department Resigned After This",
    "url": "https://www.youtube.com/watch?v=Q1Wgl9VELcg",
    "source": "Aberrant preach",
@@ -1804,26 +1864,6 @@
    "why": "0",
    "durationSec": 905,
    "duration": "15:05"
-  },
-  {
-   "title": "A Mother-Daughter Duo Built a $6.1M Swim Goggles Business | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=fk1goWt8UnA",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-13T17:29:50.000Z",
-   "summary": "Mother-daughter duo Ashley Caron and Karen Walker enter the Tank seeking $200,000 for 5% of Splash Place Swim Goggles, a brand featuring soft, stretchy fabric straps designed to prevent hair pulling and make swimming more comfortable for kids. From Season 15 Episode 19 Watch…",
-   "thumb": "https://i3.ytimg.com/vi/fk1goWt8UnA/hqdefault.jpg",
-   "id": "86ade84af0b1",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 566,
-   "duration": "9:26"
   },
   {
    "title": "Clavicular vs 20 Anti-LooksMaxxers | Surrounded",
@@ -2566,5 +2606,5 @@
    "duration": "1:33:45"
   }
  ],
- "contentHash": "8f67b77db343"
+ "contentHash": "47a138f2a32e"
 }
