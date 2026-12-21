@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:28:53.398Z",
+ "generated": "2026-12-21T10:50:16.536Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 97,
   "duplicatesMerged": 1,
   "lengthsKnown": 97,
-  "lengthLookups": 6,
+  "lengthLookups": 5,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -655,12 +655,10 @@
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -669,7 +667,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,113 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Explosion von Sprengstofffabrik: Serbische Ermittler schweigen zur Rolle Russlands",
+   "url": "https://www.youtube.com/watch?v=Nh22ziQ_Ygk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T10:36:27.000Z",
+   "summary": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. Konkrete Belege nennt der Bericht nicht. In Serbien sind die Reaktionen verhalten. Mehr zum Thema:…",
+   "thumb": "https://i3.ytimg.com/vi/Nh22ziQ_Ygk/hqdefault.jpg",
+   "id": "281d00709ef5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 118,
+   "duration": "1:58"
+  },
+  {
+   "title": "Nach Explosionen in Serbien: Polen verstärkt Schutz für wichtige Sprengstofffabrik",
+   "url": "https://www.youtube.com/watch?v=KzJHS9Q_tmQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T09:39:42.000Z",
+   "summary": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Polnisches TNT steckt auch in ukrainischen Waffen. Sicherheitsexperte Christian Mölling hält Nitro-Chem für ein mögliches Ziel…",
+   "thumb": "https://i4.ytimg.com/vi/KzJHS9Q_tmQ/hqdefault.jpg",
+   "id": "d9b8f6d0666e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 159,
+   "duration": "2:39"
+  },
+  {
+   "title": "Can Andy Burnham end rough sleeping by Christmas?",
+   "url": "https://www.youtube.com/watch?v=bjf2q_Q73mI",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T08:10:31.000Z",
+   "summary": "As the Prime Minister vows to end homelessness, LBC spends a night on the streets of Manchester, speaking to rough sleepers and frontline charities. There is no doubting Burnham's ambition, and the genuine nature of it, but is this an achievable goal? Listen to the full show on…",
+   "thumb": "https://i3.ytimg.com/vi/bjf2q_Q73mI/hqdefault.jpg",
+   "id": "cb4d53de813c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 593,
+   "duration": "9:53"
+  },
+  {
+   "title": "KI-Bücher: Wie Bots den Buchmarkt fluten (11KM Classic) I 11KM - der tagesschau-Podcast",
+   "url": "https://www.youtube.com/watch?v=pWb4NEpgp48",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T05:07:51.000Z",
+   "summary": "Ein Journalist entdeckt bei Amazon eine Biografie über sich – geschrieben von jemandem, den es vermutlich gar nicht gibt. Immer häufiger erscheinen auf großen Verkaufsplattformen Bücher, die mutmaßlich von einer #KI verfasst wurden. Häufig geht es um Biografien, Reiseführer…",
+   "thumb": "https://i1.ytimg.com/vi/pWb4NEpgp48/hqdefault.jpg",
+   "id": "3756ef8263e9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1558,
+   "duration": "25:58"
+  },
+  {
+   "title": "DAMN: Natalie Harp’s INSANE TEXT Leaked!",
+   "url": "https://www.youtube.com/watch?v=gEniyPX9vtg",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T00:30:04.000Z",
+   "summary": "Luke discusses Natalie Harp's texts to MAGA Reps about the Epstein controversy. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i4.ytimg.com/vi/gEniyPX9vtg/hqdefault.jpg",
+   "id": "d29868bffeac",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 486,
+   "duration": "8:06"
+  },
   {
    "title": "tagesthemen 23:15 Uhr, 20.12.2026",
    "url": "https://www.youtube.com/watch?v=EoPSyslvYb0",
@@ -744,9 +847,9 @@
    "summary": "Luke discusses Karoline Leavitt's contribution to TPUSA's AMFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/fQjrVbL--Ys/hqdefault.jpg",
    "id": "a9647c4a6f0c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 536,
    "duration": "8:56"
   },
@@ -763,9 +866,9 @@
    "summary": "This video encapsulates why it is so important to know how to read. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach Discord:…",
    "thumb": "https://i4.ytimg.com/vi/wrRHSBzPUW4/hqdefault.jpg",
    "id": "511312c38e22",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1234,
    "duration": "20:34"
   },
@@ -783,9 +886,9 @@
    "summary": "Luke discusses Trump beginning to stir up conspiracy theories about the midterms. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i2.ytimg.com/vi/UmzXVwZ2TMU/hqdefault.jpg",
    "id": "7b20818e6a9b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 521,
    "duration": "8:41"
   },
@@ -802,9 +905,9 @@
    "summary": "January 2027 kicks off the year with tons of new game releases for PC, PS5, Xbox Series X/S, and Switch 2. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:39 Until Dawn 2 2:35 TankRat 4:34 Arizona Sunshine 6:38 Warhammer 40,000: Dark…",
    "thumb": "https://i1.ytimg.com/vi/LdZiMla7m2s/hqdefault.jpg",
    "id": "2c22ad6b857d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1270,
    "duration": "21:10"
   },
@@ -823,9 +926,9 @@
    "summary": "tagesschau 20:00 Uhr 00:00 Guten Abend! 0:23 Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags von 2024 02:56 US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik 07:36 Erneut gegenseitige Angriffe zwischen Russland und der Ukraine 08:05…",
    "thumb": "https://i3.ytimg.com/vi/B2FLFNZD3PQ/hqdefault.jpg",
    "id": "d5a8e513ddf1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 929,
    "duration": "15:29"
   },
@@ -843,9 +946,9 @@
    "summary": "Luke discusses Harris Faulkner's reaction to Epstein being brought up on her program. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/J-0yQxxFLU4/hqdefault.jpg",
    "id": "2895d8e8d33e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 353,
    "duration": "5:53"
   },
@@ -863,9 +966,9 @@
    "summary": "What are the biggest dangers to the world economy in 2027? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The global economy has been hit with multiple shocks in 2026. But despite the disruption, global growth has been stronger than expected. Is the world…",
    "thumb": "https://i1.ytimg.com/vi/LKDKReGdDeo/hqdefault.jpg",
    "id": "8040e08e6850",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 480,
    "duration": "8:00"
   },
@@ -883,9 +986,9 @@
    "summary": "Practice speaking German with the Easy German team in our Conversation Membership: https://easygerman.link/membership_eg692 --- Möchtet ihr demnächst ein Visum für Deutschland beantragen? Wir empfehlen euch die Website der nächsten Deutschen Botschaft oder des nächsten…",
    "thumb": "https://i4.ytimg.com/vi/sair-IRuuFA/hqdefault.jpg",
    "id": "a96eac1212e3",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1489,
    "duration": "24:49"
   },
@@ -903,9 +1006,9 @@
    "summary": "Veon and Sean Brewster enter the Tank seeking $150,000 for 15% equity in Veba Baby, a smart bottle monitor designed to track breast milk freshness, temperature and feeding times. From Season 15, Episode 19 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu…",
    "thumb": "https://i3.ytimg.com/vi/BUPT_JTmx38/hqdefault.jpg",
    "id": "4fa9578f054d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 514,
    "duration": "8:34"
   },
@@ -923,9 +1026,9 @@
    "summary": "Your data is being sold right now. Let my sponsor Aura find the brokers selling it and remove you automatically. Try 14 days for free: https://aura.com/channel5 To see 'Blurring Man' or any of the 17 other documentaries currently streaming on C5.NOW while knowing that you are…",
    "thumb": "https://i4.ytimg.com/vi/WX--kkO5zK0/hqdefault.jpg",
    "id": "5d6d946c2047",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 4623,
    "duration": "1:17:03"
   },
@@ -943,9 +1046,9 @@
    "summary": "Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok:…",
    "thumb": "https://i3.ytimg.com/vi/zmd4SIfj4PU/hqdefault.jpg",
    "id": "5bff52f43fe4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 5316,
    "duration": "1:28:36"
   },
@@ -963,9 +1066,9 @@
    "summary": "Is Benjamin Netanyahu trying to bring down Israel's new government? Thousands of anti-government protesters have taken to the streets of Tel Aviv, with clashes between demonstrators and police leading to arrests. Journalist Borzou Daragahi joins Henry Riley. He argues that…",
    "thumb": "https://i4.ytimg.com/vi/S-dsM8sF-oU/hqdefault.jpg",
    "id": "f1e80d54b396",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 509,
    "duration": "8:29"
   },
@@ -983,32 +1086,11 @@
    "summary": "They can't harm you, if they can't find you! Use code ECONOMICS at the link below and get 60% off an annual plan: https://incogni.com/economics 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This…",
    "thumb": "https://i2.ytimg.com/vi/minKP7pAnW8/hqdefault.jpg",
    "id": "5ce8570ab813",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 911,
    "duration": "15:11"
-  },
-  {
-   "title": "Winterurlaub in den Alpen: Warum viele Skigebiete vor dem Aus stehen",
-   "url": "https://www.youtube.com/watch?v=j8-assGJRYQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-20T14:58:35.000Z",
-   "summary": "Kurz vor dem Start in die Hochsaison im bayrischen Skigebiet Grasgehren im Allgäu wird so viel Schnee zusammengeschaufelt wie möglich. Doch Naturschnee allein reicht auch auf 1500 Meter Höhe längst nicht mehr aus. Alle aktuellen Informationen, weitere Nachrichten und…",
-   "thumb": "https://i3.ytimg.com/vi/j8-assGJRYQ/hqdefault.jpg",
-   "id": "2225a24cd8f1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 100,
-   "duration": "1:40"
   },
   {
    "title": "China Makes Everything and Buys Nothing",
@@ -1025,32 +1107,11 @@
    "summary": "They can't harm you, if they can't find you! Use code boyle at the link below and get 60% off an annual plan: https://incogni.com/boyle China's trade surplus is heading for another record, after 1.16 trillion dollars in the first 11 months of 2026, while its domestic economy…",
    "thumb": "https://i3.ytimg.com/vi/jwArGSpUHZk/hqdefault.jpg",
    "id": "3cd4fdf9c059",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2880,
    "duration": "48:00"
-  },
-  {
-   "title": "Kaffee auf Vorrat spenden: Was hinter Neapels Tradition steckt",
-   "url": "https://www.youtube.com/watch?v=kzNouSlHKc0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-20T14:10:33.000Z",
-   "summary": "Neapel im Advent: Zwischen kunstvollen Krippenfiguren und festlich geschmückten Gassen lebt eine ganz besondere Tradition: Der „Caffè Sospeso“. Wer einen Espresso bestellt, spendiert einen zweiten für Bedürftige. Alle aktuellen Informationen, weitere Nachrichten und…",
-   "thumb": "https://i4.ytimg.com/vi/kzNouSlHKc0/hqdefault.jpg",
-   "id": "b3a407e98a18",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 206,
-   "duration": "3:26"
   },
   {
    "title": "Why Trump’s Cuba plan could backfire",
@@ -1112,27 +1173,6 @@
    "duration": "12:57"
   },
   {
-   "title": "Dauerlärm durch Drohnen: Darum sind US-Anwohner wütend auf Lieferdienste",
-   "url": "https://www.youtube.com/watch?v=kW_GqYzPKts",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-20T11:09:39.000Z",
-   "summary": "In den USA setzen immer mehr Lieferdienste auf den Transport per Drohne. In einigen Städten können sich Kundinnen und Kunden ihre Online-Bestellungen bereits auf dem Luftweg nach Hause liefern lassen. Zwar steckt diese Art der Zustellung noch in den Anfängen – in manchen…",
-   "thumb": "https://i4.ytimg.com/vi/kW_GqYzPKts/hqdefault.jpg",
-   "id": "214339429f22",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 194,
-   "duration": "3:14"
-  },
-  {
    "title": "Government mocked after spelling mistake in its 10-year plan",
    "url": "https://www.youtube.com/watch?v=WRGz3r4Bl2c",
    "source": "LBC",
@@ -1171,26 +1211,6 @@
    "why": "0",
    "durationSec": 674,
    "duration": "11:14"
-  },
-  {
-   "title": "Watch him give up",
-   "url": "https://www.youtube.com/watch?v=uynf6RBz6zg",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-19T22:30:19.000Z",
-   "summary": "Luke discusses Mike Johnson's farewell speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i2.ytimg.com/vi/uynf6RBz6zg/hqdefault.jpg",
-   "id": "b7641c801ea3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 497,
-   "duration": "8:17"
   },
   {
    "title": "SPACE KING: The Psycho Warrior Who Stole Kingsmas",
@@ -1270,26 +1290,6 @@
    "why": "0",
    "durationSec": 497,
    "duration": "8:17"
-  },
-  {
-   "title": "Simon Marks’ Washington 2026 round up",
-   "url": "https://www.youtube.com/watch?v=3w2E65eM6Us",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-19T15:00:08.000Z",
-   "summary": "Simon Marks joins Matt Frei to give his round-up of all the most entertaining American news this year. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #mattfrei #donaldtrump #usa #Americannews #simonmarks #LBC #Trump #USnews…",
-   "thumb": "https://i4.ytimg.com/vi/3w2E65eM6Us/hqdefault.jpg",
-   "id": "28fd958f7256",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1437,
-   "duration": "23:57"
   },
   {
    "title": "Burnham’s 10 Year Plan Explained",
@@ -2646,5 +2646,5 @@
    "duration": "16:12"
   }
  ],
- "contentHash": "5379de0557ab"
+ "contentHash": "76fafacaec8d"
 }
