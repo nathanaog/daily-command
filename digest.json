@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:23:21.614Z",
+ "generated": "2026-12-21T00:28:53.398Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 97,
   "duplicatesMerged": 1,
   "lengthsKnown": 97,
-  "lengthLookups": 11,
+  "lengthLookups": 6,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,16 +649,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-xbox",
@@ -669,7 +669,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +710,126 @@
  ],
  "items": [
   {
+   "title": "tagesthemen 23:15 Uhr, 20.12.2026",
+   "url": "https://www.youtube.com/watch?v=EoPSyslvYb0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-20T23:05:17.000Z",
+   "summary": "tagesthemen 23:15 Uhr US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik, Polen will eigenes Sprengstoffwerk stärker sichern, Gemeindetag des Zentralsrats der Juden berät über Sicherheit jüdischen Lebens in Deutschland, Weitere Meldungen vom…",
+   "thumb": "https://i2.ytimg.com/vi/EoPSyslvYb0/hqdefault.jpg",
+   "id": "63b99a98b908",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1217,
+   "duration": "20:17"
+  },
+  {
+   "title": "Yep… they’re screwed",
+   "url": "https://www.youtube.com/watch?v=fQjrVbL--Ys",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-20T22:30:20.000Z",
+   "summary": "Luke discusses Karoline Leavitt's contribution to TPUSA's AMFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i3.ytimg.com/vi/fQjrVbL--Ys/hqdefault.jpg",
+   "id": "a9647c4a6f0c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 536,
+   "duration": "8:56"
+  },
+  {
+   "title": "The \"I Cant Read\" Epidemic Is Getting WORSE!",
+   "url": "https://www.youtube.com/watch?v=wrRHSBzPUW4",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-20T21:20:07.000Z",
+   "summary": "This video encapsulates why it is so important to know how to read. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach Discord:…",
+   "thumb": "https://i4.ytimg.com/vi/wrRHSBzPUW4/hqdefault.jpg",
+   "id": "511312c38e22",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1234,
+   "duration": "20:34"
+  },
+  {
+   "title": "He just f***ing posted THIS VIDEO",
+   "url": "https://www.youtube.com/watch?v=UmzXVwZ2TMU",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-20T20:30:12.000Z",
+   "summary": "Luke discusses Trump beginning to stir up conspiracy theories about the midterms. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/UmzXVwZ2TMU/hqdefault.jpg",
+   "id": "7b20818e6a9b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 521,
+   "duration": "8:41"
+  },
+  {
+   "title": "Top 10 NEW Games of January 2027",
+   "url": "https://www.youtube.com/watch?v=LdZiMla7m2s",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-20T19:55:41.000Z",
+   "summary": "January 2027 kicks off the year with tons of new game releases for PC, PS5, Xbox Series X/S, and Switch 2. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:39 Until Dawn 2 2:35 TankRat 4:34 Arizona Sunshine 6:38 Warhammer 40,000: Dark…",
+   "thumb": "https://i1.ytimg.com/vi/LdZiMla7m2s/hqdefault.jpg",
+   "id": "2c22ad6b857d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1270,
+   "duration": "21:10"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 20.12.2026",
+   "url": "https://www.youtube.com/watch?v=B2FLFNZD3PQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-20T19:30:51.000Z",
+   "summary": "tagesschau 20:00 Uhr 00:00 Guten Abend! 0:23 Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags von 2024 02:56 US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik 07:36 Erneut gegenseitige Angriffe zwischen Russland und der Ukraine 08:05…",
+   "thumb": "https://i3.ytimg.com/vi/B2FLFNZD3PQ/hqdefault.jpg",
+   "id": "d5a8e513ddf1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 929,
+   "duration": "15:29"
+  },
+  {
    "title": "WATCH FOX HOST’S FACE as Liberal Host BRINGS IT UP!",
    "url": "https://www.youtube.com/watch?v=J-0yQxxFLU4",
    "source": "Luke Beasley",
@@ -730,7 +850,7 @@
    "duration": "5:53"
   },
   {
-   "title": "What could derail the global economy in 2027? | The Economist",
+   "title": "The biggest dangers to the world economy in 2027",
    "url": "https://www.youtube.com/watch?v=LKDKReGdDeo",
    "source": "The Economist",
    "feedId": "yt-the-economist",
@@ -946,9 +1066,9 @@
    "summary": "Lewis Goodall speaks to Dr William Booth, an expert on Cuba, to make sense of the White House's latest sabre wrattling. President Donald Trump has said Cuba will be “free” on the same afternoon a man dropped anti-government leaflets over the island's capital. This comes after…",
    "thumb": "https://i3.ytimg.com/vi/NmosNL4Pr8c/hqdefault.jpg",
    "id": "a40c3a13b284",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 474,
    "duration": "7:54"
   },
@@ -965,9 +1085,9 @@
    "summary": "Ian Hislop joins PoliticsJOE to look back on another year in British politics, the Royal Family and the wider world. From Peter Mandelson's extraordinary political comeback to the arrest of Andrew Mountbatten-Windsor, Nigel Farage's financial controversies and Donald Trump's…",
    "thumb": "https://i2.ytimg.com/vi/uHGmydacFcg/hqdefault.jpg",
    "id": "5631f8d8d065",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2632,
    "duration": "43:52"
   },
@@ -985,9 +1105,9 @@
    "summary": "Lewis Goodall speaks to Lord Bailey of Paddington about the rift that appears to be opening between No 10 and the Palace over House of Lords reform. Andy Burnham has urged \"unauthorised briefings\" against the King to stop and said the monarch's concerns over plans to reform the…",
    "thumb": "https://i2.ytimg.com/vi/QpE7xaNZQX4/hqdefault.jpg",
    "id": "5150bdc89c34",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 777,
    "duration": "12:57"
   },
@@ -1006,9 +1126,9 @@
    "summary": "In den USA setzen immer mehr Lieferdienste auf den Transport per Drohne. In einigen Städten können sich Kundinnen und Kunden ihre Online-Bestellungen bereits auf dem Luftweg nach Hause liefern lassen. Zwar steckt diese Art der Zustellung noch in den Anfängen – in manchen…",
    "thumb": "https://i4.ytimg.com/vi/kW_GqYzPKts/hqdefault.jpg",
    "id": "214339429f22",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 194,
    "duration": "3:14"
   },
@@ -1026,9 +1146,9 @@
    "summary": "Does spelling still matter in the age of autocorrect and AI? The government has been mocked after a spelling mistake in its ten-year plan, with the word “growth” misspelled in the document. But beyond the political embarrassment, how important is spelling and should schools…",
    "thumb": "https://i4.ytimg.com/vi/WRGz3r4Bl2c/hqdefault.jpg",
    "id": "1b4fec816a96",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2236,
    "duration": "37:16"
   },
@@ -1053,27 +1173,6 @@
    "duration": "11:14"
   },
   {
-   "title": "tagesthemen 23:25 Uhr, 19.12.2026",
-   "url": "https://www.youtube.com/watch?v=AvnObpBxyoI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-19T23:01:35.000Z",
-   "summary": "tagesthemen 23:25 Uhr Zehnter Jahrestag des Terroranschlag auf den Weihnachtsmarkt am Breitscheidplatz in Berlin, Festnahme eines Gefährders aus der islamistischen Szene in Berlin, Wie Sorge vor Anschlägen Weihnachtsmärkte verändert hat, Luigi Mangione für Mord an…",
-   "thumb": "https://i2.ytimg.com/vi/AvnObpBxyoI/hqdefault.jpg",
-   "id": "166269d86fef",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1246,
-   "duration": "20:46"
-  },
-  {
    "title": "Watch him give up",
    "url": "https://www.youtube.com/watch?v=uynf6RBz6zg",
    "source": "Luke Beasley",
@@ -1092,47 +1191,6 @@
    "why": "0",
    "durationSec": 497,
    "duration": "8:17"
-  },
-  {
-   "title": "It’s finally happening",
-   "url": "https://www.youtube.com/watch?v=R3u-hc1AF8A",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-19T20:30:05.000Z",
-   "summary": "Luke discusses everything surrounding the potential abolition of the Senate filibuster. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/R3u-hc1AF8A/hqdefault.jpg",
-   "id": "3cd863302832",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 481,
-   "duration": "8:01"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 19.12.2026",
-   "url": "https://www.youtube.com/watch?v=5wng0FyLCAQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-19T19:28:41.000Z",
-   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de 0:00 Guten Abend! 0:22 Gedenken an Todesopfer am zehnten Jahrestag vom Anschlag auf Weihnachtsmarkt am Breitscheidplatz in Berlin 3:22 Festnahme eines Mannes aus…",
-   "thumb": "https://i2.ytimg.com/vi/5wng0FyLCAQ/hqdefault.jpg",
-   "id": "1330f87c8a8b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 917,
-   "duration": "15:17"
   },
   {
    "title": "SPACE KING: The Psycho Warrior Who Stole Kingsmas",
@@ -1155,26 +1213,6 @@
    "duration": "7:02"
   },
   {
-   "title": "OMG: He Just HUMILIATED Natalie Harp",
-   "url": "https://www.youtube.com/watch?v=diLI7yEqNKo",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-19T18:30:28.000Z",
-   "summary": "Luke discusses the response to Natalie Harp's email to the Federal Reserve Board of Governors. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i1.ytimg.com/vi/diLI7yEqNKo/hqdefault.jpg",
-   "id": "4246a4ceed97",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 472,
-   "duration": "7:52"
-  },
-  {
    "title": "20 MOST Disappointing Games of 2026",
    "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
    "source": "GameRanx",
@@ -1194,7 +1232,7 @@
    "duration": "33:02"
   },
   {
-   "title": "Bismarck's War: How the Winners Lost Twice as Many Men: Gravelotte 1870 - Franco-Prussian War",
+   "title": "Better Rifles, Worse Generals: Battle of Gravelotte 1870 - Franco-Prussian War",
    "url": "https://www.youtube.com/watch?v=Rg8byr95qd0",
    "source": "History Marche",
    "feedId": "yt-history-marche",
@@ -1728,25 +1766,6 @@
    "duration": "7:57"
   },
   {
-   "title": "10 Video Game Things That DIED in 2026",
-   "url": "https://www.youtube.com/watch?v=9-_A3-oYIzM",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-16T17:09:12.000Z",
-   "summary": "2026 brought down lots of trends and institutions in the gaming world. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:27 Number 10 2:14 Number 9 3:22 Number 8 5:45 Number 7 6:51 Number 6 8:14 Number 5 9:17 Number 4 10:28 Number 3 11:42…",
-   "thumb": "https://i2.ytimg.com/vi/9-_A3-oYIzM/hqdefault.jpg",
-   "id": "39589832cf5c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 881,
-   "duration": "14:41"
-  },
-  {
    "title": "Anti-Looksmaxxers Discuss Their Clavicular Debate | Surrounded Follow Up",
    "url": "https://www.youtube.com/watch?v=TrY9eulO9M4",
    "source": "Jubilee",
@@ -2066,25 +2085,6 @@
    "why": "0",
    "durationSec": 1754,
    "duration": "29:14"
-  },
-  {
-   "title": "Streamer Humiliates Short Guy... Cries When He Fights Back",
-   "url": "https://www.youtube.com/watch?v=oB50VuGGtLo",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-12T20:09:42.000Z",
-   "summary": "He are now reaching the level of prankless harm instead of harmless pranks and this girl being a girl is what saved her from (well deserved) consequences. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
-   "thumb": "https://i4.ytimg.com/vi/oB50VuGGtLo/hqdefault.jpg",
-   "id": "74729b249a6c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 543,
-   "duration": "9:03"
   },
   {
    "title": "Putin's war in Ukraine is wrecking Russia | The Economist",
@@ -2646,5 +2646,5 @@
    "duration": "16:12"
   }
  ],
- "contentHash": "6caf09975a99"
+ "contentHash": "5379de0557ab"
 }
