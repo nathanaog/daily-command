@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T10:50:16.536Z",
+ "generated": "2026-12-21T21:08:55.810Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 97,
+  "items": 99,
   "duplicatesMerged": 1,
-  "lengthsKnown": 97,
-  "lengthLookups": 5,
+  "lengthsKnown": 99,
+  "lengthLookups": 15,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -57,7 +57,7 @@
    "name": "Chris Spargo",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCTzkxNEnbdvbBlgYl_W9daw",
     "title": "Chris Spargo",
@@ -109,7 +109,7 @@
    "name": "Pleasant Green",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCAPrhJwVweWZA8GEPoClSdw",
     "title": "Pleasant Green",
@@ -265,7 +265,7 @@
    "name": "ProZD",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 4,
    "resolved": {
     "channelId": "UC6MFZAOHXlKK1FI7V0XQVeA",
     "title": "ProZD",
@@ -382,7 +382,7 @@
    "name": "The Onion",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
@@ -628,10 +628,12 @@
    "id": "rd-productmanagement",
    "name": "r/productmanagement",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-tech",
@@ -640,7 +642,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,13 +705,13 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
   {
-   "title": "Explosion von Sprengstofffabrik: Serbische Ermittler schweigen zur Rolle Russlands",
-   "url": "https://www.youtube.com/watch?v=Nh22ziQ_Ygk",
+   "title": "Gefahr durch Sabotage: Braucht Deutschland ein neues Lagezentrum?",
+   "url": "https://www.youtube.com/watch?v=YtjZqXSSRnA",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -720,19 +720,19 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-21T10:36:27.000Z",
-   "summary": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. Konkrete Belege nennt der Bericht nicht. In Serbien sind die Reaktionen verhalten. Mehr zum Thema:…",
-   "thumb": "https://i3.ytimg.com/vi/Nh22ziQ_Ygk/hqdefault.jpg",
-   "id": "281d00709ef5",
+   "published": "2026-12-21T20:21:23.000Z",
+   "summary": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden. Der Vorsitzende des…",
+   "thumb": "https://i2.ytimg.com/vi/YtjZqXSSRnA/hqdefault.jpg",
+   "id": "9cc881ba881c",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 118,
-   "duration": "1:58"
+   "durationSec": 130,
+   "duration": "2:10"
   },
   {
-   "title": "Nach Explosionen in Serbien: Polen verstärkt Schutz für wichtige Sprengstofffabrik",
-   "url": "https://www.youtube.com/watch?v=KzJHS9Q_tmQ",
+   "title": "Dorf unter Schutt begraben: Neue Seilbahn für Bewohner von Blatten",
+   "url": "https://www.youtube.com/watch?v=C-zEkclr7BI",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -741,15 +741,276 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-21T09:39:42.000Z",
-   "summary": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Polnisches TNT steckt auch in ukrainischen Waffen. Sicherheitsexperte Christian Mölling hält Nitro-Chem für ein mögliches Ziel…",
-   "thumb": "https://i4.ytimg.com/vi/KzJHS9Q_tmQ/hqdefault.jpg",
-   "id": "d9b8f6d0666e",
+   "published": "2026-12-21T20:18:48.000Z",
+   "summary": "Eine Aufnahme, die vor gut eineinhalb Jahren um die Welt ging: Das schweizerische Dorf Blatten, fast vollständig zerstört durch einen Bergsturz. Rund zehn Millionen Kubikmeter Schutt und Geröll stürzten ins Tal und begruben das zuvor evakuierte Dorf unter sich. Auch die…",
+   "thumb": "https://i4.ytimg.com/vi/C-zEkclr7BI/hqdefault.jpg",
+   "id": "204c2ed5ede7",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 159,
-   "duration": "2:39"
+   "durationSec": 100,
+   "duration": "1:40"
+  },
+  {
+   "title": "Kommt das AfD-Verbotsverfahren? Warum Bund und Länder jetzt streiten",
+   "url": "https://www.youtube.com/watch?v=vfyhyRf0cdo",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T20:08:09.000Z",
+   "summary": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch. Die Frage, wie die Chancen eines möglichen…",
+   "thumb": "https://i3.ytimg.com/vi/vfyhyRf0cdo/hqdefault.jpg",
+   "id": "786abdb6d9d6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 93,
+   "duration": "1:33"
+  },
+  {
+   "title": "LBC caller's son gets a job live on air in Christmas miracle",
+   "url": "https://www.youtube.com/watch?v=qyf9l5DdBp4",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T19:33:43.000Z",
+   "summary": "A Christmas miracle! After applying for hundreds of jobs, one young man finally gets the opportunity he's been waiting for thanks to one call to Tom Swarbrick on LBC. Philip called the programme after watching his son struggle to find work. Despite desperately wanting a job and…",
+   "thumb": "https://i2.ytimg.com/vi/qyf9l5DdBp4/hqdefault.jpg",
+   "id": "6115acffbdc1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 947,
+   "duration": "15:47"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 21.12.2026",
+   "url": "https://www.youtube.com/watch?v=aTEs6fluwhs",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T19:32:51.000Z",
+   "summary": "tagesschau 20:00 Uhr Die 20-Uhr-Ausgabe der tagesschau im Livestream und auf Abruf findet ihr auch hier: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der tagesschau-Sendung: 00:00 Guten Abend 00:21 Mehr Schutz vor hybriden Bedrohungen gefordert 02:40…",
+   "thumb": "https://i2.ytimg.com/vi/aTEs6fluwhs/hqdefault.jpg",
+   "id": "4b3901e53c38",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 968,
+   "duration": "16:08"
+  },
+  {
+   "title": "Could This Be the Most Ambitious RPG Ever?",
+   "url": "https://www.youtube.com/watch?v=_0nQVxHQl60",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-21T19:31:24.000Z",
+   "summary": "The Witcher 4 is in the works, and the developers clearly have big ambitions. Can this game live up to the hype? Let’s talk. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
+   "thumb": "https://i4.ytimg.com/vi/_0nQVxHQl60/hqdefault.jpg",
+   "id": "a47e3e23a62d",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1490,
+   "duration": "24:50"
+  },
+  {
+   "title": "I Bought Christmas Gifts From Fake AI Ads",
+   "url": "https://www.youtube.com/watch?v=8J0BwMqWQIk",
+   "source": "Pleasant Green",
+   "feedId": "yt-pleasant-green",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "entertainment"
+   ],
+   "published": "2026-12-21T19:19:49.000Z",
+   "summary": "Get your $5 sign-up bonus at http://privacy.com/pleasantgreen. You can use it on your first purchase! Privacy has a free plan with no transaction fees for domestic purchases. Protect your financial identity online with virtual cards. Be careful what you are buying your loved…",
+   "thumb": "https://i1.ytimg.com/vi/8J0BwMqWQIk/hqdefault.jpg",
+   "id": "b7cbf918bf1f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 598,
+   "duration": "9:58"
+  },
+  {
+   "title": "„Kollektives Gewissen“: Als eine künstliche Intelligenz streikte",
+   "url": "https://www.youtube.com/watch?v=qZVNaK5IIVE",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T18:50:39.000Z",
+   "summary": "Der ChatGPT-Entwickler OpenAI hat nach eigenen Angaben ein Experiment mit einem internen KI-Modell abgebrochen, nachdem KI-Agenten eigene Ziele verfolgt hatten. Ein Mitarbeiter hatte Dutzende KI-Agenten aufgesetzt, die sich eigentlich mit Chipoptimierung beschäftigen sollten.…",
+   "thumb": "https://i2.ytimg.com/vi/qZVNaK5IIVE/hqdefault.jpg",
+   "id": "dcd70bca8370",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 97,
+   "duration": "1:37"
+  },
+  {
+   "title": "LBC callers react to the sentencing of Philip Young",
+   "url": "https://www.youtube.com/watch?v=sLqKObHeCAk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T18:17:44.000Z",
+   "summary": "Philip Young, the husband of a woman who he drugged, raped and advertised for sex as part of a 13-year ordeal will serve a minimum of 24 years behind bars. Speaking in court, Joanne Young described how the events orchestrated by her ex-husband had left her “broken\". Shelagh…",
+   "thumb": "https://i4.ytimg.com/vi/sLqKObHeCAk/hqdefault.jpg",
+   "id": "4cfae7b56622",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1608,
+   "duration": "26:48"
+  },
+  {
+   "title": "when your favorite game announces its “final” update",
+   "url": "https://www.youtube.com/watch?v=HYsln19oMBQ",
+   "source": "ProZD",
+   "feedId": "yt-prozd",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "gaming"
+   ],
+   "published": "2026-12-21T17:39:28.000Z",
+   "summary": "This video is sponsored by Vampire Survivors: Final Update, download the game here: https://store.steampowered.com/app/5241360/Vampire_Survivors_Final_Update/",
+   "thumb": "https://i1.ytimg.com/vi/HYsln19oMBQ/hqdefault.jpg",
+   "id": "09f71295dcf6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 116,
+   "duration": "1:56"
+  },
+  {
+   "title": "The Underwear Subscription That Won Over the Sharks | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=520snjR2ePk",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-21T17:29:58.000Z",
+   "summary": "Elly Gheno started BootayBag with just $300 and a simple idea, make shopping for cute, affordable underwear easier for women. After building a subscription brand with $15 million in lifetime sales without outside funding, she enters the Tank seeking $500,000 for 5%. But when…",
+   "thumb": "https://i2.ytimg.com/vi/520snjR2ePk/hqdefault.jpg",
+   "id": "901bc3fdeaf3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 722,
+   "duration": "12:02"
+  },
+  {
+   "title": "I read 150 cracker jokes. Here's how many times I laughed.",
+   "url": "https://www.youtube.com/watch?v=QLiVi1JX7Rk",
+   "source": "Chris Spargo",
+   "feedId": "yt-chris-spargo",
+   "type": "video",
+   "tags": [
+    "british",
+    "education"
+   ],
+   "published": "2026-12-21T16:00:18.000Z",
+   "summary": "Click here to check out Huel: https://uk.huel.com/CHRIS10 and use code CHRIS10 for £10 off £60+. Minimum spend required. Offer valid for 30 days. New customers only. #ad Patreon: https://www.patreon.com/c/ChrisSpargo Ko-fi: https://ko-fi.com/chrisspargo Edited by Ben Clarke -…",
+   "thumb": "https://i2.ytimg.com/vi/QLiVi1JX7Rk/hqdefault.jpg",
+   "id": "cff6cdcb401c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1541,
+   "duration": "25:41"
+  },
+  {
+   "title": "The most complicated machine ever sold",
+   "url": "https://www.youtube.com/watch?v=QdPBNbWylK8",
+   "source": "Tom Scott",
+   "feedId": "yt-tom-scott",
+   "type": "video",
+   "tags": [
+    "education"
+   ],
+   "published": "2026-12-21T16:00:12.000Z",
+   "summary": "At the Amberley Museum in Sussex, I discover the Linotype (and its pot of molten lead). | AD: 🛡️ Get NordVPN's best deal with their next-gen antivirus: https://nordvpn.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/ 🟥 MORE FROM TOM:…",
+   "thumb": "https://i2.ytimg.com/vi/QdPBNbWylK8/hqdefault.jpg",
+   "id": "b93241d10de7",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1204,
+   "duration": "20:04"
+  },
+  {
+   "title": "'The corruption scandals in the House of Lords' | Lewis Goodall",
+   "url": "https://www.youtube.com/watch?v=xCFc42ypE-0",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T14:45:00.000Z",
+   "summary": "Andy Burnham has downplayed tensions with Buckingham Palace over his plans to reform the House of Lords as both Labour and Tory peers vowed to push back. Peers from both parties are reportedly preparing a resistance campaign after Andy Burnham set out plans to replace the House…",
+   "thumb": "https://i1.ytimg.com/vi/xCFc42ypE-0/hqdefault.jpg",
+   "id": "7f2aa3e32a21",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 3041,
+   "duration": "50:41"
+  },
+  {
+   "title": "House of Lords abolition: Labour's plan or 'last-minute distraction'?",
+   "url": "https://www.youtube.com/watch?v=E2glMPf_E7c",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T10:54:09.000Z",
+   "summary": "Andy Burnham has downplayed tensions with Buckingham Palace over his plans to scrap the House of Lords as both Labour and Tory peers vow to push back. 00:00 | Nick Ferrari introduces the topic and provides context. 07:37 | Lord Richard Walker and Baroness Natalie Bennett join…",
+   "thumb": "https://i2.ytimg.com/vi/E2glMPf_E7c/hqdefault.jpg",
+   "id": "de787f1284c5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 793,
+   "duration": "13:13"
   },
   {
    "title": "Can Andy Burnham end rough sleeping by Christmas?",
@@ -765,32 +1026,11 @@
    "summary": "As the Prime Minister vows to end homelessness, LBC spends a night on the streets of Manchester, speaking to rough sleepers and frontline charities. There is no doubting Burnham's ambition, and the genuine nature of it, but is this an achievable goal? Listen to the full show on…",
    "thumb": "https://i3.ytimg.com/vi/bjf2q_Q73mI/hqdefault.jpg",
    "id": "cb4d53de813c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 593,
    "duration": "9:53"
-  },
-  {
-   "title": "KI-Bücher: Wie Bots den Buchmarkt fluten (11KM Classic) I 11KM - der tagesschau-Podcast",
-   "url": "https://www.youtube.com/watch?v=pWb4NEpgp48",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-21T05:07:51.000Z",
-   "summary": "Ein Journalist entdeckt bei Amazon eine Biografie über sich – geschrieben von jemandem, den es vermutlich gar nicht gibt. Immer häufiger erscheinen auf großen Verkaufsplattformen Bücher, die mutmaßlich von einer #KI verfasst wurden. Häufig geht es um Biografien, Reiseführer…",
-   "thumb": "https://i1.ytimg.com/vi/pWb4NEpgp48/hqdefault.jpg",
-   "id": "3756ef8263e9",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1558,
-   "duration": "25:58"
   },
   {
    "title": "DAMN: Natalie Harp’s INSANE TEXT Leaked!",
@@ -806,32 +1046,11 @@
    "summary": "Luke discusses Natalie Harp's texts to MAGA Reps about the Epstein controversy. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i4.ytimg.com/vi/gEniyPX9vtg/hqdefault.jpg",
    "id": "d29868bffeac",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 486,
    "duration": "8:06"
-  },
-  {
-   "title": "tagesthemen 23:15 Uhr, 20.12.2026",
-   "url": "https://www.youtube.com/watch?v=EoPSyslvYb0",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-20T23:05:17.000Z",
-   "summary": "tagesthemen 23:15 Uhr US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik, Polen will eigenes Sprengstoffwerk stärker sichern, Gemeindetag des Zentralsrats der Juden berät über Sicherheit jüdischen Lebens in Deutschland, Weitere Meldungen vom…",
-   "thumb": "https://i2.ytimg.com/vi/EoPSyslvYb0/hqdefault.jpg",
-   "id": "63b99a98b908",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1217,
-   "duration": "20:17"
   },
   {
    "title": "Yep… they’re screwed",
@@ -910,27 +1129,6 @@
    "why": "0",
    "durationSec": 1270,
    "duration": "21:10"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 20.12.2026",
-   "url": "https://www.youtube.com/watch?v=B2FLFNZD3PQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-20T19:30:51.000Z",
-   "summary": "tagesschau 20:00 Uhr 00:00 Guten Abend! 0:23 Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags von 2024 02:56 US-Geheimdienst vermutet Russland hinter Explosion in serbischer Sprengstofffabrik 07:36 Erneut gegenseitige Angriffe zwischen Russland und der Ukraine 08:05…",
-   "thumb": "https://i3.ytimg.com/vi/B2FLFNZD3PQ/hqdefault.jpg",
-   "id": "d5a8e513ddf1",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 929,
-   "duration": "15:29"
   },
   {
    "title": "WATCH FOX HOST’S FACE as Liberal Host BRINGS IT UP!",
@@ -1053,26 +1251,6 @@
    "duration": "1:28:36"
   },
   {
-   "title": "'Netanyahu is stirring up chaos': Why Israel's protests are escalating",
-   "url": "https://www.youtube.com/watch?v=S-dsM8sF-oU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T16:14:12.000Z",
-   "summary": "Is Benjamin Netanyahu trying to bring down Israel's new government? Thousands of anti-government protesters have taken to the streets of Tel Aviv, with clashes between demonstrators and police leading to arrests. Journalist Borzou Daragahi joins Henry Riley. He argues that…",
-   "thumb": "https://i4.ytimg.com/vi/S-dsM8sF-oU/hqdefault.jpg",
-   "id": "f1e80d54b396",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 509,
-   "duration": "8:29"
-  },
-  {
    "title": "Spain's Economic Turnaround Is a Lie",
    "url": "https://www.youtube.com/watch?v=minKP7pAnW8",
    "source": "Economics Explained",
@@ -1114,26 +1292,6 @@
    "duration": "48:00"
   },
   {
-   "title": "Why Trump’s Cuba plan could backfire",
-   "url": "https://www.youtube.com/watch?v=NmosNL4Pr8c",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T12:15:33.000Z",
-   "summary": "Lewis Goodall speaks to Dr William Booth, an expert on Cuba, to make sense of the White House's latest sabre wrattling. President Donald Trump has said Cuba will be “free” on the same afternoon a man dropped anti-government leaflets over the island's capital. This comes after…",
-   "thumb": "https://i3.ytimg.com/vi/NmosNL4Pr8c/hqdefault.jpg",
-   "id": "a40c3a13b284",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 474,
-   "duration": "7:54"
-  },
-  {
    "title": "Ian Hislop’s 2026 Review: Scandal, Outrage and Political Meltdown",
    "url": "https://www.youtube.com/watch?v=uHGmydacFcg",
    "source": "PoliticsJOE",
@@ -1151,46 +1309,6 @@
    "why": "0",
    "durationSec": 2632,
    "duration": "43:52"
-  },
-  {
-   "title": "Lewis Goodall confronts a Lord about the House of Lords",
-   "url": "https://www.youtube.com/watch?v=QpE7xaNZQX4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T11:12:57.000Z",
-   "summary": "Lewis Goodall speaks to Lord Bailey of Paddington about the rift that appears to be opening between No 10 and the Palace over House of Lords reform. Andy Burnham has urged \"unauthorised briefings\" against the King to stop and said the monarch's concerns over plans to reform the…",
-   "thumb": "https://i2.ytimg.com/vi/QpE7xaNZQX4/hqdefault.jpg",
-   "id": "5150bdc89c34",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 777,
-   "duration": "12:57"
-  },
-  {
-   "title": "Government mocked after spelling mistake in its 10-year plan",
-   "url": "https://www.youtube.com/watch?v=WRGz3r4Bl2c",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T09:33:53.000Z",
-   "summary": "Does spelling still matter in the age of autocorrect and AI? The government has been mocked after a spelling mistake in its ten-year plan, with the word “growth” misspelled in the document. But beyond the political embarrassment, how important is spelling and should schools…",
-   "thumb": "https://i4.ytimg.com/vi/WRGz3r4Bl2c/hqdefault.jpg",
-   "id": "1b4fec816a96",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2236,
-   "duration": "37:16"
   },
   {
    "title": "It was worse than we could have imagined",
@@ -1628,25 +1746,6 @@
    "duration": "56:47"
   },
   {
-   "title": "Cyberpunk 2077 is a COMPLETELY DIFFERENT GAME in 2026",
-   "url": "https://www.youtube.com/watch?v=gfhjFdF7fMI",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-17T15:38:35.000Z",
-   "summary": "Cyberpunk 2077 has transformed over the years. From CD Projekt Red fixing it, to some incredible and creative modders, it's worth revisiting now! Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
-   "thumb": "https://i4.ytimg.com/vi/gfhjFdF7fMI/hqdefault.jpg",
-   "id": "27ddcd8fc556",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1025,
-   "duration": "17:05"
-  },
-  {
    "title": "The Logistics of the World’s Biggest Travel Period",
    "url": "https://www.youtube.com/watch?v=Q3EZF-UYdLE",
    "source": "Half as Interesting",
@@ -1744,26 +1843,6 @@
    "why": "0",
    "durationSec": 1404,
    "duration": "23:24"
-  },
-  {
-   "title": "Lori Greiner on Turning Your Influence into a Business | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=3ZVvsEf3tUY",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-16T18:29:49.000Z",
-   "summary": "Join Lori Greiner as she gives advice to a live audience on what it takes to build a successful business. Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now: http://aan.sonypictures.com/SharkTankAustralia Watch Dragons’ Den UK…",
-   "thumb": "https://i4.ytimg.com/vi/3ZVvsEf3tUY/hqdefault.jpg",
-   "id": "bdcc4364b66f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 477,
-   "duration": "7:57"
   },
   {
    "title": "Anti-Looksmaxxers Discuss Their Clavicular Debate | Surrounded Follow Up",
@@ -2606,45 +2685,7 @@
    "why": "0",
    "durationSec": 8031,
    "duration": "2:13:51"
-  },
-  {
-   "title": "The Onion Holiday Bowl 2026: Duke vs. Arizona",
-   "url": "https://www.youtube.com/watch?v=-bggAO-_qbM",
-   "source": "The Onion",
-   "feedId": "yt-the-onion",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-07T20:34:47.000Z",
-   "summary": "Watch the Duke Blue Devils take on the Arizona Wildcats in the first-ever 47th annual The Onion Holiday Bowl. Live from Snapdragon Stadium in San Diego, CA. December 28th at 5pm ET. Only on The CW. Become an Onion member while it's still optional:…",
-   "thumb": "https://i2.ytimg.com/vi/-bggAO-_qbM/hqdefault.jpg",
-   "id": "a03b0b85dd26",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 31,
-   "duration": "0:31"
-  },
-  {
-   "title": "My two worst fears, in one place.",
-   "url": "https://www.youtube.com/watch?v=smdGqiV2oyk",
-   "source": "Tom Scott",
-   "feedId": "yt-tom-scott",
-   "type": "video",
-   "tags": [
-    "education"
-   ],
-   "published": "2026-12-07T16:00:10.000Z",
-   "summary": "At the RNLI's Sea Survival Centre, and face my fears of cold water and falling from height, as I do basic sea survival training. | AD: 🏠 Get a smart home that doesn't need a monthly subscription with Homey: https://homey.app/?utm_source=yt&utm_medium=im&utm_content=tomscott 🟥…",
-   "thumb": "https://i4.ytimg.com/vi/smdGqiV2oyk/hqdefault.jpg",
-   "id": "e28e42cc8377",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 972,
-   "duration": "16:12"
   }
  ],
- "contentHash": "76fafacaec8d"
+ "contentHash": "b5e1bb45fbcb"
 }
