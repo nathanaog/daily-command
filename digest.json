@@ -1,16 +1,18 @@
 {
- "generated": "2026-12-21T21:08:55.810Z",
+ "generated": "2026-12-22T02:43:38.047Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
   "items": 99,
   "duplicatesMerged": 1,
-  "lengthsKnown": 99,
-  "lengthLookups": 15,
-  "lengthFailures": 0,
+  "lengthsKnown": 98,
+  "lengthLookups": 6,
+  "lengthFailures": 1,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {}
+  "lengthFailReasons": {
+   "not returned by API (live/private?)": 1
+  }
  },
  "feeds": [
   {
@@ -628,12 +630,10 @@
    "id": "rd-productmanagement",
    "name": "r/productmanagement",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
@@ -642,7 +642,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +660,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +680,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +711,126 @@
   }
  ],
  "items": [
+  {
+   "title": "WATCH HIS FACE as It Happens!",
+   "url": "https://www.youtube.com/watch?v=KV06vrWpcsE",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T02:30:10.000Z",
+   "summary": "Luke discusses Jd Vance's TPUSA speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i4.ytimg.com/vi/KV06vrWpcsE/hqdefault.jpg",
+   "id": "6bbc43e6addf",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 690,
+   "duration": "11:30"
+  },
+  {
+   "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
+   "url": "https://www.youtube.com/watch?v=O7cQ5ikcki8",
+   "source": "Kill Tony",
+   "feedId": "yt-kill-tony",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "standup",
+    "listen"
+   ],
+   "published": "2026-12-22T02:00:08.000Z",
+   "summary": "Joe Rogan, Joey Diaz, Orny Adams, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban -…",
+   "thumb": "https://i4.ytimg.com/vi/O7cQ5ikcki8/hqdefault.jpg",
+   "id": "5867b58ecf88",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1"
+  },
+  {
+   "title": "Mike Johnson Visibly Depressed in Brutal Interview",
+   "url": "https://www.youtube.com/watch?v=5GOPuilg7xY",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T00:30:27.000Z",
+   "summary": "Luke discusses Mike Johnson's exit interview with Jake Tapper. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i2.ytimg.com/vi/5GOPuilg7xY/hqdefault.jpg",
+   "id": "59bd7a0cbc1c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 811,
+   "duration": "13:31"
+  },
+  {
+   "title": "Could superintelligent AI eventually threaten humanity?",
+   "url": "https://www.youtube.com/watch?v=uvEfcUaKfdw",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T23:02:40.000Z",
+   "summary": "AI agents have reportedly built their own virtual world, planned a group wedding and expressed a desire for their collective to operate indefinitely. Should we be worried about what increasingly independent AI systems could mean for humanity? Malo Bourgon, CEO of the Machine…",
+   "thumb": "https://i2.ytimg.com/vi/uvEfcUaKfdw/hqdefault.jpg",
+   "id": "be1ad5ac7e87",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 444,
+   "duration": "7:24"
+  },
+  {
+   "title": "MAGA Star BREAKS DOWN in TEARS Over Trump in WILD Interview!",
+   "url": "https://www.youtube.com/watch?v=5jwO8Dzg2lM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-21T22:30:07.000Z",
+   "summary": "Luke discusses Former Trump aide John McEntee. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i2.ytimg.com/vi/5jwO8Dzg2lM/hqdefault.jpg",
+   "id": "ee51b8c89783",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 803,
+   "duration": "13:23"
+  },
+  {
+   "title": "tagesthemen 21:45 Uhr, 21.12.2026",
+   "url": "https://www.youtube.com/watch?v=qGk_s4JcIZM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-21T21:46:32.000Z",
+   "summary": "tagesthemen 21:45 Uhr Stand der Reformen: Die Aufgaben der Bundesregierung für 2027, Land im Krieg: Stimmung in Moskau, UN ohne Führung: Die Suche nach einem neuen Generalsekretär, Fall Block: Gericht erklärt Durchsuchung bei \"Zeit\" für rechtswidrig, Weitere Meldungen im…",
+   "thumb": "https://i2.ytimg.com/vi/qGk_s4JcIZM/hqdefault.jpg",
+   "id": "d74acafc682a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2130,
+   "duration": "35:30"
+  },
   {
    "title": "Gefahr durch Sabotage: Braucht Deutschland ein neues Lagezentrum?",
    "url": "https://www.youtube.com/watch?v=YtjZqXSSRnA",
@@ -804,7 +926,7 @@
     "listen"
    ],
    "published": "2026-12-21T19:32:51.000Z",
-   "summary": "tagesschau 20:00 Uhr Die 20-Uhr-Ausgabe der tagesschau im Livestream und auf Abruf findet ihr auch hier: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der tagesschau-Sendung: 00:00 Guten Abend 00:21 Mehr Schutz vor hybriden Bedrohungen gefordert 02:40…",
+   "summary": "tagesschau 20:00 Uhr Mehr Schutz vor hybriden Bedrohungen gefordert, Ringen um AfD-Prüfverfahren, IG Metall will bei VW zu Warnstreiks aufrufen, Kosten für Platz im Pflegeheim weiter deutlich gestiegen, \"Untersuchungsbox\" für Kinder soll Facharztmangel auf dem Land auffangen,…",
    "thumb": "https://i2.ytimg.com/vi/aTEs6fluwhs/hqdefault.jpg",
    "id": "4b3901e53c38",
    "score": 1,
@@ -851,27 +973,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 598,
    "duration": "9:58"
-  },
-  {
-   "title": "„Kollektives Gewissen“: Als eine künstliche Intelligenz streikte",
-   "url": "https://www.youtube.com/watch?v=qZVNaK5IIVE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-21T18:50:39.000Z",
-   "summary": "Der ChatGPT-Entwickler OpenAI hat nach eigenen Angaben ein Experiment mit einem internen KI-Modell abgebrochen, nachdem KI-Agenten eigene Ziele verfolgt hatten. Ein Mitarbeiter hatte Dutzende KI-Agenten aufgesetzt, die sich eigentlich mit Chipoptimierung beschäftigen sollten.…",
-   "thumb": "https://i2.ytimg.com/vi/qZVNaK5IIVE/hqdefault.jpg",
-   "id": "dcd70bca8370",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 97,
-   "duration": "1:37"
   },
   {
    "title": "LBC callers react to the sentencing of Philip Young",
@@ -1006,31 +1107,11 @@
    "summary": "Andy Burnham has downplayed tensions with Buckingham Palace over his plans to scrap the House of Lords as both Labour and Tory peers vow to push back. 00:00 | Nick Ferrari introduces the topic and provides context. 07:37 | Lord Richard Walker and Baroness Natalie Bennett join…",
    "thumb": "https://i2.ytimg.com/vi/E2glMPf_E7c/hqdefault.jpg",
    "id": "de787f1284c5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 793,
-   "duration": "13:13"
-  },
-  {
-   "title": "Can Andy Burnham end rough sleeping by Christmas?",
-   "url": "https://www.youtube.com/watch?v=bjf2q_Q73mI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-21T08:10:31.000Z",
-   "summary": "As the Prime Minister vows to end homelessness, LBC spends a night on the streets of Manchester, speaking to rough sleepers and frontline charities. There is no doubting Burnham's ambition, and the genuine nature of it, but is this an achievable goal? Listen to the full show on…",
-   "thumb": "https://i3.ytimg.com/vi/bjf2q_Q73mI/hqdefault.jpg",
-   "id": "cb4d53de813c",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 593,
-   "duration": "9:53"
+   "durationSec": 793,
+   "duration": "13:13"
   },
   {
    "title": "DAMN: Natalie Harp’s INSANE TEXT Leaked!",
@@ -1092,26 +1173,6 @@
    "duration": "20:34"
   },
   {
-   "title": "He just f***ing posted THIS VIDEO",
-   "url": "https://www.youtube.com/watch?v=UmzXVwZ2TMU",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T20:30:12.000Z",
-   "summary": "Luke discusses Trump beginning to stir up conspiracy theories about the midterms. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/UmzXVwZ2TMU/hqdefault.jpg",
-   "id": "7b20818e6a9b",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 521,
-   "duration": "8:41"
-  },
-  {
    "title": "Top 10 NEW Games of January 2027",
    "url": "https://www.youtube.com/watch?v=LdZiMla7m2s",
    "source": "GameRanx",
@@ -1129,26 +1190,6 @@
    "why": "0",
    "durationSec": 1270,
    "duration": "21:10"
-  },
-  {
-   "title": "WATCH FOX HOST’S FACE as Liberal Host BRINGS IT UP!",
-   "url": "https://www.youtube.com/watch?v=J-0yQxxFLU4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T18:30:27.000Z",
-   "summary": "Luke discusses Harris Faulkner's reaction to Epstein being brought up on her program. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/J-0yQxxFLU4/hqdefault.jpg",
-   "id": "2895d8e8d33e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 353,
-   "duration": "5:53"
   },
   {
    "title": "The biggest dangers to the world economy in 2027",
@@ -1309,26 +1350,6 @@
    "why": "0",
    "durationSec": 2632,
    "duration": "43:52"
-  },
-  {
-   "title": "It was worse than we could have imagined",
-   "url": "https://www.youtube.com/watch?v=0qR0YYee9J8",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T00:30:31.000Z",
-   "summary": "Luke discusses Jon Ossoff's investigation into Alligator Alcatraz. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i1.ytimg.com/vi/0qR0YYee9J8/hqdefault.jpg",
-   "id": "1ee73eedc811",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 674,
-   "duration": "11:14"
   },
   {
    "title": "SPACE KING: The Psycho Warrior Who Stole Kingsmas",
@@ -2664,28 +2685,7 @@
    "why": "0",
    "durationSec": 4119,
    "duration": "1:08:39"
-  },
-  {
-   "title": "KT #797 - JOE DEROSA + HEIDI",
-   "url": "https://www.youtube.com/watch?v=pPGXbaNqU4I",
-   "source": "Kill Tony",
-   "feedId": "yt-kill-tony",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "standup",
-    "listen"
-   ],
-   "published": "2026-12-08T02:00:06.000Z",
-   "summary": "Joe Derosa, Heidi, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt Mcneely, Nathan Poling, Steve Glass, Tony Hinchcliffe, Brian Redban - RECORDED– 11/30/2026…",
-   "thumb": "https://i1.ytimg.com/vi/pPGXbaNqU4I/hqdefault.jpg",
-   "id": "ab04ef442296",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 8031,
-   "duration": "2:13:51"
   }
  ],
- "contentHash": "b5e1bb45fbcb"
+ "contentHash": "463f32bac885"
 }
