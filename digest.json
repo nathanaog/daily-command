@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-22T02:43:38.047Z",
+ "generated": "2026-12-22T10:26:58.344Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 99,
+  "items": 100,
   "duplicatesMerged": 1,
-  "lengthsKnown": 98,
+  "lengthsKnown": 100,
   "lengthLookups": 6,
-  "lengthFailures": 1,
+  "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
-  "lengthFailReasons": {
-   "not returned by API (live/private?)": 1
-  }
+  "lengthFailReasons": {}
  },
  "feeds": [
   {
@@ -215,7 +213,7 @@
    "name": "TLDR News",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
@@ -660,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -680,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -689,7 +685,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
@@ -698,19 +694,124 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
    "name": "r/unitedkingdom",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   }
  ],
  "items": [
+  {
+   "title": "Hohen Neuendorf: Wenn der Bahnübergang fast durchgehend geschlossen ist | tagesthemen mittendrin",
+   "url": "https://www.youtube.com/watch?v=UJJkWFE7GJk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T10:06:58.000Z",
+   "summary": "In der Stadt Hohen Neuendorf, und dort im Ortsteil Borgsdorf, ist der Bahnübergang fast immer zu - zum Frust der Menschen, die \"hinter\" der Schranke leben. Mehr tagesthemen mittendrin Reportagen hier: https://www.tagesschau.de/inland/mittendrin Alle aktuellen Informationen,…",
+   "thumb": "https://i2.ytimg.com/vi/UJJkWFE7GJk/hqdefault.jpg",
+   "id": "412b27536bb8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 239,
+   "duration": "3:59"
+  },
+  {
+   "title": "Burnham’s Plan for a ‘UK Senate’",
+   "url": "https://www.youtube.com/watch?v=jJLm0ET2v4s",
+   "source": "TLDR News",
+   "feedId": "yt-tldr-news",
+   "type": "video",
+   "tags": [
+    "news",
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T10:00:14.000Z",
+   "summary": "Order Too Long: Winter 2026: https://toolong.news/TL010 Watch TLDR’s Race Across Europe: https://youtube.com/playlist?list=PLYVUSCs1YuSwKnGMqX30wsz-mNy2oJIkv&si=QqUMOXoROiu4Imsy Andy Burnham's 10-year plan included the announcement that the House of Lords would be replaced by a…",
+   "thumb": "https://i3.ytimg.com/vi/jJLm0ET2v4s/hqdefault.jpg",
+   "id": "db7b8b5d77db",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 481,
+   "duration": "8:01"
+  },
+  {
+   "title": "Streit in der Regierung: Wichtige Reformen aufgeschoben",
+   "url": "https://www.youtube.com/watch?v=JrZu5rsIiY0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T08:42:44.000Z",
+   "summary": "In diesem Jahr hatte die Bundesregierung viel vor. Doch viele Themen wie die Rentenreform, Steuerentlastungen und weitere Teile der Pflegereform sind auf das kommende Jahr verschoben worden. Ein Überblick über die Pläne der Bundesregierung in 2027 und deren Umsetzung. Mehr zum…",
+   "thumb": "https://i3.ytimg.com/vi/JrZu5rsIiY0/hqdefault.jpg",
+   "id": "4d9e5ef31ae4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 212,
+   "duration": "3:32"
+  },
+  {
+   "title": "Londoners are getting 'desperate' against parcel thieves",
+   "url": "https://www.youtube.com/watch?v=wfc35fObD5g",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T08:15:25.000Z",
+   "summary": "Henry Riley steps inside the world of private security to see how Londoners are trying to stop the scourge of 'porch pirates'. In 2026, nearly £700mn worth of parcels were stolen in the UK, but only 22% of victims reported the crime. Does this show a lack of trust in the…",
+   "thumb": "https://i4.ytimg.com/vi/wfc35fObD5g/hqdefault.jpg",
+   "id": "9c263bfa30ab",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 610,
+   "duration": "10:10"
+  },
+  {
+   "title": "She’s f***ing panicking",
+   "url": "https://www.youtube.com/watch?v=LHD8D95VuLY",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T04:30:03.000Z",
+   "summary": "Luke discusses Melania's response to Thomas Massie's take on the Epstein Files. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/LHD8D95VuLY/hqdefault.jpg",
+   "id": "672f0f77ef04",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 722,
+   "duration": "12:02"
+  },
   {
    "title": "WATCH HIS FACE as It Happens!",
    "url": "https://www.youtube.com/watch?v=KV06vrWpcsE",
@@ -748,7 +849,9 @@
    "id": "5867b58ecf88",
    "score": 1,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1"
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 7910,
+   "duration": "2:11:50"
   },
   {
    "title": "Mike Johnson Visibly Depressed in Brutal Interview",
@@ -825,9 +928,9 @@
    "summary": "tagesthemen 21:45 Uhr Stand der Reformen: Die Aufgaben der Bundesregierung für 2027, Land im Krieg: Stimmung in Moskau, UN ohne Führung: Die Suche nach einem neuen Generalsekretär, Fall Block: Gericht erklärt Durchsuchung bei \"Zeit\" für rechtswidrig, Weitere Meldungen im…",
    "thumb": "https://i2.ytimg.com/vi/qGk_s4JcIZM/hqdefault.jpg",
    "id": "d74acafc682a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2130,
    "duration": "35:30"
   },
@@ -846,9 +949,9 @@
    "summary": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden. Der Vorsitzende des…",
    "thumb": "https://i2.ytimg.com/vi/YtjZqXSSRnA/hqdefault.jpg",
    "id": "9cc881ba881c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 130,
    "duration": "2:10"
   },
@@ -867,32 +970,11 @@
    "summary": "Eine Aufnahme, die vor gut eineinhalb Jahren um die Welt ging: Das schweizerische Dorf Blatten, fast vollständig zerstört durch einen Bergsturz. Rund zehn Millionen Kubikmeter Schutt und Geröll stürzten ins Tal und begruben das zuvor evakuierte Dorf unter sich. Auch die…",
    "thumb": "https://i4.ytimg.com/vi/C-zEkclr7BI/hqdefault.jpg",
    "id": "204c2ed5ede7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 100,
    "duration": "1:40"
-  },
-  {
-   "title": "Kommt das AfD-Verbotsverfahren? Warum Bund und Länder jetzt streiten",
-   "url": "https://www.youtube.com/watch?v=vfyhyRf0cdo",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-21T20:08:09.000Z",
-   "summary": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch. Die Frage, wie die Chancen eines möglichen…",
-   "thumb": "https://i3.ytimg.com/vi/vfyhyRf0cdo/hqdefault.jpg",
-   "id": "786abdb6d9d6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 93,
-   "duration": "1:33"
   },
   {
    "title": "LBC caller's son gets a job live on air in Christmas miracle",
@@ -908,32 +990,11 @@
    "summary": "A Christmas miracle! After applying for hundreds of jobs, one young man finally gets the opportunity he's been waiting for thanks to one call to Tom Swarbrick on LBC. Philip called the programme after watching his son struggle to find work. Despite desperately wanting a job and…",
    "thumb": "https://i2.ytimg.com/vi/qyf9l5DdBp4/hqdefault.jpg",
    "id": "6115acffbdc1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 947,
    "duration": "15:47"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 21.12.2026",
-   "url": "https://www.youtube.com/watch?v=aTEs6fluwhs",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-21T19:32:51.000Z",
-   "summary": "tagesschau 20:00 Uhr Mehr Schutz vor hybriden Bedrohungen gefordert, Ringen um AfD-Prüfverfahren, IG Metall will bei VW zu Warnstreiks aufrufen, Kosten für Platz im Pflegeheim weiter deutlich gestiegen, \"Untersuchungsbox\" für Kinder soll Facharztmangel auf dem Land auffangen,…",
-   "thumb": "https://i2.ytimg.com/vi/aTEs6fluwhs/hqdefault.jpg",
-   "id": "4b3901e53c38",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 968,
-   "duration": "16:08"
   },
   {
    "title": "Could This Be the Most Ambitious RPG Ever?",
@@ -948,9 +1009,9 @@
    "summary": "The Witcher 4 is in the works, and the developers clearly have big ambitions. Can this game live up to the hype? Let’s talk. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
    "thumb": "https://i4.ytimg.com/vi/_0nQVxHQl60/hqdefault.jpg",
    "id": "a47e3e23a62d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1490,
    "duration": "24:50"
   },
@@ -968,9 +1029,9 @@
    "summary": "Get your $5 sign-up bonus at http://privacy.com/pleasantgreen. You can use it on your first purchase! Privacy has a free plan with no transaction fees for domestic purchases. Protect your financial identity online with virtual cards. Be careful what you are buying your loved…",
    "thumb": "https://i1.ytimg.com/vi/8J0BwMqWQIk/hqdefault.jpg",
    "id": "b7cbf918bf1f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 598,
    "duration": "9:58"
   },
@@ -988,9 +1049,9 @@
    "summary": "Philip Young, the husband of a woman who he drugged, raped and advertised for sex as part of a 13-year ordeal will serve a minimum of 24 years behind bars. Speaking in court, Joanne Young described how the events orchestrated by her ex-husband had left her “broken\". Shelagh…",
    "thumb": "https://i4.ytimg.com/vi/sLqKObHeCAk/hqdefault.jpg",
    "id": "4cfae7b56622",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1608,
    "duration": "26:48"
   },
@@ -1008,9 +1069,9 @@
    "summary": "This video is sponsored by Vampire Survivors: Final Update, download the game here: https://store.steampowered.com/app/5241360/Vampire_Survivors_Final_Update/",
    "thumb": "https://i1.ytimg.com/vi/HYsln19oMBQ/hqdefault.jpg",
    "id": "09f71295dcf6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 116,
    "duration": "1:56"
   },
@@ -1028,9 +1089,9 @@
    "summary": "Elly Gheno started BootayBag with just $300 and a simple idea, make shopping for cute, affordable underwear easier for women. After building a subscription brand with $15 million in lifetime sales without outside funding, she enters the Tank seeking $500,000 for 5%. But when…",
    "thumb": "https://i2.ytimg.com/vi/520snjR2ePk/hqdefault.jpg",
    "id": "901bc3fdeaf3",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 722,
    "duration": "12:02"
   },
@@ -1048,9 +1109,9 @@
    "summary": "Click here to check out Huel: https://uk.huel.com/CHRIS10 and use code CHRIS10 for £10 off £60+. Minimum spend required. Offer valid for 30 days. New customers only. #ad Patreon: https://www.patreon.com/c/ChrisSpargo Ko-fi: https://ko-fi.com/chrisspargo Edited by Ben Clarke -…",
    "thumb": "https://i2.ytimg.com/vi/QLiVi1JX7Rk/hqdefault.jpg",
    "id": "cff6cdcb401c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1541,
    "duration": "25:41"
   },
@@ -1067,9 +1128,9 @@
    "summary": "At the Amberley Museum in Sussex, I discover the Linotype (and its pot of molten lead). | AD: 🛡️ Get NordVPN's best deal with their next-gen antivirus: https://nordvpn.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/ 🟥 MORE FROM TOM:…",
    "thumb": "https://i2.ytimg.com/vi/QdPBNbWylK8/hqdefault.jpg",
    "id": "b93241d10de7",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1204,
    "duration": "20:04"
   },
@@ -1087,31 +1148,11 @@
    "summary": "Andy Burnham has downplayed tensions with Buckingham Palace over his plans to reform the House of Lords as both Labour and Tory peers vowed to push back. Peers from both parties are reportedly preparing a resistance campaign after Andy Burnham set out plans to replace the House…",
    "thumb": "https://i1.ytimg.com/vi/xCFc42ypE-0/hqdefault.jpg",
    "id": "7f2aa3e32a21",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 3041,
-   "duration": "50:41"
-  },
-  {
-   "title": "House of Lords abolition: Labour's plan or 'last-minute distraction'?",
-   "url": "https://www.youtube.com/watch?v=E2glMPf_E7c",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-21T10:54:09.000Z",
-   "summary": "Andy Burnham has downplayed tensions with Buckingham Palace over his plans to scrap the House of Lords as both Labour and Tory peers vow to push back. 00:00 | Nick Ferrari introduces the topic and provides context. 07:37 | Lord Richard Walker and Baroness Natalie Bennett join…",
-   "thumb": "https://i2.ytimg.com/vi/E2glMPf_E7c/hqdefault.jpg",
-   "id": "de787f1284c5",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 793,
-   "duration": "13:13"
+   "durationSec": 3041,
+   "duration": "50:41"
   },
   {
    "title": "DAMN: Natalie Harp’s INSANE TEXT Leaked!",
@@ -1132,26 +1173,6 @@
    "why": "0",
    "durationSec": 486,
    "duration": "8:06"
-  },
-  {
-   "title": "Yep… they’re screwed",
-   "url": "https://www.youtube.com/watch?v=fQjrVbL--Ys",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-20T22:30:20.000Z",
-   "summary": "Luke discusses Karoline Leavitt's contribution to TPUSA's AMFest. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i3.ytimg.com/vi/fQjrVbL--Ys/hqdefault.jpg",
-   "id": "a9647c4a6f0c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 536,
-   "duration": "8:56"
   },
   {
    "title": "The \"I Cant Read\" Epidemic Is Getting WORSE!",
@@ -2687,5 +2708,5 @@
    "duration": "1:08:39"
   }
  ],
- "contentHash": "463f32bac885"
+ "contentHash": "19b9dbbf8480"
 }
