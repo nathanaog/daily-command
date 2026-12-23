@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-23T01:27:57.612Z",
+ "generated": "2026-12-23T10:22:53.846Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 102,
+  "items": 101,
   "duplicatesMerged": 1,
-  "lengthsKnown": 102,
-  "lengthLookups": 12,
+  "lengthsKnown": 101,
+  "lengthLookups": 5,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -213,7 +213,7 @@
    "name": "TLDR News",
    "type": "youtube",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,16 +676,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-germany",
@@ -696,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,112 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Israels neuer Premier in den USA: So war das erste Treffen von Eisenkot und Trump",
+   "url": "https://www.youtube.com/watch?v=qcvKeUOgyDM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T09:36:17.000Z",
+   "summary": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot richtete schmeichelhafte Worte an Trump: „Es ist eine Ehre, hier mit Präsident Trump zu sein, Israels bestem Freund. Danke…",
+   "thumb": "https://i2.ytimg.com/vi/qcvKeUOgyDM/hqdefault.jpg",
+   "id": "decf21193261",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 182,
+   "duration": "3:02"
+  },
+  {
+   "title": "Nick Ferrari vs Politicians: 2026 Edition",
+   "url": "https://www.youtube.com/watch?v=ZrPE4ohGioU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-23T09:30:11.000Z",
+   "summary": "How well did politicians answer Nick Ferrari's questions in 2026? 00:00 | Introduction from Nick Ferrari. 03:29 | Labour's Georgia Gould declines to say whether or not she supports the expansion of the TV licence fee 04:15 | At the height of the Iran War in March, how many…",
+   "thumb": "https://i3.ytimg.com/vi/ZrPE4ohGioU/hqdefault.jpg",
+   "id": "61964d9a282f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2793,
+   "duration": "46:33"
+  },
+  {
+   "title": "It Be Your Own People...",
+   "url": "https://www.youtube.com/watch?v=8xyubh6ghso",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-23T06:50:27.000Z",
+   "summary": "A black owned resturant \"Southern Chicago\" hired a valet service of which a group of teens stole their key box, resulting in many unhappy customers. But somehow the customers end up being the issue here. ———————————— Spotify:…",
+   "thumb": "https://i1.ytimg.com/vi/8xyubh6ghso/hqdefault.jpg",
+   "id": "30b5c0d3663c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1121,
+   "duration": "18:41"
+  },
+  {
+   "title": "Weihnachten in Gaza: So schwer ist der Alltag für Christen in Gaza-Stadt",
+   "url": "https://www.youtube.com/watch?v=HKVnPHfcOhc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T06:00:00.000Z",
+   "summary": "Trotz Verlust, Zerstörung und Vertreibung feiern Christ:innen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung – auch wenn der Krieg allgegenwärtig ist. Es ist ein ungewöhnliches Bild in einem ansonsten von…",
+   "thumb": "https://i1.ytimg.com/vi/HKVnPHfcOhc/hqdefault.jpg",
+   "id": "c6eca1a366b2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 102,
+   "duration": "1:42"
+  },
+  {
+   "title": "Kokain-Highway: Wie Drogen per Speedboot nach Europa gelangen (11KM Classic)",
+   "url": "https://www.youtube.com/watch?v=BIVM5uXMxAQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T05:12:06.000Z",
+   "summary": "Zuerst die gute Nachricht: Die Sicherheitskonzepte wirken. Über große Häfen wie Hamburg, Antwerpen oder Rotterdam gelangt offenbar weniger Kokain nach Europa. Trotzdem wird in Deutschland immer mehr Kokain konsumiert. Expertinnen und Experten sprechen von einer regelrechten…",
+   "thumb": "https://i3.ytimg.com/vi/BIVM5uXMxAQ/hqdefault.jpg",
+   "id": "ad014c2b0181",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1776,
+   "duration": "29:36"
+  },
   {
    "title": "It’s even more humiliating than you think",
    "url": "https://www.youtube.com/watch?v=LqJEyjkO58M",
@@ -784,9 +886,9 @@
    "summary": "Can Israel's new prime minister turn the page on Benjamin Netanyahu or will the country's political problems continue under a different government? Jason Pearlman, former adviser to the current Israeli President Isaac Herzog, along with former Prime Minister Naftali Bennett and…",
    "thumb": "https://i3.ytimg.com/vi/ZOTn_4hU04A/hqdefault.jpg",
    "id": "502f27ff80a8",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 641,
    "duration": "10:41"
   },
@@ -803,9 +905,9 @@
    "summary": "Bronner's Christmas Wonderland is the largest Christmas store in the world. We spent a day inside Bronner's during one of its busiest weeks, the peak of holiday retail, to see what it takes to run the supply chain behind the largest Christmas store in the world. *Read the 6…",
    "thumb": "https://i1.ytimg.com/vi/D5GBTepZjt4/hqdefault.jpg",
    "id": "2bd107f811fa",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 659,
    "duration": "10:59"
   },
@@ -823,9 +925,9 @@
    "summary": "Luke discusses Scott Jennings' take on Trump's presidential library plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i2.ytimg.com/vi/q4FljbPZfSw/hqdefault.jpg",
    "id": "9e0e570973a0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 943,
    "duration": "15:43"
   },
@@ -844,9 +946,9 @@
    "summary": "Episode III of our 2026 recap",
    "thumb": "https://i4.ytimg.com/vi/Cpkm0694oRw/hqdefault.jpg",
    "id": "87c9d645e1cd",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1367,
    "duration": "22:47"
   },
@@ -865,9 +967,9 @@
    "summary": "Zwei Männer sollen einen Brandanschlag auf ein rüstungsnahes Unternehmen im Landkreis Breisgau-Hochschwarzwald vorbereitet haben. Gegen die beiden Männer wurden Haftbefehle wegen des dringenden Tatverdachts der gemeinschaftlichen Vorbereitung einer terroristischen Straftat…",
    "thumb": "https://i2.ytimg.com/vi/i_V-yBUANI4/hqdefault.jpg",
    "id": "c5e3673bf297",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 108,
    "duration": "1:48"
   },
@@ -884,9 +986,9 @@
    "summary": "Olivia Quinn was a school teacher who let her unchecked road rage get the best of her... forever. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach…",
    "thumb": "https://i4.ytimg.com/vi/_LIQT61ONvc/hqdefault.jpg",
    "id": "d9c23703eec9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 939,
    "duration": "15:39"
   },
@@ -903,74 +1005,11 @@
    "summary": "According to AI pundits, game development is \"cooked.\" But is it really? Let's talk about the importance of creativity, tools, and more. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
    "thumb": "https://i2.ytimg.com/vi/eEyetC6-Oo4/hqdefault.jpg",
    "id": "7cdb8e30e8ec",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1477,
    "duration": "24:37"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 22.12.2026",
-   "url": "https://www.youtube.com/watch?v=A1TdwsuT9ek",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T19:30:16.000Z",
-   "summary": "tagesschau 20:00 Uhr Die 20-Uhr-Ausgabe der tagesschau im Livestream und auf Abruf findet ihr auch hier: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der tagesschau-Sendung: 00:00 Guten Abend 00:21 Anschlag auf Rüstungsfirma in Südbaden vereitelt 02:18…",
-   "thumb": "https://i2.ytimg.com/vi/A1TdwsuT9ek/hqdefault.jpg",
-   "id": "f9fa8aa9264a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 952,
-   "duration": "15:52"
-  },
-  {
-   "title": "Heizöl unbezahlbar: Wie Kunden und Händler unter den Preisen leiden",
-   "url": "https://www.youtube.com/watch?v=7PZZcCNfrSs",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T19:29:54.000Z",
-   "summary": "Deutschlands Energieverbrauch sinkt laut Expert:innen in diesem Jahr. Besonders beim Heizöl halten sich die Haushalte zurück, zugleich wächst der Anteil erneuerbarer Energien. Der Gesamtverbrauch an Energie in Deutschland wird 2026 laut einer Hochrechnung deutlich sinken. Es…",
-   "thumb": "https://i4.ytimg.com/vi/7PZZcCNfrSs/hqdefault.jpg",
-   "id": "97c93abf1715",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 274,
-   "duration": "4:34"
-  },
-  {
-   "title": "Kommen deine Pakete noch rechtzeitig vor Heiligabend an?",
-   "url": "https://www.youtube.com/watch?v=Bw55grf4nyU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T18:58:24.000Z",
-   "summary": "Das Kuscheltier fürs Patenkind, das Kochbuch für die Freundin, die Kopfhörer für den Partner – vieles von dem, was an Heiligabend schön verpackt unterm Weihnachtsbaum liegt, hat weite Wege zurückgelegt. Die bestellten Geschenke durchlaufen Paketzentren und Sortieranlagen, und…",
-   "thumb": "https://i3.ytimg.com/vi/Bw55grf4nyU/hqdefault.jpg",
-   "id": "4c47e58a450e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 107,
-   "duration": "1:47"
   },
   {
    "title": "The Ribbon | Toonout [Animated Shorts]",
@@ -985,9 +1024,9 @@
    "summary": "She's just a regular teen who definitely ISN'T headless, if that's what you're wondering. To watch more episode of Toonout and other animated series, sign up for Dropout: https://www.dropout.tv/plans Welcome to the Dropout channel! You can support us by signing up for…",
    "thumb": "https://i2.ytimg.com/vi/YrfxUbZik_A/hqdefault.jpg",
    "id": "6e6b2798f614",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 298,
    "duration": "4:58"
   },
@@ -1005,9 +1044,9 @@
    "summary": "Mit Naturstrom hast du einen Stromanbieter, der dir 100% Ökostrom aus Solar-, Wind- und Wasserkraftwerken in Deutschland liefert. Mit dem Code “Simpli” kannst du dir 30€ Wechselbonus für Neukunden sichern. Bei vielen Tarifen sogar mit Preisgarantie bis zum 31.12.2027. Einfach…",
    "thumb": "https://i3.ytimg.com/vi/FSWGjkgeUis/hqdefault.jpg",
    "id": "e7225a6befb4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3679,
    "duration": "1:01:19"
   },
@@ -1025,9 +1064,9 @@
    "summary": "Are people becoming more selfish and inconsiderate or are we simply noticing bad behaviour more than ever? From people walking into each other while staring at their phones to chaotic scenes at London’s Winter Wonderland, Simon Marks and callers explore whether basic manners…",
    "thumb": "https://i3.ytimg.com/vi/nTpw9qULyXo/hqdefault.jpg",
    "id": "2977f04119e2",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 955,
    "duration": "15:55"
   },
@@ -1046,9 +1085,9 @@
    "summary": "➡️ Protect your privacy on the network level with Cape at https://cape.co/hmw1226.Use code HOWMONEYWORKS33 at checkout for 33% off your first 6 months. ----- Type Ashton's Breakdown - https://youtu.be/eiymTzsZfoA?si=20g1RcAsFvS4sctn ----- Sign up for our FREE newsletter! -…",
    "thumb": "https://i1.ytimg.com/vi/dh_Q5ZrwD-w/hqdefault.jpg",
    "id": "c4d999b1f511",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1567,
    "duration": "26:07"
   },
@@ -1066,9 +1105,9 @@
    "summary": "Luke discusses Trump's recent Truth Social post. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i1.ytimg.com/vi/0SgugeHmT5o/hqdefault.jpg",
    "id": "c7e024992801",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 574,
    "duration": "9:34"
   },
@@ -1086,14 +1125,14 @@
    "summary": "Lewis Goodall is joined by Jerusalem-based journalist Noga Tarnopolsky to react to the ongoing anti-government protests in Israel. Dozens of demonstrators have been arrested in Tel Aviv after thousands took to the streets in protest against Israel's new government. At least 45…",
    "thumb": "https://i4.ytimg.com/vi/CBj_GFfakto/hqdefault.jpg",
    "id": "a399ebce1534",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 480,
    "duration": "8:00"
   },
   {
-   "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+   "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
    "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
    "source": "Lenny's Podcast",
    "feedId": "yt-lenny-s-podcast",
@@ -1107,31 +1146,11 @@
    "summary": "Suno is one of the fastest-growing consumer businesses of all time and one of the most under-the-radar success stories in AI. Jack Brody is its chief product officer, leading product, design, growth, and data science. Before Suno, he spent a decade at Snap, starting as a…",
    "thumb": "https://i3.ytimg.com/vi/jYb8SDka3aw/hqdefault.jpg",
    "id": "ecab57b78ac8",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 4363,
-   "duration": "1:12:43"
-  },
-  {
-   "title": "'I can't think of another political crisis like this' | Lewis Goodall",
-   "url": "https://www.youtube.com/watch?v=pSTj82o2MBo",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T12:45:03.000Z",
-   "summary": "Lewis Goodall reflects on the rise of AI in 2026 and questions whether Trump is 'asleep at the wheel' of the AI revolution. This comes in a year that saw the US President rename artificial intelligence to super intelligence and the Historic White House Accord on Super…",
-   "thumb": "https://i1.ytimg.com/vi/pSTj82o2MBo/hqdefault.jpg",
-   "id": "0ce7094445f5",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 869,
-   "duration": "14:29"
+   "durationSec": 4363,
+   "duration": "1:12:43"
   },
   {
    "title": "Burnham’s Plan for a ‘UK Senate’",
@@ -2068,25 +2087,6 @@
    "duration": "19:26"
   },
   {
-   "title": "This Cop Was So Bad... His Whole Police Department Resigned After This",
-   "url": "https://www.youtube.com/watch?v=Q1Wgl9VELcg",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-15T20:00:09.000Z",
-   "summary": "Linda Mattox of Howe, Oklahoma went through a traumatic episode with its 1-year-old police department as a simple license violation ended with her on a stretcher. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
-   "thumb": "https://i2.ytimg.com/vi/Q1Wgl9VELcg/hqdefault.jpg",
-   "id": "231c1de776da",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 950,
-   "duration": "15:50"
-  },
-  {
    "title": "A Special Message From Dropout",
    "url": "https://www.youtube.com/watch?v=FjmzFnl9im4",
    "source": "Dropout",
@@ -2729,28 +2729,7 @@
    "why": "0",
    "durationSec": 689,
    "duration": "11:29"
-  },
-  {
-   "title": "Will Spain Make a Play for Gibraltar?",
-   "url": "https://www.youtube.com/watch?v=gHDxuQqdLDo",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T10:00:21.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 Spain has recently elected a right-wing government with one of the…",
-   "thumb": "https://i4.ytimg.com/vi/gHDxuQqdLDo/hqdefault.jpg",
-   "id": "41817e8125f0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 533,
-   "duration": "8:53"
   }
  ],
- "contentHash": "8cfb109ec79b"
+ "contentHash": "369b64c62a80"
 }
