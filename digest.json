@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T19:25:54.830Z",
+ "generated": "2026-12-23T01:27:57.612Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 101,
+  "items": 102,
   "duplicatesMerged": 1,
-  "lengthsKnown": 101,
-  "lengthLookups": 14,
+  "lengthsKnown": 102,
+  "lengthLookups": 12,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -83,7 +83,7 @@
    "name": "The Good Liars",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UCUNOwz9KTDIhhTTN3_ptUDA",
     "title": "The Good Liars",
@@ -265,7 +265,7 @@
    "name": "ProZD",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UC6MFZAOHXlKK1FI7V0XQVeA",
     "title": "ProZD",
@@ -473,7 +473,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +710,248 @@
  ],
  "items": [
   {
+   "title": "It’s even more humiliating than you think",
+   "url": "https://www.youtube.com/watch?v=LqJEyjkO58M",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T22:55:10.000Z",
+   "summary": "Luke discusses Lauren Boebert's post-Congress plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
+   "thumb": "https://i1.ytimg.com/vi/LqJEyjkO58M/hqdefault.jpg",
+   "id": "05c29a870eb3",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 784,
+   "duration": "13:04"
+  },
+  {
+   "title": "tagesthemen 23:15 Uhr, 22.12.2026",
+   "url": "https://www.youtube.com/watch?v=H4jrMlIrDyM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T22:49:25.000Z",
+   "summary": "tagesthemen 23:15 Uhr Israels Ministerpräsident Eisenkot und US-Präsident Trump besprechen Lage im Nahen Osten, Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots, Umzüge werden durch teure Neuvermietungen oft zum Luxus, Weitere Meldungen im…",
+   "thumb": "https://i1.ytimg.com/vi/H4jrMlIrDyM/hqdefault.jpg",
+   "id": "621b9e339f7a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1243,
+   "duration": "20:43"
+  },
+  {
+   "title": "Burnham praises communist China’s ‘sense of direction’",
+   "url": "https://www.youtube.com/watch?v=yUNd6QToSpE",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T22:38:38.000Z",
+   "summary": "Andy Burnham has sparked backlash after praising China’s ability to plan long-term public works, with the Tories branding his remarks a \"grave concern\". Speaking on Parenting Hell with Rob Beckett and Josh Widdicombe, the Prime Minister said the communist state has a clear…",
+   "thumb": "https://i2.ytimg.com/vi/yUNd6QToSpE/hqdefault.jpg",
+   "id": "8039a7deba66",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 651,
+   "duration": "10:51"
+  },
+  {
+   "title": "New Israeli PM Gadi Eisenkot meets Donald Trump",
+   "url": "https://www.youtube.com/watch?v=ZOTn_4hU04A",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T21:36:49.000Z",
+   "summary": "Can Israel's new prime minister turn the page on Benjamin Netanyahu or will the country's political problems continue under a different government? Jason Pearlman, former adviser to the current Israeli President Isaac Herzog, along with former Prime Minister Naftali Bennett and…",
+   "thumb": "https://i3.ytimg.com/vi/ZOTn_4hU04A/hqdefault.jpg",
+   "id": "502f27ff80a8",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 641,
+   "duration": "10:41"
+  },
+  {
+   "title": "What It Takes to Run the World's Largest Christmas Store",
+   "url": "https://www.youtube.com/watch?v=D5GBTepZjt4",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
+   "type": "video",
+   "tags": [
+    "business"
+   ],
+   "published": "2026-12-22T21:24:07.000Z",
+   "summary": "Bronner's Christmas Wonderland is the largest Christmas store in the world. We spent a day inside Bronner's during one of its busiest weeks, the peak of holiday retail, to see what it takes to run the supply chain behind the largest Christmas store in the world. *Read the 6…",
+   "thumb": "https://i1.ytimg.com/vi/D5GBTepZjt4/hqdefault.jpg",
+   "id": "2bd107f811fa",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 659,
+   "duration": "10:59"
+  },
+  {
+   "title": "OMG: Scott Jennings VISIBLY RATTLED as Kaitlan Collins EXPOSES HIM!",
+   "url": "https://www.youtube.com/watch?v=q4FljbPZfSw",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-22T20:55:38.000Z",
+   "summary": "Luke discusses Scott Jennings' take on Trump's presidential library plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i2.ytimg.com/vi/q4FljbPZfSw/hqdefault.jpg",
+   "id": "9e0e570973a0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 943,
+   "duration": "15:43"
+  },
+  {
+   "title": "THE GOOD LIARS 2026",
+   "url": "https://www.youtube.com/watch?v=Cpkm0694oRw",
+   "source": "The Good Liars",
+   "feedId": "yt-the-good-liars",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "politics",
+    "debates"
+   ],
+   "published": "2026-12-22T20:00:17.000Z",
+   "summary": "Episode III of our 2026 recap",
+   "thumb": "https://i4.ytimg.com/vi/Cpkm0694oRw/hqdefault.jpg",
+   "id": "87c9d645e1cd",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1367,
+   "duration": "22:47"
+  },
+  {
+   "title": "„Eindeutig Russland zuzurechnen“: Terrorismus-Experte über vereitelten Anschlag bei Freiburg",
+   "url": "https://www.youtube.com/watch?v=i_V-yBUANI4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T19:45:37.000Z",
+   "summary": "Zwei Männer sollen einen Brandanschlag auf ein rüstungsnahes Unternehmen im Landkreis Breisgau-Hochschwarzwald vorbereitet haben. Gegen die beiden Männer wurden Haftbefehle wegen des dringenden Tatverdachts der gemeinschaftlichen Vorbereitung einer terroristischen Straftat…",
+   "thumb": "https://i2.ytimg.com/vi/i_V-yBUANI4/hqdefault.jpg",
+   "id": "c5e3673bf297",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 108,
+   "duration": "1:48"
+  },
+  {
+   "title": "Olivia Quinn Was A Violent Criminal, Not A Victim.",
+   "url": "https://www.youtube.com/watch?v=_LIQT61ONvc",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-22T19:41:55.000Z",
+   "summary": "Olivia Quinn was a school teacher who let her unchecked road rage get the best of her... forever. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach…",
+   "thumb": "https://i4.ytimg.com/vi/_LIQT61ONvc/hqdefault.jpg",
+   "id": "d9c23703eec9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 939,
+   "duration": "15:39"
+  },
+  {
+   "title": "Did ChatGPT Just Drop A Nuke On The Video Games Industry?",
+   "url": "https://www.youtube.com/watch?v=eEyetC6-Oo4",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-22T19:34:41.000Z",
+   "summary": "According to AI pundits, game development is \"cooked.\" But is it really? Let's talk about the importance of creativity, tools, and more. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
+   "thumb": "https://i2.ytimg.com/vi/eEyetC6-Oo4/hqdefault.jpg",
+   "id": "7cdb8e30e8ec",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1477,
+   "duration": "24:37"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 22.12.2026",
+   "url": "https://www.youtube.com/watch?v=A1TdwsuT9ek",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T19:30:16.000Z",
+   "summary": "tagesschau 20:00 Uhr Die 20-Uhr-Ausgabe der tagesschau im Livestream und auf Abruf findet ihr auch hier: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der tagesschau-Sendung: 00:00 Guten Abend 00:21 Anschlag auf Rüstungsfirma in Südbaden vereitelt 02:18…",
+   "thumb": "https://i2.ytimg.com/vi/A1TdwsuT9ek/hqdefault.jpg",
+   "id": "f9fa8aa9264a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 952,
+   "duration": "15:52"
+  },
+  {
+   "title": "Heizöl unbezahlbar: Wie Kunden und Händler unter den Preisen leiden",
+   "url": "https://www.youtube.com/watch?v=7PZZcCNfrSs",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-22T19:29:54.000Z",
+   "summary": "Deutschlands Energieverbrauch sinkt laut Expert:innen in diesem Jahr. Besonders beim Heizöl halten sich die Haushalte zurück, zugleich wächst der Anteil erneuerbarer Energien. Der Gesamtverbrauch an Energie in Deutschland wird 2026 laut einer Hochrechnung deutlich sinken. Es…",
+   "thumb": "https://i4.ytimg.com/vi/7PZZcCNfrSs/hqdefault.jpg",
+   "id": "97c93abf1715",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 274,
+   "duration": "4:34"
+  },
+  {
    "title": "Kommen deine Pakete noch rechtzeitig vor Heiligabend an?",
    "url": "https://www.youtube.com/watch?v=Bw55grf4nyU",
    "source": "Tagesschau",
@@ -729,27 +971,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 107,
    "duration": "1:47"
-  },
-  {
-   "title": "Raketenangriff überlebt: Die Geschichte des 10-jährigen Roman",
-   "url": "https://www.youtube.com/watch?v=kSa4WtMj48s",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T18:56:40.000Z",
-   "summary": "Das „UNICEF Deutschland Foto des Jahres 2026“ zeigt den zehnjährigen Roman in einem Klassenraum im ukrainischen Lwiw. Die Auszeichnung geht an die französische Fotografin Gaëlle Girbes, die in der Ukraine lebt und arbeitet. In ihrer Reportage „The Courage of Children“ hat sie…",
-   "thumb": "https://i4.ytimg.com/vi/kSa4WtMj48s/hqdefault.jpg",
-   "id": "445c3288dad5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 79,
-   "duration": "1:19"
   },
   {
    "title": "The Ribbon | Toonout [Animated Shorts]",
@@ -811,48 +1032,6 @@
    "duration": "15:55"
   },
   {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 22.12.2026",
-   "url": "https://www.youtube.com/watch?v=8el-I-HotJ4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T16:52:43.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr 00:10 Willkommen 00:37 Bundeskanzler Merz lehnt Kommission zu AfD-Verbotsverfahren ab 02:15 Diplomatin Pollard soll kommissarische UN-Generalsekretärin werden 04:17 KI-Test von OpenAI läuft aus dem Ruder 06:03 UNICEF-Fotopreis für…",
-   "thumb": "https://i1.ytimg.com/vi/8el-I-HotJ4/hqdefault.jpg",
-   "id": "a5021f0be0e4",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 495,
-   "duration": "8:15"
-  },
-  {
-   "title": "Spanien im Lotteriefieber: 2,9 Milliarden Euro bei „El Gordo“",
-   "url": "https://www.youtube.com/watch?v=XT94ZzFqNeI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T15:35:24.000Z",
-   "summary": "Es ist jedes Jahr ein Riesenspektakel: die spanische Weihnachtslotterie „El Gordo“ – zu Deutsch: der Dicke. In den vergangenen Stunden wurden im Opernhaus Teatro Real in Madrid wieder die Glückszahlen gezogen und Schüler:innen des Internats San Ildefonso verkündeten…",
-   "thumb": "https://i1.ytimg.com/vi/XT94ZzFqNeI/hqdefault.jpg",
-   "id": "1ecbf6b3f2a4",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 173,
-   "duration": "2:53"
-  },
-  {
    "title": "Well... At Least We Aren't Europe...",
    "url": "https://www.youtube.com/watch?v=dh_Q5ZrwD-w",
    "source": "How Money Works",
@@ -872,27 +1051,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 1567,
    "duration": "26:07"
-  },
-  {
-   "title": "Wie dich diese KI-Videos manipulieren wollen | rabbit hole",
-   "url": "https://www.youtube.com/watch?v=7_0MMbwrH1o",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-22T14:30:28.000Z",
-   "summary": "Eine liebe Omi bastelt Weihnachtsbeutel, wird ausgelacht und weint. Aber: Diese Omi gibt es gar nicht. Wie viele dieser traurigen KI-Handwerksvideos ist sie KI-generiert. Mit gemeinen Kommentaren und viel „Handwerkskunst” tauchen immer mehr solche Videos auf YouTube und TikTok…",
-   "thumb": "https://i4.ytimg.com/vi/7_0MMbwrH1o/hqdefault.jpg",
-   "id": "30232aca2613",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 853,
-   "duration": "14:13"
   },
   {
    "title": "Yep, Trump actually just posted this",
@@ -969,31 +1127,11 @@
    "summary": "Lewis Goodall reflects on the rise of AI in 2026 and questions whether Trump is 'asleep at the wheel' of the AI revolution. This comes in a year that saw the US President rename artificial intelligence to super intelligence and the Historic White House Accord on Super…",
    "thumb": "https://i1.ytimg.com/vi/pSTj82o2MBo/hqdefault.jpg",
    "id": "0ce7094445f5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 869,
    "duration": "14:29"
-  },
-  {
-   "title": "Joanne Young: What needs to change in the law and society? | LBC reaction",
-   "url": "https://www.youtube.com/watch?v=7b4xNX2HTn8",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T11:33:41.000Z",
-   "summary": "The husband of a woman who was drugged, raped and advertised for sex as part of a 13-year ordeal will serve a minimum of 24 years behind bars. Speaking in court, Joanne Young described how the 13-year ordeal, orchestrated by her ex-husband, Philip Young, had left her “broken\".…",
-   "thumb": "https://i4.ytimg.com/vi/7b4xNX2HTn8/hqdefault.jpg",
-   "id": "15a9e31093cc",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1821,
-   "duration": "30:21"
   },
   {
    "title": "Burnham’s Plan for a ‘UK Senate’",
@@ -1010,31 +1148,11 @@
    "summary": "Order Too Long: Winter 2026: https://toolong.news/TL010 Watch TLDR’s Race Across Europe: https://youtube.com/playlist?list=PLYVUSCs1YuSwKnGMqX30wsz-mNy2oJIkv&si=QqUMOXoROiu4Imsy Andy Burnham's 10-year plan included the announcement that the House of Lords would be replaced by a…",
    "thumb": "https://i3.ytimg.com/vi/jJLm0ET2v4s/hqdefault.jpg",
    "id": "db7b8b5d77db",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 481,
    "duration": "8:01"
-  },
-  {
-   "title": "Londoners are getting 'desperate' against parcel thieves",
-   "url": "https://www.youtube.com/watch?v=wfc35fObD5g",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T08:15:25.000Z",
-   "summary": "Henry Riley steps inside the world of private security to see how Londoners are trying to stop the scourge of 'porch pirates'. In 2026, nearly £700mn worth of parcels were stolen in the UK, but only 22% of victims reported the crime. Does this show a lack of trust in the…",
-   "thumb": "https://i4.ytimg.com/vi/wfc35fObD5g/hqdefault.jpg",
-   "id": "9c263bfa30ab",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 610,
-   "duration": "10:10"
   },
   {
    "title": "She’s f***ing panicking",
@@ -1096,46 +1214,6 @@
    "why": "0",
    "durationSec": 7910,
    "duration": "2:11:50"
-  },
-  {
-   "title": "Mike Johnson Visibly Depressed in Brutal Interview",
-   "url": "https://www.youtube.com/watch?v=5GOPuilg7xY",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T00:30:27.000Z",
-   "summary": "Luke discusses Mike Johnson's exit interview with Jake Tapper. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/5GOPuilg7xY/hqdefault.jpg",
-   "id": "59bd7a0cbc1c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 811,
-   "duration": "13:31"
-  },
-  {
-   "title": "MAGA Star BREAKS DOWN in TEARS Over Trump in WILD Interview!",
-   "url": "https://www.youtube.com/watch?v=5jwO8Dzg2lM",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-21T22:30:07.000Z",
-   "summary": "Luke discusses Former Trump aide John McEntee. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i2.ytimg.com/vi/5jwO8Dzg2lM/hqdefault.jpg",
-   "id": "ee51b8c89783",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 803,
-   "duration": "13:23"
   },
   {
    "title": "Could This Be the Most Ambitious RPG Ever?",
@@ -1770,25 +1848,6 @@
    "duration": "19:13"
   },
   {
-   "title": "GTA 6: 20 Secret Cars & Vehicles You'll REGRET Not Stealing",
-   "url": "https://www.youtube.com/watch?v=sdmWl6JjrbY",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-17T18:48:30.000Z",
-   "summary": "We all need a good getaway car. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:25 Number 20 2:01 Number 19 3:21 Number 18 4:43 Number 17 6:19 Number 16 7:25 Number 15 8:40 Number 14 9:34 Number 13 11:15 Number 12 12:51 Number 11 14:28…",
-   "thumb": "https://i4.ytimg.com/vi/sdmWl6JjrbY/hqdefault.jpg",
-   "id": "928e0fe626da",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1645,
-   "duration": "27:25"
-  },
-  {
    "title": "Heaven | Toonout [Animated Shorts]",
    "url": "https://www.youtube.com/watch?v=RB9xrr64xoc",
    "source": "Dropout",
@@ -2167,25 +2226,6 @@
    "why": "0",
    "durationSec": 482,
    "duration": "8:02"
-  },
-  {
-   "title": "& It Gets Worse!",
-   "url": "https://www.youtube.com/watch?v=UhSR2M3gr8o",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-13T22:00:55.000Z",
-   "summary": "Ethan Kleins returns, posting his side of the story to the H3 Podcast channel. As expected, it was not well received due to its tone deafness. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
-   "thumb": "https://i2.ytimg.com/vi/UhSR2M3gr8o/hqdefault.jpg",
-   "id": "091e4c0a9b5f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1142,
-   "duration": "19:02"
   },
   {
    "title": "Munich, What Are You Doing Today?",
@@ -2710,27 +2750,7 @@
    "why": "0",
    "durationSec": 533,
    "duration": "8:53"
-  },
-  {
-   "title": "I AM THE ANNOUNCER IN VAMPIRE SURVIVORS",
-   "url": "https://www.youtube.com/watch?v=mwWq-YKeUh0",
-   "source": "ProZD",
-   "feedId": "yt-prozd",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "gaming"
-   ],
-   "published": "2026-12-08T21:00:19.000Z",
-   "summary": "This video is sponsored by Vampire Survivors, check out the game here: https://store.steampowered.com/app/1794680/Vampire_Survivors/",
-   "thumb": "https://i2.ytimg.com/vi/mwWq-YKeUh0/hqdefault.jpg",
-   "id": "41e375011681",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 71,
-   "duration": "1:11"
   }
  ],
- "contentHash": "37f9f0dd6e61"
+ "contentHash": "8cfb109ec79b"
 }
