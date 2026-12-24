@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T10:37:39.679Z",
+ "generated": "2026-12-24T18:54:19.609Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 102,
+  "items": 99,
   "duplicatesMerged": 0,
-  "lengthsKnown": 102,
-  "lengthLookups": 2,
+  "lengthsKnown": 99,
+  "lengthLookups": 13,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -174,7 +174,7 @@
    "name": "Half as Interesting",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCuCkxoKLYO_EQ2GeFtbM_bw",
     "title": "Half as Interesting",
@@ -226,7 +226,7 @@
    "name": "Simplicissimus",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCKGMHVipEvuZudhHD05FOYA",
     "title": "Simplicissimus",
@@ -265,7 +265,7 @@
    "name": "ProZD",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UC6MFZAOHXlKK1FI7V0XQVeA",
     "title": "ProZD",
@@ -369,7 +369,7 @@
    "name": "Dropout",
    "type": "youtube",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "resolved": {
     "channelId": "UCPDXXXJj9nax0fr0Wfc048g",
     "title": "Dropout",
@@ -421,7 +421,7 @@
    "name": "Kill Tony",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "resolved": {
     "channelId": "UCwzCMiicL-hBUzyjWiJaseg",
     "title": "Kill Tony",
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,274 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "This is just humiliating",
+   "url": "https://www.youtube.com/watch?v=JwVV5bxj8Po",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T18:30:24.000Z",
+   "summary": "Luke discusses Jillian Michaels' review of an old Stephen A. Smith clip. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i3.ytimg.com/vi/JwVV5bxj8Po/hqdefault.jpg",
+   "id": "b69fbdcd773e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1336,
+   "duration": "22:16"
+  },
+  {
+   "title": "Three Cousins Turned Christmas Decorations Into a Big Business | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=3GEnTtH_OUU",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-24T17:29:51.000Z",
+   "summary": "Three Texas cousins, Jennifer Couch, Amberly Hall and Kristy Moore, bring The Holiball to the Tank, oversized inflatable Christmas ornaments designed to bring big holiday cheer without taking up all the storage space. After generating $171,000 in sales, they're seeking $150,000…",
+   "thumb": "https://i4.ytimg.com/vi/3GEnTtH_OUU/hqdefault.jpg",
+   "id": "a36e4183f5c6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 528,
+   "duration": "8:48"
+  },
+  {
+   "title": "Top 10 Kill Tony NYE Moments",
+   "url": "https://www.youtube.com/watch?v=pFnO6TiqfgI",
+   "source": "Kill Tony",
+   "feedId": "yt-kill-tony",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "standup",
+    "listen"
+   ],
+   "published": "2026-12-24T17:09:20.000Z",
+   "summary": "https://killtonylive.com/ KILL TONY LIVE IS BACK FOR NEW YEAR'S EVE 2026 Join us with a Kill Tony LIVE livestream ticket for December 31, 2026! Grab a standard livestream ticket, The Bundle of Destiny (including a ticket to the livestream and show t-shirt/hat/can cooler…",
+   "thumb": "https://i1.ytimg.com/vi/pFnO6TiqfgI/hqdefault.jpg",
+   "id": "233ab5a0c78c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 846,
+   "duration": "14:06"
+  },
+  {
+   "title": "2026: A Consumerism Nightmare",
+   "url": "https://www.youtube.com/watch?v=8fLbZEkXgoo",
+   "source": "Levi Hildebrand",
+   "feedId": "yt-levi-hildebrand",
+   "type": "video",
+   "tags": [
+    "comedy",
+    "business"
+   ],
+   "published": "2026-12-24T16:12:13.000Z",
+   "summary": "If you're looking to bring the natural feel of handwriting to your iPad, check out Paperlike here: https://paperlike.com/levi/2612 To see the rest of our 2027 predictions, join our Patreon: https://www.patreon.com/c/LeviHildebrand Subscribe!…",
+   "thumb": "https://i1.ytimg.com/vi/8fLbZEkXgoo/hqdefault.jpg",
+   "id": "34e5db4f4eb6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 2575,
+   "duration": "42:55"
+  },
+  {
+   "title": "Reform politician quizzed over her party's stance on China",
+   "url": "https://www.youtube.com/watch?v=oluXwgzuazs",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T16:03:57.000Z",
+   "summary": "Iain Dale is joined by Labour MP Danny Beales, columnist Zoe Williams, Reform mayoral candidate Laila Cunningham, and PR expert Tom Skinner to debate all things politics and current affairs. 00:00 | Is Burnham too relaxed about running the country? 07:18 | Reopening the Brexit…",
+   "thumb": "https://i4.ytimg.com/vi/oluXwgzuazs/hqdefault.jpg",
+   "id": "5ea58a8a2db1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1806,
+   "duration": "30:06"
+  },
+  {
+   "title": "10 Game Companies That RUINED THEIR REPUTATION",
+   "url": "https://www.youtube.com/watch?v=8vRvKvrM9Lo",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-24T15:16:55.000Z",
+   "summary": "Video game companies can ruin their reputation with one bad game or years of small mistakes that add up. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:28 Number 10 3:55 Number 9 6:43 Number 8 8:31 Number 7 10:42 Number 6 12:29 Number 5…",
+   "thumb": "https://i1.ytimg.com/vi/8vRvKvrM9Lo/hqdefault.jpg",
+   "id": "471b9b5b4215",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1413,
+   "duration": "23:33"
+  },
+  {
+   "title": "AI in 2027: faster than anyone expects | The Economist",
+   "url": "https://www.youtube.com/watch?v=NcjogL087yU",
+   "source": "The Economist",
+   "feedId": "yt-the-economist",
+   "type": "video",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "published": "2026-12-24T15:00:19.000Z",
+   "summary": "How dangerous is artificial intelligence becoming, and how fast? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Economist’s Zanny Minton Beddoes, Alex Hern, Charlotte Howard and Robert Guest look at AI risks, the progress of the past year, American…",
+   "thumb": "https://i3.ytimg.com/vi/NcjogL087yU/hqdefault.jpg",
+   "id": "454841ae50a0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 599,
+   "duration": "9:59"
+  },
+  {
+   "title": "Burnham puts homlessness pledge at heart of first Christmas message",
+   "url": "https://www.youtube.com/watch?v=a-MS5jJMwsY",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T14:45:34.000Z",
+   "summary": "Andy Burnham delivered his Christmas message from a homeless charity in London, with the Prime Minister having pledged to end rough sleeping. Upon entering Downing Street, Mr Burnham said that he wanted to offer all rough sleepers a route into accommodation by December 25. In…",
+   "thumb": "https://i2.ytimg.com/vi/a-MS5jJMwsY/hqdefault.jpg",
+   "id": "9c7eb1ca393e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 535,
+   "duration": "8:55"
+  },
+  {
+   "title": "ARD-Korrespondent zu Weihnachtsfeiern in Bethlehem",
+   "url": "https://www.youtube.com/watch?v=v85t1IZIirY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T13:53:59.000Z",
+   "summary": "Für Christ:innen auf der ganzen Welt beginnen heute die Weihnachtsfeierlichkeiten. In Bethlehem im Westjordanland, dem Ort, an dem nach christlicher Überlieferung Jesus Christus geboren ist, versammelten sich bereits am Morgen Hunderte Menschen auf dem zentralen Platz vor der…",
+   "thumb": "https://i3.ytimg.com/vi/v85t1IZIirY/hqdefault.jpg",
+   "id": "a3d914f5caad",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 109,
+   "duration": "1:49"
+  },
+  {
+   "title": "Die Geschäfte sind dicht, Weihnachten ist da — der Einzelhandel ist unzufrieden",
+   "url": "https://www.youtube.com/watch?v=oUphLWsV-_4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T13:53:19.000Z",
+   "summary": "Die letzten Geschäfte haben nun vor den Feiertagen geschlossen. Damit endet eine Adventszeit, die nach Aussagen des Einzelhandelsverband für viele Händler:innen enttäuschend war. Das Weihnachtsgeschäft sei von Anfang an nur schleppend verlaufen. Die politischen und…",
+   "thumb": "https://i4.ytimg.com/vi/oUphLWsV-_4/hqdefault.jpg",
+   "id": "7fe6d5330482",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 83,
+   "duration": "1:23"
+  },
+  {
+   "title": "OpenAI boss makes urgent call for action on advanced AI | Simon Marks",
+   "url": "https://www.youtube.com/watch?v=1aiFYHiADNo",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T13:36:34.000Z",
+   "summary": "Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #simonmarks #artificialintelligence #ai #samaltman #openai #billgates #LBC LBC is the…",
+   "thumb": "https://i2.ytimg.com/vi/1aiFYHiADNo/hqdefault.jpg",
+   "id": "2dc02586376a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 453,
+   "duration": "7:33"
+  },
+  {
+   "title": "Ab 1. Januar: Neues Format tagesschau live",
+   "url": "https://www.youtube.com/watch?v=zGqz3v_RN_M",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T13:00:56.000Z",
+   "summary": "Seit 1997 war tagesschau24 on air, zunächst unter dem Namen Eins Extra. Nachrichten in tagesschau-Qualität rund um die Uhr. Doch damit ist nun Schluss. Hintergrund ist der Reformstaatsvertrag, der ARD und ZDF zur Halbierung ihres TV-Spartenangebots verpflichtet. Doch…",
+   "thumb": "https://i3.ytimg.com/vi/zGqz3v_RN_M/hqdefault.jpg",
+   "id": "b2a14d04b0a9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 92,
+   "duration": "1:32"
+  },
+  {
+   "title": "Wie sich an Weihnachten Konflikte vermeiden lassen – Tipps aus der Fußgängerzone",
+   "url": "https://www.youtube.com/watch?v=4fBoKBOe500",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T12:00:33.000Z",
+   "summary": "Wie sich Konflikte an Weihnachten vermeiden lassen – Tipps aus der Fußgängerzone und von der Kommunikationstrainerin. Alle aktuellen Informationen, weitere Nachrichten und tagesschau24 im Livestream: https://www.tagesschau.de/ Alle Sendungen, Livestreams, Dokumentationen und…",
+   "thumb": "https://i1.ytimg.com/vi/4fBoKBOe500/hqdefault.jpg",
+   "id": "143e69f0f5f6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 156,
+   "duration": "2:36"
+  },
   {
    "title": "Weihnachten weltweit: Weihnachtsmann im Haifischbecken und auf der Eisenbahnbrücke",
    "url": "https://www.youtube.com/watch?v=4dA94U-njKM",
@@ -724,9 +988,9 @@
    "summary": "Ob im Haifischbecken, auf einer Eisenbahnbrücke oder auf der Spitze eines Berges – der Weihnachtsmann ist einfach überall anzutreffen. Ohne Doppelgänger wäre das wohl kaum zu schaffen: In Kosovo sind gleich 4.000 Weihnachtsmänner am Start. Alle aktuellen Informationen, weitere…",
    "thumb": "https://i1.ytimg.com/vi/4dA94U-njKM/hqdefault.jpg",
    "id": "f4e198039e63",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 83,
    "duration": "1:23"
   },
@@ -745,9 +1009,9 @@
    "summary": "Taking care of your health just got easier – start here with Zocdoc: https://zocdoc.com/hmw #sponsored ------ Sign up for our FREE newsletter! - https://thiscouldhavebeenan.email/ Books we recommend - https://www.howmoneyworkslibrary.com/ Listen on Spotify -…",
    "thumb": "https://i1.ytimg.com/vi/H6As3MoXuII/hqdefault.jpg",
    "id": "85b41adc921b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 916,
    "duration": "15:16"
   },
@@ -765,32 +1029,11 @@
    "summary": "Luke discusses the latest news on Trump's corruption. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
    "thumb": "https://i2.ytimg.com/vi/ImlSGVJy3hw/hqdefault.jpg",
    "id": "1f24dc26b277",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1906,
    "duration": "31:46"
-  },
-  {
-   "title": "tagesthemen 23:00 Uhr, 23.12.2026",
-   "url": "https://www.youtube.com/watch?v=yhIBKA8ZzJk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T22:45:53.000Z",
-   "summary": "tagesthemen 23:00 Uhr Bilanz der Stimmung des Einzelhandels zum Weihnachtsgeschäft, Russland greift die Ukraine vor der vereinbarten Waffenruhe massiv mit Raketen und Drohnen an, Zwei Monate nach Machtwechsel in Serbien bekommt das Land einen neuen Regierungschef,…",
-   "thumb": "https://i2.ytimg.com/vi/yhIBKA8ZzJk/hqdefault.jpg",
-   "id": "6c22c44fe5b3",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1257,
-   "duration": "20:57"
   },
   {
    "title": "Oh no, it’s happening",
@@ -813,7 +1056,7 @@
    "duration": "9:49"
   },
   {
-   "title": "How North Korea Pulled Off the World's Largest Heist",
+   "title": "Inside the $6.3 Billion Heist That Shook Crypto",
    "url": "https://www.youtube.com/watch?v=31-bhwAcNe0",
    "source": "ColdFusion",
    "feedId": "yt-coldfusion",
@@ -824,7 +1067,7 @@
     "listen"
    ],
    "published": "2026-12-23T20:24:38.000Z",
-   "summary": "Try Wispr Flow for free: ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@coldfusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
+   "summary": "Try Wispr Flow for free: https://ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@coldfusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
    "thumb": "https://i4.ytimg.com/vi/31-bhwAcNe0/hqdefault.jpg",
    "id": "1a50f9496485",
    "score": 0,
@@ -832,69 +1075,6 @@
    "why": "0",
    "durationSec": 1175,
    "duration": "19:35"
-  },
-  {
-   "title": "Sie sehen sich als Familienersatz – Nachbarschaftshilfe in Köln",
-   "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T20:13:58.000Z",
-   "summary": "Die einen fiebern Weihnachten entgegen und sprechen von der vielleicht schönsten Zeit des Jahres, freuen sich auf die gemeinsamen Tage mit der Familie. Bei anderen bleibt dieses Hochgefühl aus – zum Beispiel, weil sie niemanden haben, mit dem sie feiern können. Aber auch für…",
-   "thumb": "https://i3.ytimg.com/vi/R8LGVa4e8Dk/hqdefault.jpg",
-   "id": "c3e05483ad07",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 106,
-   "duration": "1:46"
-  },
-  {
-   "title": "SpaceX: Wichtiger Schritt hin zu wiederverwendbaren Raketen",
-   "url": "https://www.youtube.com/watch?v=fKSvFC4XeKQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T20:13:36.000Z",
-   "summary": "Bei einem erneuten Testflug der Riesen-Rakete Starship des Raumfahrtunternehmens SpaceX von Elon Musk ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt. Erstmals wurden beide Raketenstufen wieder eingefangen. Das Starship landete planmäßig am…",
-   "thumb": "https://i3.ytimg.com/vi/fKSvFC4XeKQ/hqdefault.jpg",
-   "id": "0940f35e2ea4",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 94,
-   "duration": "1:34"
-  },
-  {
-   "title": "AfD in Sachsen-Anhalt: Verurteilter Gewalttäter soll Büroleiter werden",
-   "url": "https://www.youtube.com/watch?v=56ZwavJfL2I",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T20:13:04.000Z",
-   "summary": "Nach Informationen des MDR in Sachsen-Anhalt soll der ehemalige NRW-Chef der inzwischen aufgelösten AfD-Jugendorganisation Junge Alternative das Büro von Justizminister Bennet Brämer (AfD) leiten. Zuerst hatte der Spiegel darüber berichtet. Eine Bestätigung des…",
-   "thumb": "https://i2.ytimg.com/vi/56ZwavJfL2I/hqdefault.jpg",
-   "id": "2bbcbcbc6e71",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 123,
-   "duration": "2:03"
   },
   {
    "title": "10 Video Game Trends That AGED LIKE MILK",
@@ -1055,7 +1235,7 @@
    "duration": "8:24"
   },
   {
-   "title": "The Americans leaving Trump's US for Britain",
+   "title": "Why Americans are leaving Trump's US for Britain",
    "url": "https://www.youtube.com/watch?v=73QfvL7zjcw",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -1092,66 +1272,6 @@
    "why": "0",
    "durationSec": 1049,
    "duration": "17:29"
-  },
-  {
-   "title": "Is Trump about to invade Cuba?",
-   "url": "https://www.youtube.com/watch?v=eLh33dML6nQ",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-23T11:45:39.000Z",
-   "summary": "Lewis Goodall is joined by senior researcher on Latin America Christopher Sabatini to discuss the possibility of Trump striking Cuba. In the beginning of December, the President said Cuba will be “free” on the same afternoon a man dropped anti-government leaflets over the…",
-   "thumb": "https://i2.ytimg.com/vi/eLh33dML6nQ/hqdefault.jpg",
-   "id": "95fa76bd5902",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 442,
-   "duration": "7:22"
-  },
-  {
-   "title": "Trump's latest act of 'grift and corruption' | Simon Marks",
-   "url": "https://www.youtube.com/watch?v=8N5qcvDe4Yk",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-23T10:56:58.000Z",
-   "summary": "Simon Marks reacts to Donald Trump's latest act of 'grift and corruption' as the US President gets embroiled in a row with the Red Cross over a closed-door deal to buy its iconic HQ. The Trump administration has agreed to sell the headquarters of the American Red Cross to…",
-   "thumb": "https://i1.ytimg.com/vi/8N5qcvDe4Yk/hqdefault.jpg",
-   "id": "b628fc2364ca",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 429,
-   "duration": "7:09"
-  },
-  {
-   "title": "Nick Ferrari vs Politicians: 2026 Edition",
-   "url": "https://www.youtube.com/watch?v=ZrPE4ohGioU",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-23T09:30:11.000Z",
-   "summary": "How well did politicians answer Nick Ferrari's questions in 2026? 00:00 | Introduction from Nick Ferrari. 03:29 | Labour's Georgia Gould declines to say whether or not she supports the expansion of the TV licence fee 04:15 | At the height of the Iran War in March, how many…",
-   "thumb": "https://i3.ytimg.com/vi/ZrPE4ohGioU/hqdefault.jpg",
-   "id": "61964d9a282f",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2793,
-   "duration": "46:33"
   },
   {
    "title": "It Be Your Own People...",
@@ -1349,26 +1469,6 @@
    "why": "0",
    "durationSec": 1567,
    "duration": "26:07"
-  },
-  {
-   "title": "Yep, Trump actually just posted this",
-   "url": "https://www.youtube.com/watch?v=0SgugeHmT5o",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T14:00:00.000Z",
-   "summary": "Luke discusses Trump's recent Truth Social post. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i1.ytimg.com/vi/0SgugeHmT5o/hqdefault.jpg",
-   "id": "c7e024992801",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 574,
-   "duration": "9:34"
   },
   {
    "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
@@ -1770,25 +1870,6 @@
    "duration": "7:02"
   },
   {
-   "title": "20 MOST Disappointing Games of 2026",
-   "url": "https://www.youtube.com/watch?v=iArDzz2IujQ",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-19T17:41:44.000Z",
-   "summary": "2026 brought us good and bad games, but a select few truly disappointed us. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:24 God of War: Sons of Sparta 1:59 Marvel's Wolverine 4:07 Beast of Reincarnation 5:30 Highguard 6:57 Edge of…",
-   "thumb": "https://i2.ytimg.com/vi/iArDzz2IujQ/hqdefault.jpg",
-   "id": "36221ccb3a44",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1982,
-   "duration": "33:02"
-  },
-  {
    "title": "Better Rifles, Worse Generals: Battle of Gravelotte 1870 - Franco-Prussian War",
    "url": "https://www.youtube.com/watch?v=Rg8byr95qd0",
    "source": "History Marche",
@@ -2064,26 +2145,6 @@
    "why": "0",
    "durationSec": 271,
    "duration": "4:31"
-  },
-  {
-   "title": "This Entrepreneur Wants $500K for Custom Luxury Hats | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=dSLLYqYTaBo",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-17T17:29:58.000Z",
-   "summary": "Max Nelson from Los Angeles enters the Tank seeking $500,000 for 5% of Hood Hat, a luxury headwear brand creating customizable caps inspired by hometowns and neighborhood culture. With $1.9 million in lifetime sales and hats made from premium materials like cashmere, corduroy…",
-   "thumb": "https://i1.ytimg.com/vi/dSLLYqYTaBo/hqdefault.jpg",
-   "id": "7b6050497db8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 417,
-   "duration": "6:57"
   },
   {
    "title": "What 2026 permanently added to American culture",
@@ -2632,126 +2693,7 @@
    "why": "0",
    "durationSec": 519,
    "duration": "8:39"
-  },
-  {
-   "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist",
-   "url": "https://www.youtube.com/watch?v=AMhMZsPBm-g",
-   "source": "The Economist",
-   "feedId": "yt-the-economist",
-   "type": "video",
-   "tags": [
-    "finance",
-    "business"
-   ],
-   "published": "2026-12-10T21:11:29.000Z",
-   "summary": "Artificial intelligence will cause “periods of unbelievable turmoil”, says Bill Gates. Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Microsoft co-founder is feeling AI angst. He believes the technology will eventually usher in an age of abundance—but…",
-   "thumb": "https://i2.ytimg.com/vi/AMhMZsPBm-g/hqdefault.jpg",
-   "id": "8ae546c724fc",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 4073,
-   "duration": "1:07:53"
-  },
-  {
-   "title": "I ADAPTED CHAIREM ANIME INTO A REAL MANGA",
-   "url": "https://www.youtube.com/watch?v=_jZOPodL8zA",
-   "source": "ProZD",
-   "feedId": "yt-prozd",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "gaming"
-   ],
-   "published": "2026-12-10T18:41:28.000Z",
-   "summary": "you can pre-order Chairem Manga vol. 1 HERE (pre-orders are open through January 30th): https://chairem.com/",
-   "thumb": "https://i4.ytimg.com/vi/_jZOPodL8zA/hqdefault.jpg",
-   "id": "a82716f045f5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 215,
-   "duration": "3:35"
-  },
-  {
-   "title": "Das dunkle Geheimnis von McDonald's",
-   "url": "https://www.youtube.com/watch?v=rOPAk0hD82o",
-   "source": "Simplicissimus",
-   "feedId": "yt-simplicissimus",
-   "type": "video",
-   "tags": [
-    "german",
-    "education"
-   ],
-   "published": "2026-12-10T18:31:40.000Z",
-   "summary": "Meldet euch jetzt kostenlos bei Shoop an und sichert euch einen exklusiven 10€ Startbonus über den Link: https://simpli.deals/shoop126 (Werbung) Bei KoRo findet ihr zur Weihnachtszeit super leckere Specials und viele davon auch in Großpackungen. Mit dem Code SIMPLI spart ihr 5%…",
-   "thumb": "https://i3.ytimg.com/vi/rOPAk0hD82o/hqdefault.jpg",
-   "id": "9f68442bce46",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1629,
-   "duration": "27:09"
-  },
-  {
-   "title": "Every Time Vic Michaelis Breaks in Very Important People (Seasons 1-3)",
-   "url": "https://www.youtube.com/watch?v=4lnnyhI9nrU",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-10T18:30:29.000Z",
-   "summary": "We all have a story to tell. And sometimes those stories make us laugh. Here are all the times (so far) where Vic Michaelis and guests break character in Very Important People. Very Important People season 4 premieres TODAY at 7pm ET/4pm PT, only on Dropout. Catch up on past…",
-   "thumb": "https://i1.ytimg.com/vi/4lnnyhI9nrU/hqdefault.jpg",
-   "id": "621981c53cb0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 949,
-   "duration": "15:49"
-  },
-  {
-   "title": "How Mixue Became the World’s Largest Food Chain in Less Than 30 Years",
-   "url": "https://www.youtube.com/watch?v=nFp66vW76MY",
-   "source": "Half as Interesting",
-   "feedId": "yt-half-as-interesting",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "education"
-   ],
-   "published": "2026-12-10T15:30:20.000Z",
-   "summary": "Use the special code \"interesting\" when giving and your donation will get a 50% match, helping even more animals at: https://farmkind.giving/interesting Suggest a video: http://halfasinteresting.com/suggest Follow Sam from Half as Interesting on Instagram:…",
-   "thumb": "https://i3.ytimg.com/vi/nFp66vW76MY/hqdefault.jpg",
-   "id": "fe5c414a869e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 522,
-   "duration": "8:42"
-  },
-  {
-   "title": "Advent Calendars are just gambling",
-   "url": "https://www.youtube.com/watch?v=iumsm1ngtHI",
-   "source": "Levi Hildebrand",
-   "feedId": "yt-levi-hildebrand",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "business"
-   ],
-   "published": "2026-12-10T15:00:18.000Z",
-   "summary": "Head over to climatize.earth/levi-hildebrand to learn more about projects working toward climate solutions. You can explore the offerings and if you use code “LEVI50” when you sign up, you'll get a $50 credit added to your first investment. Subscribe!…",
-   "thumb": "https://i2.ytimg.com/vi/iumsm1ngtHI/hqdefault.jpg",
-   "id": "ff88190cb7c3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1318,
-   "duration": "21:58"
   }
  ],
- "contentHash": "ff7d71ef715e"
+ "contentHash": "7be884cf0168"
 }
