@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:06:36.951Z",
+ "generated": "2026-12-24T01:33:04.159Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 101,
   "duplicatesMerged": 0,
   "lengthsKnown": 101,
-  "lengthLookups": 16,
+  "lengthLookups": 9,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -187,7 +187,7 @@
    "name": "ColdFusion",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 2,
    "resolved": {
     "channelId": "UC4QZ_LsYcvcq7qOsOhpAX4A",
     "title": "ColdFusion",
@@ -356,7 +356,7 @@
    "name": "Modern-Day Debate",
    "type": "youtube",
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "resolved": {
     "channelId": "UC_cd4oF2phaIBD3WsU3f7Xg",
     "title": "Modern-Day Debate",
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,8 +710,28 @@
  ],
  "items": [
   {
-   "title": "Israels neuer Premierminister in den USA – wie das Treffen mit Trump lief",
-   "url": "https://www.youtube.com/watch?v=4yPOz-05GCs",
+   "title": "It’s somehow f***ing real.",
+   "url": "https://www.youtube.com/watch?v=ImlSGVJy3hw",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T00:30:16.000Z",
+   "summary": "Luke discusses the latest news on Trump's corruption. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
+   "thumb": "https://i2.ytimg.com/vi/ImlSGVJy3hw/hqdefault.jpg",
+   "id": "1f24dc26b277",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1906,
+   "duration": "31:46"
+  },
+  {
+   "title": "tagesthemen 23:00 Uhr, 23.12.2026",
+   "url": "https://www.youtube.com/watch?v=yhIBKA8ZzJk",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
    "type": "video",
@@ -720,15 +740,159 @@
     "news",
     "listen"
    ],
-   "published": "2026-12-23T18:47:07.000Z",
-   "summary": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Mehr darüber hier:…",
-   "thumb": "https://i1.ytimg.com/vi/4yPOz-05GCs/hqdefault.jpg",
-   "id": "b59201fef9f4",
+   "published": "2026-12-23T22:45:53.000Z",
+   "summary": "tagesthemen 23:00 Uhr Bilanz der Stimmung des Einzelhandels zum Weihnachtsgeschäft, Russland greift die Ukraine vor der vereinbarten Waffenruhe massiv mit Raketen und Drohnen an, Zwei Monate nach Machtwechsel in Serbien bekommt das Land einen neuen Regierungschef,…",
+   "thumb": "https://i2.ytimg.com/vi/yhIBKA8ZzJk/hqdefault.jpg",
+   "id": "6c22c44fe5b3",
    "score": 1,
    "matched": [],
    "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 334,
-   "duration": "5:34"
+   "durationSec": 1257,
+   "duration": "20:57"
+  },
+  {
+   "title": "Oh no, it’s happening",
+   "url": "https://www.youtube.com/watch?v=AN3X_8f9rWU",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-23T21:30:09.000Z",
+   "summary": "Luke discusses Karoline Leavitt's recent Fox New appearance. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i2.ytimg.com/vi/AN3X_8f9rWU/hqdefault.jpg",
+   "id": "5366cc53f448",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 589,
+   "duration": "9:49"
+  },
+  {
+   "title": "How North Korea Pulled Off the World's Largest Heist",
+   "url": "https://www.youtube.com/watch?v=31-bhwAcNe0",
+   "source": "ColdFusion",
+   "feedId": "yt-coldfusion",
+   "type": "video",
+   "tags": [
+    "finance",
+    "tech",
+    "listen"
+   ],
+   "published": "2026-12-23T20:24:38.000Z",
+   "summary": "Try Wispr Flow for free: ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@coldfusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
+   "thumb": "https://i4.ytimg.com/vi/31-bhwAcNe0/hqdefault.jpg",
+   "id": "1a50f9496485",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1175,
+   "duration": "19:35"
+  },
+  {
+   "title": "Sie sehen sich als Familienersatz – Nachbarschaftshilfe in Köln",
+   "url": "https://www.youtube.com/watch?v=R8LGVa4e8Dk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T20:13:58.000Z",
+   "summary": "Die einen fiebern Weihnachten entgegen und sprechen von der vielleicht schönsten Zeit des Jahres, freuen sich auf die gemeinsamen Tage mit der Familie. Bei anderen bleibt dieses Hochgefühl aus – zum Beispiel, weil sie niemanden haben, mit dem sie feiern können. Aber auch für…",
+   "thumb": "https://i3.ytimg.com/vi/R8LGVa4e8Dk/hqdefault.jpg",
+   "id": "c3e05483ad07",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 106,
+   "duration": "1:46"
+  },
+  {
+   "title": "SpaceX: Wichtiger Schritt hin zu wiederverwendbaren Raketen",
+   "url": "https://www.youtube.com/watch?v=fKSvFC4XeKQ",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T20:13:36.000Z",
+   "summary": "Bei einem erneuten Testflug der Riesen-Rakete Starship des Raumfahrtunternehmens SpaceX von Elon Musk ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt. Erstmals wurden beide Raketenstufen wieder eingefangen. Das Starship landete planmäßig am…",
+   "thumb": "https://i3.ytimg.com/vi/fKSvFC4XeKQ/hqdefault.jpg",
+   "id": "0940f35e2ea4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 94,
+   "duration": "1:34"
+  },
+  {
+   "title": "AfD in Sachsen-Anhalt: Verurteilter Gewalttäter soll Büroleiter werden",
+   "url": "https://www.youtube.com/watch?v=56ZwavJfL2I",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T20:13:04.000Z",
+   "summary": "Nach Informationen des MDR in Sachsen-Anhalt soll der ehemalige NRW-Chef der inzwischen aufgelösten AfD-Jugendorganisation Junge Alternative das Büro von Justizminister Bennet Brämer (AfD) leiten. Zuerst hatte der Spiegel darüber berichtet. Eine Bestätigung des…",
+   "thumb": "https://i2.ytimg.com/vi/56ZwavJfL2I/hqdefault.jpg",
+   "id": "2bbcbcbc6e71",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 123,
+   "duration": "2:03"
+  },
+  {
+   "title": "10 Video Game Trends That AGED LIKE MILK",
+   "url": "https://www.youtube.com/watch?v=0znYrVLj4LA",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-23T20:04:29.000Z",
+   "summary": "Video game trends come and go, but a select few stick around and age poorly. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:24 Number 10 3:21 Number 9 5:21 Number 8 7:08 Number 7 8:48 Number 6 11:05 Number 5 13:33 Number 4 16:02 Number 3…",
+   "thumb": "https://i1.ytimg.com/vi/0znYrVLj4LA/hqdefault.jpg",
+   "id": "df1504a24996",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1322,
+   "duration": "22:02"
+  },
+  {
+   "title": "Dejan Soskic soll Serbiens Premierminister werden: Das sind seine Standpunkte",
+   "url": "https://www.youtube.com/watch?v=PfeZDxtZGCI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-23T20:03:09.000Z",
+   "summary": "Bis in die frühen Morgenstunden hatten die Abgeordneten der Studentischen Liste gemeinsam mit Vertretern der Studentenplena der verschiedenen Fakultäten getagt und am Ende Dejan Soskic als Kandidaten für das Amt des serbischen Ministerpräsidenten bestimmt. Es gab vier…",
+   "thumb": "https://i1.ytimg.com/vi/PfeZDxtZGCI/hqdefault.jpg",
+   "id": "b26a184fcaa6",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 349,
+   "duration": "5:49"
   },
   {
    "title": "An Interview with a Very Important Beauty Guru (ft. Katya) | Very Important People [Full Episode]",
@@ -830,27 +994,6 @@
    "duration": "31:47"
   },
   {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 23.12.2026",
-   "url": "https://www.youtube.com/watch?v=nFcTnppc9xM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T16:43:04.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Iran-Krieg: USA und Israel beraten, Ukraine-Krieg: Russland greift weiter an, Schauspieler: Clint Eastwood gestorben, Harry Potter: Neue Serie Die \"tagesschau in Einfacher Sprache\" – immer Montag bis Freitag um 19:00 Uhr bei…",
-   "thumb": "https://i3.ytimg.com/vi/nFcTnppc9xM/hqdefault.jpg",
-   "id": "628d4963f084",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 427,
-   "duration": "7:07"
-  },
-  {
    "title": "Unfortunately, Central Banks Broke Their Lever",
    "url": "https://www.youtube.com/watch?v=6wO5VvmwlLY",
    "source": "Economics Explained",
@@ -891,27 +1034,6 @@
    "duration": "8:24"
   },
   {
-   "title": "Warum tagesschau24 nach fast 30 Jahren eingestellt wird – und was jetzt folgt",
-   "url": "https://www.youtube.com/watch?v=bUBIuW0uDIE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T15:28:39.000Z",
-   "summary": "Aufgrund des Reformstaatsvertrags wird tagesschau24 zum Jahreswechsel eingestellt. Heute produzieren werden die letzten linearen Nachrichtenstrecken produziert. Doch auch nach dem Ende von tagesschau24 berichtet die tagesschau weiter live über aktuelle Ereignisse. Unter dem…",
-   "thumb": "https://i3.ytimg.com/vi/bUBIuW0uDIE/hqdefault.jpg",
-   "id": "6130155d5f96",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 668,
-   "duration": "11:08"
-  },
-  {
    "title": "The Americans leaving Trump's US for Britain",
    "url": "https://www.youtube.com/watch?v=73QfvL7zjcw",
    "source": "LBC",
@@ -932,27 +1054,6 @@
    "duration": "8:26"
   },
   {
-   "title": "Mögliches AfD-Verbotsverfahren: Merz erteilt Bundesländern Absage",
-   "url": "https://www.youtube.com/watch?v=wmHEx05Hyks",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T12:24:24.000Z",
-   "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Eine deutliche Mehrheit der Bundesländer – darunter auch CDU-regierte – wollen eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Zwölf der 16 Bundesländer forderten im Bundesrat eine gemeinsame…",
-   "thumb": "https://i4.ytimg.com/vi/wmHEx05Hyks/hqdefault.jpg",
-   "id": "bd12dd90de32",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 198,
-   "duration": "3:18"
-  },
-  {
    "title": "Trump CAN Switch Off Britain Whenever He Wants | Cory Doctorow",
    "url": "https://www.youtube.com/watch?v=E1Eh6zW-Icc",
    "source": "PoliticsJOE",
@@ -965,9 +1066,9 @@
    "summary": "Earlier this year, Ava Spoke to Cory Doctorow about AI, tech sovereignty, and the future of Britain with a madman in the oval office. Watch the full interview here https://www.youtube.com/watch?v=PL4VktU0SgY Like PoliticsJOE? We need your support:…",
    "thumb": "https://i2.ytimg.com/vi/E1Eh6zW-Icc/hqdefault.jpg",
    "id": "9ce9a34063c2",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1049,
    "duration": "17:29"
   },
@@ -985,32 +1086,11 @@
    "summary": "Lewis Goodall is joined by senior researcher on Latin America Christopher Sabatini to discuss the possibility of Trump striking Cuba. In the beginning of December, the President said Cuba will be “free” on the same afternoon a man dropped anti-government leaflets over the…",
    "thumb": "https://i2.ytimg.com/vi/eLh33dML6nQ/hqdefault.jpg",
    "id": "95fa76bd5902",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 442,
    "duration": "7:22"
-  },
-  {
-   "title": "Iran: 13-jähriges Mädchen wird für ihren Mut gefeiert",
-   "url": "https://www.youtube.com/watch?v=nIT8_A3uN7Q",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T11:30:08.000Z",
-   "summary": "Ein junges Mädchen rennt auf den Fußballplatz und umarmt ihren Lieblingsspieler – und das ohne Kopftuch. Dann wird sie von Sicherheitskräften festgenommen. So geschehen letzten Freitag bei einem Erstliga-Spiel des Vereins Esteghlal Teheran. „Das ist schon mehr als nur eine…",
-   "thumb": "https://i3.ytimg.com/vi/nIT8_A3uN7Q/hqdefault.jpg",
-   "id": "fba6400d8702",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 174,
-   "duration": "2:54"
   },
   {
    "title": "Trump's latest act of 'grift and corruption' | Simon Marks",
@@ -1026,9 +1106,9 @@
    "summary": "Simon Marks reacts to Donald Trump's latest act of 'grift and corruption' as the US President gets embroiled in a row with the Red Cross over a closed-door deal to buy its iconic HQ. The Trump administration has agreed to sell the headquarters of the American Red Cross to…",
    "thumb": "https://i1.ytimg.com/vi/8N5qcvDe4Yk/hqdefault.jpg",
    "id": "b628fc2364ca",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 429,
    "duration": "7:09"
   },
@@ -1046,9 +1126,9 @@
    "summary": "How well did politicians answer Nick Ferrari's questions in 2026? 00:00 | Introduction from Nick Ferrari. 03:29 | Labour's Georgia Gould declines to say whether or not she supports the expansion of the TV licence fee 04:15 | At the height of the Iran War in March, how many…",
    "thumb": "https://i3.ytimg.com/vi/ZrPE4ohGioU/hqdefault.jpg",
    "id": "61964d9a282f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2793,
    "duration": "46:33"
   },
@@ -1310,46 +1390,6 @@
    "why": "0",
    "durationSec": 481,
    "duration": "8:01"
-  },
-  {
-   "title": "She’s f***ing panicking",
-   "url": "https://www.youtube.com/watch?v=LHD8D95VuLY",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T04:30:03.000Z",
-   "summary": "Luke discusses Melania's response to Thomas Massie's take on the Epstein Files. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i1.ytimg.com/vi/LHD8D95VuLY/hqdefault.jpg",
-   "id": "672f0f77ef04",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 722,
-   "duration": "12:02"
-  },
-  {
-   "title": "WATCH HIS FACE as It Happens!",
-   "url": "https://www.youtube.com/watch?v=KV06vrWpcsE",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T02:30:10.000Z",
-   "summary": "Luke discusses Jd Vance's TPUSA speech. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i4.ytimg.com/vi/KV06vrWpcsE/hqdefault.jpg",
-   "id": "6bbc43e6addf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 690,
-   "duration": "11:30"
   },
   {
    "title": "KT #799 - JOE ROGAN + JOEY DIAZ",
@@ -1827,25 +1867,6 @@
    "why": "0",
    "durationSec": 2949,
    "duration": "49:09"
-  },
-  {
-   "title": "PS6 DELAYED, HUGE GAME SEQUEL ANNOUNCED & MORE",
-   "url": "https://www.youtube.com/watch?v=kbeCAAypy-E",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-18T22:10:10.000Z",
-   "summary": "Click this link https://boot.dev/?promo=GAMERANX and use my code GAMERANX to get 25% off your first payment for boot.dev Thanks to Boot.dev for sponsoring this video! ~~SOURCES~~ PS6- delayed? https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/…",
-   "thumb": "https://i4.ytimg.com/vi/kbeCAAypy-E/hqdefault.jpg",
-   "id": "7655d58ac562",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 966,
-   "duration": "16:06"
   },
   {
    "title": "Preparing for Christmas With The Sharks | Shark Tank US | Shark Tank Global",
@@ -2709,28 +2730,7 @@
    "why": "0",
    "durationSec": 1318,
    "duration": "21:58"
-  },
-  {
-   "title": "Ana Kasparian Vs Nick Matau | Is Israel Committing Genocide in Gaza?",
-   "url": "https://www.youtube.com/watch?v=Ckvrpk2ZEhM",
-   "source": "Modern-Day Debate",
-   "feedId": "yt-modern-day-debate",
-   "type": "video",
-   "tags": [
-    "debates",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-09T19:12:57.000Z",
-   "summary": "We were honored to sponsor this debate, follow Uncensored America for more banger debates! https://www.youtube.com/@UncensoredAmerica Tickets to Nick Matau Vs Daniel Bannoura on Israel/Palestine at DEBATECON X in Dallas TX on February 20/21st:…",
-   "thumb": "https://i4.ytimg.com/vi/Ckvrpk2ZEhM/hqdefault.jpg",
-   "id": "6a39a756e2cd",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 6278,
-   "duration": "1:44:38"
   }
  ],
- "contentHash": "4d7d3cbe3500"
+ "contentHash": "1222d2d13a3c"
 }
