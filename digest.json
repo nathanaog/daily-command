@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T01:33:04.159Z",
+ "generated": "2026-12-24T10:37:39.679Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 101,
+  "items": 102,
   "duplicatesMerged": 0,
-  "lengthsKnown": 101,
-  "lengthLookups": 9,
+  "lengthsKnown": 102,
+  "lengthLookups": 2,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -512,7 +512,7 @@
    "name": "How Money Works",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UCkCGANrihzExmu9QiqZpPlQ",
     "title": "How Money Works",
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,52 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Weihnachten weltweit: Weihnachtsmann im Haifischbecken und auf der Eisenbahnbrücke",
+   "url": "https://www.youtube.com/watch?v=4dA94U-njKM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T06:00:21.000Z",
+   "summary": "Ob im Haifischbecken, auf einer Eisenbahnbrücke oder auf der Spitze eines Berges – der Weihnachtsmann ist einfach überall anzutreffen. Ohne Doppelgänger wäre das wohl kaum zu schaffen: In Kosovo sind gleich 4.000 Weihnachtsmänner am Start. Alle aktuellen Informationen, weitere…",
+   "thumb": "https://i1.ytimg.com/vi/4dA94U-njKM/hqdefault.jpg",
+   "id": "f4e198039e63",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 83,
+   "duration": "1:23"
+  },
+  {
+   "title": "The Top 1% 'WAS' Keeping Consumerism Alive",
+   "url": "https://www.youtube.com/watch?v=H6As3MoXuII",
+   "source": "How Money Works",
+   "feedId": "yt-how-money-works",
+   "type": "video",
+   "tags": [
+    "finance",
+    "business",
+    "listen"
+   ],
+   "published": "2026-12-24T03:40:18.000Z",
+   "summary": "Taking care of your health just got easier – start here with Zocdoc: https://zocdoc.com/hmw #sponsored ------ Sign up for our FREE newsletter! - https://thiscouldhavebeenan.email/ Books we recommend - https://www.howmoneyworkslibrary.com/ Listen on Spotify -…",
+   "thumb": "https://i1.ytimg.com/vi/H6As3MoXuII/hqdefault.jpg",
+   "id": "85b41adc921b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 916,
+   "duration": "15:16"
+  },
   {
    "title": "It’s somehow f***ing real.",
    "url": "https://www.youtube.com/watch?v=ImlSGVJy3hw",
@@ -764,9 +806,9 @@
    "summary": "Luke discusses Karoline Leavitt's recent Fox New appearance. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i2.ytimg.com/vi/AN3X_8f9rWU/hqdefault.jpg",
    "id": "5366cc53f448",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 589,
    "duration": "9:49"
   },
@@ -785,9 +827,9 @@
    "summary": "Try Wispr Flow for free: ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@coldfusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
    "thumb": "https://i4.ytimg.com/vi/31-bhwAcNe0/hqdefault.jpg",
    "id": "1a50f9496485",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1175,
    "duration": "19:35"
   },
@@ -806,9 +848,9 @@
    "summary": "Die einen fiebern Weihnachten entgegen und sprechen von der vielleicht schönsten Zeit des Jahres, freuen sich auf die gemeinsamen Tage mit der Familie. Bei anderen bleibt dieses Hochgefühl aus – zum Beispiel, weil sie niemanden haben, mit dem sie feiern können. Aber auch für…",
    "thumb": "https://i3.ytimg.com/vi/R8LGVa4e8Dk/hqdefault.jpg",
    "id": "c3e05483ad07",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 106,
    "duration": "1:46"
   },
@@ -827,9 +869,9 @@
    "summary": "Bei einem erneuten Testflug der Riesen-Rakete Starship des Raumfahrtunternehmens SpaceX von Elon Musk ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt. Erstmals wurden beide Raketenstufen wieder eingefangen. Das Starship landete planmäßig am…",
    "thumb": "https://i3.ytimg.com/vi/fKSvFC4XeKQ/hqdefault.jpg",
    "id": "0940f35e2ea4",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 94,
    "duration": "1:34"
   },
@@ -848,9 +890,9 @@
    "summary": "Nach Informationen des MDR in Sachsen-Anhalt soll der ehemalige NRW-Chef der inzwischen aufgelösten AfD-Jugendorganisation Junge Alternative das Büro von Justizminister Bennet Brämer (AfD) leiten. Zuerst hatte der Spiegel darüber berichtet. Eine Bestätigung des…",
    "thumb": "https://i2.ytimg.com/vi/56ZwavJfL2I/hqdefault.jpg",
    "id": "2bbcbcbc6e71",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 123,
    "duration": "2:03"
   },
@@ -867,32 +909,11 @@
    "summary": "Video game trends come and go, but a select few stick around and age poorly. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:24 Number 10 3:21 Number 9 5:21 Number 8 7:08 Number 7 8:48 Number 6 11:05 Number 5 13:33 Number 4 16:02 Number 3…",
    "thumb": "https://i1.ytimg.com/vi/0znYrVLj4LA/hqdefault.jpg",
    "id": "df1504a24996",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1322,
    "duration": "22:02"
-  },
-  {
-   "title": "Dejan Soskic soll Serbiens Premierminister werden: Das sind seine Standpunkte",
-   "url": "https://www.youtube.com/watch?v=PfeZDxtZGCI",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-23T20:03:09.000Z",
-   "summary": "Bis in die frühen Morgenstunden hatten die Abgeordneten der Studentischen Liste gemeinsam mit Vertretern der Studentenplena der verschiedenen Fakultäten getagt und am Ende Dejan Soskic als Kandidaten für das Amt des serbischen Ministerpräsidenten bestimmt. Es gab vier…",
-   "thumb": "https://i1.ytimg.com/vi/PfeZDxtZGCI/hqdefault.jpg",
-   "id": "b26a184fcaa6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 349,
-   "duration": "5:49"
   },
   {
    "title": "An Interview with a Very Important Beauty Guru (ft. Katya) | Very Important People [Full Episode]",
@@ -907,9 +928,9 @@
    "summary": "Vic interviews beauty entrepreneur Linda Elizabeth Marie Braintree (Katya Zamolodchikova) and explores the world of cosmetics. Content Warning: Emetophobia (Regurgitation) - [3:39-3:44, 6:39-7:08] Misophonia (Extended eating sounds) - [6:19-7:02] Comedic Reference to…",
    "thumb": "https://i3.ytimg.com/vi/z2Q_ojrBN7w/hqdefault.jpg",
    "id": "9cc5d1ae0984",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 901,
    "duration": "15:01"
   },
@@ -927,9 +948,9 @@
    "summary": "Become an Easy German member to get interactive worksheets, chat with us and much more: https://easygerman.link/membership_1hour --- LEARN MORE GERMAN WITH US: 💡 JOIN OUR COMMUNITY: https://www.easygerman.org/membership 🎧 LISTEN TO OUR PODCAST: http://www.easygerman.fm 📬…",
    "thumb": "https://i3.ytimg.com/vi/N6nCMvY7br0/hqdefault.jpg",
    "id": "39eb33f66fa8",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3448,
    "duration": "57:28"
   },
@@ -947,9 +968,9 @@
    "summary": "Lewis Goodall takes on LBC callers who disagree with his take that young people in Britain have it harder than pensioners. 00:00 | Lewis Goodall on Britain's generational housing divide 01:33 | Elaine disputes Lewis' argument that young people have it harder 12:26 | Jim argues…",
    "thumb": "https://i2.ytimg.com/vi/eCogK0OMqUA/hqdefault.jpg",
    "id": "08f1d319ab79",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1693,
    "duration": "28:13"
   },
@@ -967,9 +988,9 @@
    "summary": "Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok:…",
    "thumb": "https://i3.ytimg.com/vi/b9XoTEXoweY/hqdefault.jpg",
    "id": "36dbad5f9557",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3392,
    "duration": "56:32"
   },
@@ -987,9 +1008,9 @@
    "summary": "JP’s coverage of the recent killing of Jacky Liang on the NYC subway, which has led to a national media frenzy, public outcry, and protests/vigils across the country. Due to the sensitive nature of this coverage, we decided against making this a sponsored episode with a…",
    "thumb": "https://i2.ytimg.com/vi/9PTfGiYroqI/hqdefault.jpg",
    "id": "af225be18e27",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1907,
    "duration": "31:47"
   },
@@ -1007,9 +1028,9 @@
    "summary": "Start using Ahrefs' forever-free SEO tools at https://ahrefs.com/free #sponsored #ahrefspartner 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe Sources:…",
    "thumb": "https://i3.ytimg.com/vi/6wO5VvmwlLY/hqdefault.jpg",
    "id": "84ef3c644828",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1287,
    "duration": "21:27"
   },
@@ -1027,9 +1048,9 @@
    "summary": "Click this link https://boot.dev/?promo=HALFASINTERESTING and use my code HALFASINTERESTING to get 25% off your first payment for boot.dev Suggest a video: http://halfasinteresting.com/suggest Follow Sam from Half as Interesting on Instagram:…",
    "thumb": "https://i1.ytimg.com/vi/hhLw2Il8z4E/hqdefault.jpg",
    "id": "4f341e065310",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 504,
    "duration": "8:24"
   },
@@ -1047,9 +1068,9 @@
    "summary": "LBC's Alan Zycinski hits the streets of Scotland to find out why so many Americans are leaving the US for Britain. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #usnews #uknews #trump #donaldtrump #america #expat #immigration #LBC…",
    "thumb": "https://i4.ytimg.com/vi/73QfvL7zjcw/hqdefault.jpg",
    "id": "aaa251492324",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 506,
    "duration": "8:26"
   },
@@ -2732,5 +2753,5 @@
    "duration": "21:58"
   }
  ],
- "contentHash": "1222d2d13a3c"
+ "contentHash": "ff7d71ef715e"
 }
