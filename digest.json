@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T01:25:53.211Z",
+ "generated": "2026-12-25T10:45:29.458Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 99,
+  "items": 98,
   "duplicatesMerged": 0,
-  "lengthsKnown": 99,
-  "lengthLookups": 3,
+  "lengthsKnown": 98,
+  "lengthLookups": 1,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -213,7 +213,7 @@
    "name": "TLDR News",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
@@ -658,7 +658,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
@@ -667,18 +667,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
    "name": "r/slaythespire",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,31 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Betrieb in Opernhaus in Kiew wieder aufgenommen",
+   "url": "https://www.youtube.com/watch?v=-0JrOBE4qv4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-25T06:00:11.000Z",
+   "summary": "Seit Jahren prägen Einschläge von Raketen und Drohnen den Alltag der Menschen in der Ukraine. Anfang Dezember schlug eine Kamikazedrohne unmittelbar vor der Nationaloper in Kiew ein. Der Betrieb von Oper und Ballett konnte aber rechtzeitig vor Weihnachten wieder aufgenommen…",
+   "thumb": "https://i2.ytimg.com/vi/-0JrOBE4qv4/hqdefault.jpg",
+   "id": "c342e21b9874",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 167,
+   "duration": "2:47"
+  },
   {
    "title": "Obama BROKE HIM!",
    "url": "https://www.youtube.com/watch?v=4QpY9VO04Ns",
@@ -743,9 +764,9 @@
    "summary": "Luke discusses Chris Murphy's recovery updates. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i3.ytimg.com/vi/Ve6D9AKR1B4/hqdefault.jpg",
    "id": "1b47a14fa39a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 357,
    "duration": "5:57"
   },
@@ -764,9 +785,9 @@
    "summary": "tagesschau 20:00 Uhr Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu halten, Schleppendes Weihnachtsgeschäft für den Einzelhandel, Starkregen und Überflutungen in mehreren Ländern Südamerikas, In Bethlehem wird wieder Weihnachten gefeiert,…",
    "thumb": "https://i3.ytimg.com/vi/vBg1s7t7iTI/hqdefault.jpg",
    "id": "59afe2012650",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 958,
    "duration": "15:58"
   },
@@ -784,9 +805,9 @@
    "summary": "Luke discusses Jillian Michaels' review of an old Stephen A. Smith clip. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
    "thumb": "https://i3.ytimg.com/vi/JwVV5bxj8Po/hqdefault.jpg",
    "id": "b69fbdcd773e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1336,
    "duration": "22:16"
   },
@@ -804,9 +825,9 @@
    "summary": "Three Texas cousins, Jennifer Couch, Amberly Hall and Kristy Moore, bring The Holiball to the Tank, oversized inflatable Christmas ornaments designed to bring big holiday cheer without taking up all the storage space. After generating $171,000 in sales, they're seeking $150,000…",
    "thumb": "https://i4.ytimg.com/vi/3GEnTtH_OUU/hqdefault.jpg",
    "id": "a36e4183f5c6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 528,
    "duration": "8:48"
   },
@@ -825,9 +846,9 @@
    "summary": "https://killtonylive.com/ KILL TONY LIVE IS BACK FOR NEW YEAR'S EVE 2026 Join us with a Kill Tony LIVE livestream ticket for December 31, 2026! Grab a standard livestream ticket, The Bundle of Destiny (including a ticket to the livestream and show t-shirt/hat/can cooler…",
    "thumb": "https://i1.ytimg.com/vi/pFnO6TiqfgI/hqdefault.jpg",
    "id": "233ab5a0c78c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 846,
    "duration": "14:06"
   },
@@ -845,9 +866,9 @@
    "summary": "If you're looking to bring the natural feel of handwriting to your iPad, check out Paperlike here: https://paperlike.com/levi/2612 To see the rest of our 2027 predictions, join our Patreon: https://www.patreon.com/c/LeviHildebrand Subscribe!…",
    "thumb": "https://i1.ytimg.com/vi/8fLbZEkXgoo/hqdefault.jpg",
    "id": "34e5db4f4eb6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2575,
    "duration": "42:55"
   },
@@ -865,9 +886,9 @@
    "summary": "Iain Dale is joined by Labour MP Danny Beales, columnist Zoe Williams, Reform mayoral candidate Laila Cunningham, and PR expert Tom Skinner to debate all things politics and current affairs. 00:00 | Is Burnham too relaxed about running the country? 07:18 | Reopening the Brexit…",
    "thumb": "https://i4.ytimg.com/vi/oluXwgzuazs/hqdefault.jpg",
    "id": "5ea58a8a2db1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1806,
    "duration": "30:06"
   },
@@ -884,9 +905,9 @@
    "summary": "Video game companies can ruin their reputation with one bad game or years of small mistakes that add up. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:28 Number 10 3:55 Number 9 6:43 Number 8 8:31 Number 7 10:42 Number 6 12:29 Number 5…",
    "thumb": "https://i1.ytimg.com/vi/8vRvKvrM9Lo/hqdefault.jpg",
    "id": "471b9b5b4215",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1413,
    "duration": "23:33"
   },
@@ -904,9 +925,9 @@
    "summary": "How dangerous is artificial intelligence becoming, and how fast? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 The Economist’s Zanny Minton Beddoes, Alex Hern, Charlotte Howard and Robert Guest look at AI risks, the progress of the past year, American…",
    "thumb": "https://i3.ytimg.com/vi/NcjogL087yU/hqdefault.jpg",
    "id": "454841ae50a0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 599,
    "duration": "9:59"
   },
@@ -924,9 +945,9 @@
    "summary": "Andy Burnham delivered his Christmas message from a homeless charity in London, with the Prime Minister having pledged to end rough sleeping. Upon entering Downing Street, Mr Burnham said that he wanted to offer all rough sleepers a route into accommodation by December 25. In…",
    "thumb": "https://i2.ytimg.com/vi/a-MS5jJMwsY/hqdefault.jpg",
    "id": "9c7eb1ca393e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 535,
    "duration": "8:55"
   },
@@ -945,9 +966,9 @@
    "summary": "Für Christ:innen auf der ganzen Welt beginnen heute die Weihnachtsfeierlichkeiten. In Bethlehem im Westjordanland, dem Ort, an dem nach christlicher Überlieferung Jesus Christus geboren ist, versammelten sich bereits am Morgen Hunderte Menschen auf dem zentralen Platz vor der…",
    "thumb": "https://i3.ytimg.com/vi/v85t1IZIirY/hqdefault.jpg",
    "id": "a3d914f5caad",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 109,
    "duration": "1:49"
   },
@@ -966,9 +987,9 @@
    "summary": "Die letzten Geschäfte haben nun vor den Feiertagen geschlossen. Damit endet eine Adventszeit, die nach Aussagen des Einzelhandelsverband für viele Händler:innen enttäuschend war. Das Weihnachtsgeschäft sei von Anfang an nur schleppend verlaufen. Die politischen und…",
    "thumb": "https://i4.ytimg.com/vi/oUphLWsV-_4/hqdefault.jpg",
    "id": "7fe6d5330482",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 83,
    "duration": "1:23"
   },
@@ -986,9 +1007,9 @@
    "summary": "Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #simonmarks #artificialintelligence #ai #samaltman #openai #billgates #LBC LBC is the…",
    "thumb": "https://i2.ytimg.com/vi/1aiFYHiADNo/hqdefault.jpg",
    "id": "2dc02586376a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 453,
    "duration": "7:33"
   },
@@ -1012,27 +1033,6 @@
    "why": "0",
    "durationSec": 92,
    "duration": "1:32"
-  },
-  {
-   "title": "Wie sich an Weihnachten Konflikte vermeiden lassen – Tipps aus der Fußgängerzone",
-   "url": "https://www.youtube.com/watch?v=4fBoKBOe500",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-24T12:00:33.000Z",
-   "summary": "Wie sich Konflikte an Weihnachten vermeiden lassen – Tipps aus der Fußgängerzone und von der Kommunikationstrainerin. Alle aktuellen Informationen, weitere Nachrichten und tagesschau24 im Livestream: https://www.tagesschau.de/ Alle Sendungen, Livestreams, Dokumentationen und…",
-   "thumb": "https://i1.ytimg.com/vi/4fBoKBOe500/hqdefault.jpg",
-   "id": "143e69f0f5f6",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 156,
-   "duration": "2:36"
   },
   {
    "title": "The Top 1% 'WAS' Keeping Consumerism Alive",
@@ -1175,7 +1175,7 @@
    "duration": "57:28"
   },
   {
-   "title": "Lewis Goodall takes on pensioners over Britain's generational inequality",
+   "title": "Lewis Goodall debates pensioners on generational inequality",
    "url": "https://www.youtube.com/watch?v=eCogK0OMqUA",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -2672,28 +2672,7 @@
    "why": "0",
    "durationSec": 1159,
    "duration": "19:19"
-  },
-  {
-   "title": "Westminster Is Collapsing. Can It Be Saved?",
-   "url": "https://www.youtube.com/watch?v=cQ0Yo9KpipI",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-11T10:30:07.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 In this video, we’re going to explain what MPs have voted for regarding…",
-   "thumb": "https://i4.ytimg.com/vi/cQ0Yo9KpipI/hqdefault.jpg",
-   "id": "ca3f9c269c99",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 519,
-   "duration": "8:39"
   }
  ],
- "contentHash": "c55b70149abf"
+ "contentHash": "4048f64fdbbb"
 }
