@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:54:19.609Z",
+ "generated": "2026-12-25T01:25:53.211Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 99,
   "duplicatesMerged": 0,
   "lengthsKnown": 99,
-  "lengthLookups": 13,
+  "lengthLookups": 3,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,7 +658,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
@@ -669,16 +667,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
    "name": "r/slaythespire",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +709,67 @@
   }
  ],
  "items": [
+  {
+   "title": "Obama BROKE HIM!",
+   "url": "https://www.youtube.com/watch?v=4QpY9VO04Ns",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-25T00:30:19.000Z",
+   "summary": "Luke discusses Ben Shapiro calling Obama a racist. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i1.ytimg.com/vi/4QpY9VO04Ns/hqdefault.jpg",
+   "id": "965771241a00",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 775,
+   "duration": "12:55"
+  },
+  {
+   "title": "Mitch McConnell, PLEASE WATCH THIS!",
+   "url": "https://www.youtube.com/watch?v=Ve6D9AKR1B4",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-24T21:30:28.000Z",
+   "summary": "Luke discusses Chris Murphy's recovery updates. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i3.ytimg.com/vi/Ve6D9AKR1B4/hqdefault.jpg",
+   "id": "1b47a14fa39a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 357,
+   "duration": "5:57"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 24.12.2026",
+   "url": "https://www.youtube.com/watch?v=vBg1s7t7iTI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-24T19:31:02.000Z",
+   "summary": "tagesschau 20:00 Uhr Waffenruhe im russischen Angriffskrieg gegen die Ukraine scheint weitgehend zu halten, Schleppendes Weihnachtsgeschäft für den Einzelhandel, Starkregen und Überflutungen in mehreren Ländern Südamerikas, In Bethlehem wird wieder Weihnachten gefeiert,…",
+   "thumb": "https://i3.ytimg.com/vi/vBg1s7t7iTI/hqdefault.jpg",
+   "id": "59afe2012650",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 958,
+   "duration": "15:58"
+  },
   {
    "title": "This is just humiliating",
    "url": "https://www.youtube.com/watch?v=JwVV5bxj8Po",
@@ -946,9 +1007,9 @@
    "summary": "Seit 1997 war tagesschau24 on air, zunächst unter dem Namen Eins Extra. Nachrichten in tagesschau-Qualität rund um die Uhr. Doch damit ist nun Schluss. Hintergrund ist der Reformstaatsvertrag, der ARD und ZDF zur Halbierung ihres TV-Spartenangebots verpflichtet. Doch…",
    "thumb": "https://i3.ytimg.com/vi/zGqz3v_RN_M/hqdefault.jpg",
    "id": "b2a14d04b0a9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 92,
    "duration": "1:32"
   },
@@ -967,32 +1028,11 @@
    "summary": "Wie sich Konflikte an Weihnachten vermeiden lassen – Tipps aus der Fußgängerzone und von der Kommunikationstrainerin. Alle aktuellen Informationen, weitere Nachrichten und tagesschau24 im Livestream: https://www.tagesschau.de/ Alle Sendungen, Livestreams, Dokumentationen und…",
    "thumb": "https://i1.ytimg.com/vi/4fBoKBOe500/hqdefault.jpg",
    "id": "143e69f0f5f6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 156,
-   "duration": "2:36"
-  },
-  {
-   "title": "Weihnachten weltweit: Weihnachtsmann im Haifischbecken und auf der Eisenbahnbrücke",
-   "url": "https://www.youtube.com/watch?v=4dA94U-njKM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-24T06:00:21.000Z",
-   "summary": "Ob im Haifischbecken, auf einer Eisenbahnbrücke oder auf der Spitze eines Berges – der Weihnachtsmann ist einfach überall anzutreffen. Ohne Doppelgänger wäre das wohl kaum zu schaffen: In Kosovo sind gleich 4.000 Weihnachtsmänner am Start. Alle aktuellen Informationen, weitere…",
-   "thumb": "https://i1.ytimg.com/vi/4dA94U-njKM/hqdefault.jpg",
-   "id": "f4e198039e63",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 83,
-   "duration": "1:23"
+   "durationSec": 156,
+   "duration": "2:36"
   },
   {
    "title": "The Top 1% 'WAS' Keeping Consumerism Alive",
@@ -1293,26 +1333,6 @@
    "duration": "18:41"
   },
   {
-   "title": "It’s even more humiliating than you think",
-   "url": "https://www.youtube.com/watch?v=LqJEyjkO58M",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T22:55:10.000Z",
-   "summary": "Luke discusses Lauren Boebert's post-Congress plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram…",
-   "thumb": "https://i1.ytimg.com/vi/LqJEyjkO58M/hqdefault.jpg",
-   "id": "05c29a870eb3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 784,
-   "duration": "13:04"
-  },
-  {
    "title": "What It Takes to Run the World's Largest Christmas Store",
    "url": "https://www.youtube.com/watch?v=D5GBTepZjt4",
    "source": "The Hustle",
@@ -1330,26 +1350,6 @@
    "why": "0",
    "durationSec": 659,
    "duration": "10:59"
-  },
-  {
-   "title": "OMG: Scott Jennings VISIBLY RATTLED as Kaitlan Collins EXPOSES HIM!",
-   "url": "https://www.youtube.com/watch?v=q4FljbPZfSw",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-22T20:55:38.000Z",
-   "summary": "Luke discusses Scott Jennings' take on Trump's presidential library plans. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/q4FljbPZfSw/hqdefault.jpg",
-   "id": "9e0e570973a0",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 943,
-   "duration": "15:43"
   },
   {
    "title": "THE GOOD LIARS 2026",
@@ -1613,7 +1613,7 @@
    "duration": "12:02"
   },
   {
-   "title": "I read 150 cracker jokes. Here's how many times I laughed.",
+   "title": "Do expensive Christmas crackers have better jokes?",
    "url": "https://www.youtube.com/watch?v=QLiVi1JX7Rk",
    "source": "Chris Spargo",
    "feedId": "yt-chris-spargo",
@@ -2695,5 +2695,5 @@
    "duration": "8:39"
   }
  ],
- "contentHash": "7be884cf0168"
+ "contentHash": "c55b70149abf"
 }
