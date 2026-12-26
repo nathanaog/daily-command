@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T10:15:29.209Z",
+ "generated": "2026-12-26T17:43:40.086Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 94,
+  "items": 92,
   "duplicatesMerged": 0,
-  "lengthsKnown": 94,
-  "lengthLookups": 1,
+  "lengthsKnown": 92,
+  "lengthLookups": 6,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -122,7 +122,7 @@
    "name": "Patrick Boyle",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "resolved": {
     "channelId": "UCASM0cgfkJxQ1ICmRilfHLw",
     "title": "Patrick Boyle",
@@ -395,7 +395,7 @@
    "name": "The Economist",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
     "title": "The Economist",
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -682,12 +684,10 @@
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
@@ -696,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,132 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "This Invention Makes Curly Hair Styling Faster and Easier | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=v5X7y35A25c",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-26T17:29:51.000Z",
+   "summary": "Dawn Myers enters the Tank seeking $150,000 for 10% of Richualist, showcasing The Mint, a 3-in-1 styling tool designed for textured hair. With Mark Cuban and Emma Grede interested, will Dawn land a deal to take her invention to the next level? From Season 15, Episode 19 Watch…",
+   "thumb": "https://i3.ytimg.com/vi/v5X7y35A25c/hqdefault.jpg",
+   "id": "f382f8e38c6c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 709,
+   "duration": "11:49"
+  },
+  {
+   "title": "Betriebe in Not: Warum immer mehr Unternehmen Insolvenz anmelden",
+   "url": "https://www.youtube.com/watch?v=6Oeyh8pQYbM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-26T15:00:08.000Z",
+   "summary": "Rund 26.200 Unternehmen mussten 2026 in Deutschland bislang Insolvenz anmelden. Das bedeutet im Vergleich zum Vorjahr einen Anstieg um rund 9 Prozent. Dies sei der höchste Stand seit 14 Jahren. „Auch gesunde Unternehmen müssen teilweise aufgeben, weil die Rahmenbedingungen eben…",
+   "thumb": "https://i3.ytimg.com/vi/6Oeyh8pQYbM/hqdefault.jpg",
+   "id": "e81b8dd664b2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 180,
+   "duration": "3:00"
+  },
+  {
+   "title": "GTA 6: 30 Details That Go WAY Too Far",
+   "url": "https://www.youtube.com/watch?v=HFQ-nVgok_s",
+   "source": "GameRanx",
+   "feedId": "yt-gameranx",
+   "type": "video",
+   "tags": [
+    "gaming"
+   ],
+   "published": "2026-12-26T14:30:50.000Z",
+   "summary": "Rockstar went too far with this stuff. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:48 Number 30 1:16 Number 29 1:44 Number 28 2:31 Number 27 3:06 Number 26 4:07 Number 25 4:31 Number 24 4:55 Number 23 5:23 Number 22 6:12 Number 21 6:50…",
+   "thumb": "https://i1.ytimg.com/vi/HFQ-nVgok_s/hqdefault.jpg",
+   "id": "d6297c247900",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1397,
+   "duration": "23:17"
+  },
+  {
+   "title": "Russland greift Ukraine wieder an und verletzt finnischen Luftraum",
+   "url": "https://www.youtube.com/watch?v=Q7SeWHKY2rw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-26T12:19:14.000Z",
+   "summary": "Über Weihnachten herrschte in der Ukraine zwei Tage lang eine Waffenruhe. Schon eine Stunde, nachdem sie endete, schlugen in dem Land wieder russische Raketen ein. Neben Wohngebäuden wurde nach ukrainischen Angaben vor allem das Energiesystem getroffen. Es ist von schweren…",
+   "thumb": "https://i2.ytimg.com/vi/Q7SeWHKY2rw/hqdefault.jpg",
+   "id": "b8d4fe5cf99a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 148,
+   "duration": "2:28"
+  },
+  {
+   "title": "Studie: Es gibt „zwei Mietmärkte“ in Deutschland – mit unterschiedlicher Bezahlbarkeit",
+   "url": "https://www.youtube.com/watch?v=nOTOhpROxNc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-26T12:00:21.000Z",
+   "summary": "Mieter:innen und Immobilienkäufer:innen können in den kommenden Jahren mit milderen Preisanstiegen in Deutschland rechnen. Das Deutsche Institut für Wirtschaftsforschung (DIW) erwartet bis Ende 2029 einen Anstieg der Mieten und der Preise für Einfamilienhäuser um jeweils knapp…",
+   "thumb": "https://i3.ytimg.com/vi/nOTOhpROxNc/hqdefault.jpg",
+   "id": "d2013bbf66d1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 163,
+   "duration": "2:43"
+  },
+  {
+   "title": "The year according to Donald Trump",
+   "url": "https://www.youtube.com/watch?v=1v7r_iZsGLc",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-26T12:00:18.000Z",
+   "summary": "2026 has been busier than anyone could have predicted - and with so much going on, it's easy to have missed some of the madness. LBC's Henry Riley takes you through a rollercoaster year in 12 hectic minutes. How many of these moments do you remember...? 00:25 From Venezuela to…",
+   "thumb": "https://i2.ytimg.com/vi/1v7r_iZsGLc/hqdefault.jpg",
+   "id": "21775ed34cc5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 769,
+   "duration": "12:49"
+  },
   {
    "title": "Tonnenweise Essen im Müll: Dieser Verein rettet Lebensmittel",
    "url": "https://www.youtube.com/watch?v=SNnA6Osd2es",
@@ -869,69 +991,6 @@
    "why": "0",
    "durationSec": 1751,
    "duration": "29:11"
-  },
-  {
-   "title": "„Urbi et Orbi“: Papst Leo XIV. ruft an Weihnachten zu mehr Menschlichkeit auf",
-   "url": "https://www.youtube.com/watch?v=ibrNnKPkfqQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-25T16:27:20.000Z",
-   "summary": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft zu mehr Menschlichkeit aufgerufen. Er verwies auf Leid, Kälte und Hunger der Menschen in Kriegs- und Krisengebieten wie der Ukraine, dem Gazastreifen und dem Sudan. Zudem warnte das Oberhaupt der katholischen Kirche vor den…",
-   "thumb": "https://i2.ytimg.com/vi/ibrNnKPkfqQ/hqdefault.jpg",
-   "id": "2531ced809bc",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 122,
-   "duration": "2:02"
-  },
-  {
-   "title": "Allein im Hochgebirge: Warum junge Alpinisten am Berg scheitern",
-   "url": "https://www.youtube.com/watch?v=pscKEQWF-4c",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-25T16:00:11.000Z",
-   "summary": "Spektakuläre Bilder, atemberaubende Aussichten und jede Menge Likes: Auf TikTok wird das Bergsteigen gerade zum Trend. Immer mehr junge Menschen zieht es in die Höhe – und vor die Kamera. Doch zwischen Abenteuerlust und Selbstdarstellung liegt im Gebirge ein schmaler Grat. Und…",
-   "thumb": "https://i1.ytimg.com/vi/pscKEQWF-4c/hqdefault.jpg",
-   "id": "bc7869e0eca1",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 186,
-   "duration": "3:06"
-  },
-  {
-   "title": "Tote und Verletzte in der Ukraine trotz mit Russland vereinbarter Waffenruhe während der Feiertage",
-   "url": "https://www.youtube.com/watch?v=92N0gRRvaLU",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-25T15:30:53.000Z",
-   "summary": "Es ist der zweite und damit letzte Tag der zwischen Russland und der Ukraine anlässlich des Weihnachtsfestes vereinbarten Waffenruhe. Doch die gegenseitige Zusicherung, die Kämpfe ruhen zu lassen, ist brüchig. Beide Seiten melden Hunderte Verstöße. In der teils von Russland…",
-   "thumb": "https://i2.ytimg.com/vi/92N0gRRvaLU/hqdefault.jpg",
-   "id": "8ca88b18f920",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 103,
-   "duration": "1:43"
   },
   {
    "title": "PoliticsJOE Christmas Special 2026",
@@ -1191,26 +1250,6 @@
    "duration": "9:59"
   },
   {
-   "title": "Burnham puts homlessness pledge at heart of first Christmas message",
-   "url": "https://www.youtube.com/watch?v=a-MS5jJMwsY",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-24T14:45:34.000Z",
-   "summary": "Andy Burnham delivered his Christmas message from a homeless charity in London, with the Prime Minister having pledged to end rough sleeping. Upon entering Downing Street, Mr Burnham said that he wanted to offer all rough sleepers a route into accommodation by December 25. In…",
-   "thumb": "https://i2.ytimg.com/vi/a-MS5jJMwsY/hqdefault.jpg",
-   "id": "9c7eb1ca393e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 535,
-   "duration": "8:55"
-  },
-  {
    "title": "The Top 1% 'WAS' Keeping Consumerism Alive",
    "url": "https://www.youtube.com/watch?v=H6As3MoXuII",
    "source": "How Money Works",
@@ -1321,7 +1360,7 @@
     "listen"
    ],
    "published": "2026-12-23T18:00:25.000Z",
-   "summary": "Become an Easy German member to get interactive worksheets, chat with us and much more: https://easygerman.link/membership_1hour --- LEARN MORE GERMAN WITH US: 💡 JOIN OUR COMMUNITY: https://www.easygerman.org/membership 🎧 LISTEN TO OUR PODCAST: http://www.easygerman.fm 📬…",
+   "summary": "Become an Easy German member to get interactive worksheets, chat with us and much more: https://easygerman.link/membership_1hour ``` In this episode, you can practice your listening comprehension with a compilation of four of our most popular slow-paced conversations between…",
    "thumb": "https://i3.ytimg.com/vi/N6nCMvY7br0/hqdefault.jpg",
    "id": "39eb33f66fa8",
    "score": 0,
@@ -1577,7 +1616,7 @@
     "listen"
    ],
    "published": "2026-12-22T15:19:32.000Z",
-   "summary": "➡️ Protect your privacy on the network level with Cape at https://cape.co/hmw1226.Use code HOWMONEYWORKS33 at checkout for 33% off your first 6 months. ----- Type Ashton's Breakdown - https://youtu.be/eiymTzsZfoA?si=20g1RcAsFvS4sctn ----- Sign up for our FREE newsletter! -…",
+   "summary": "➡️ Protect your privacy on the network level with Cape at https://cape.co/hmw1226. Use code HOWMONEYWORKS33 at checkout for 33% off your first 6 months. ----- Type Ashton's Breakdown - https://youtu.be/eiymTzsZfoA?si=20g1RcAsFvS4sctn ----- Sign up for our FREE newsletter! -…",
    "thumb": "https://i1.ytimg.com/vi/dh_Q5ZrwD-w/hqdefault.jpg",
    "id": "c4d999b1f511",
    "score": 0,
@@ -1648,25 +1687,6 @@
    "why": "0",
    "durationSec": 7910,
    "duration": "2:11:50"
-  },
-  {
-   "title": "Could This Be the Most Ambitious RPG Ever?",
-   "url": "https://www.youtube.com/watch?v=_0nQVxHQl60",
-   "source": "GameRanx",
-   "feedId": "yt-gameranx",
-   "type": "video",
-   "tags": [
-    "gaming"
-   ],
-   "published": "2026-12-21T19:31:24.000Z",
-   "summary": "The Witcher 4 is in the works, and the developers clearly have big ambitions. Can this game live up to the hype? Let’s talk. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1",
-   "thumb": "https://i4.ytimg.com/vi/_0nQVxHQl60/hqdefault.jpg",
-   "id": "a47e3e23a62d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1490,
-   "duration": "24:50"
   },
   {
    "title": "I Bought Christmas Gifts From Fake AI Ads",
@@ -1985,26 +2005,6 @@
    "why": "0",
    "durationSec": 2075,
    "duration": "34:35"
-  },
-  {
-   "title": "They Turned a Car-Scratching Problem Into a $3M Business | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=61IIIdv9Fbc",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-19T17:29:52.000Z",
-   "summary": "Steven Graf and Zhach Pham enter the Tank seeking $300,000 for 7.5% of RigStrips, an innovative brand creating magnetic and adhesive strips that protect vehicles from scratches caused by skis, snowboards and fishing rods. From Season 16, Episode 2 Watch Shark Tank US Now:…",
-   "thumb": "https://i3.ytimg.com/vi/61IIIdv9Fbc/hqdefault.jpg",
-   "id": "60bee13e25f8",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 497,
-   "duration": "8:17"
   },
   {
    "title": "Burnham’s 10 Year Plan Explained",
@@ -2549,48 +2549,7 @@
    "why": "0",
    "durationSec": 1754,
    "duration": "29:14"
-  },
-  {
-   "title": "Putin's war in Ukraine is wrecking Russia | The Economist",
-   "url": "https://www.youtube.com/watch?v=VTf3PI3Gips",
-   "source": "The Economist",
-   "feedId": "yt-the-economist",
-   "type": "video",
-   "tags": [
-    "finance",
-    "business"
-   ],
-   "published": "2026-12-12T17:00:02.000Z",
-   "summary": "Russia’s war in Ukraine is the bloodiest in decades. Is Vladimir Putin losing his grip? Subscribe: https://www.youtube.com/@TheEconomist?sub_confirmation=1 Since September Ukraine has taken more ground than it has ceded on the front line. Russia is losing men faster than it can…",
-   "thumb": "https://i3.ytimg.com/vi/VTf3PI3Gips/hqdefault.jpg",
-   "id": "ab2a9964edcc",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 602,
-   "duration": "10:02"
-  },
-  {
-   "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
-   "url": "https://www.youtube.com/watch?v=Y75duRIVflM",
-   "source": "Patrick Boyle",
-   "feedId": "yt-patrick-boyle",
-   "type": "video",
-   "tags": [
-    "finance",
-    "education",
-    "listen"
-   ],
-   "published": "2026-12-12T12:33:08.000Z",
-   "summary": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark! Bitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually…",
-   "thumb": "https://i2.ytimg.com/vi/Y75duRIVflM/hqdefault.jpg",
-   "id": "a6bf1b1ccc1d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 2236,
-   "duration": "37:16"
   }
  ],
- "contentHash": "28ddfb255c42"
+ "contentHash": "e9f063b78006"
 }
