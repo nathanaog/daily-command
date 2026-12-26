@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:48:12.517Z",
+ "generated": "2026-12-26T01:18:10.348Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 95,
   "duplicatesMerged": 0,
   "lengthsKnown": 95,
-  "lengthLookups": 13,
+  "lengthLookups": 3,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +710,67 @@
  ],
  "items": [
   {
+   "title": "Visibly Annoyed MAGA Star SNAPS at His Wife in Awkward Podcast",
+   "url": "https://www.youtube.com/watch?v=9XeOGzm0Lvg",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-25T20:30:03.000Z",
+   "summary": "Luke discusses Benny Johnson's recent podcast with his wife. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i2.ytimg.com/vi/9XeOGzm0Lvg/hqdefault.jpg",
+   "id": "004007ac3fe5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 701,
+   "duration": "11:41"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 25.12.2026",
+   "url": "https://www.youtube.com/watch?v=3yvjNJ-Gxx0",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-25T19:20:28.000Z",
+   "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:20 Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten 2:31 Finnland wirft Russland Luftraumverletzung vor 3:16 Papst Leo XIV. ruft in Weihnachtsbotschaft zu mehr Menschlichkeit auf 5:33 Viele Tote bei Überschwemmungen und…",
+   "thumb": "https://i4.ytimg.com/vi/3yvjNJ-Gxx0/hqdefault.jpg",
+   "id": "4b8906ea79a9",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 534,
+   "duration": "8:54"
+  },
+  {
+   "title": "Simon Marks reacts to Donald Trump’s Christmas phone-in",
+   "url": "https://www.youtube.com/watch?v=LLCHgUtrGN0",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-25T19:00:09.000Z",
+   "summary": "Donald Trump took phone calls from children and members of the US military as part of an annual Christmas tradition. In lieu of an edition of his American Week, Simon Marks indulged himself by playing out a selection of highlights from the event, including the President being…",
+   "thumb": "https://i1.ytimg.com/vi/LLCHgUtrGN0/hqdefault.jpg",
+   "id": "2fe61a3ade7c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 484,
+   "duration": "8:04"
+  },
+  {
    "title": "A Christmas Special | Shark Tank US | Shark Tank Global",
    "url": "https://www.youtube.com/watch?v=z8aczYZK6f8",
    "source": "Shark Tank Global",
@@ -740,7 +801,7 @@
     "debates"
    ],
    "published": "2026-12-25T17:00:17.000Z",
-   "summary": "Create your Coinbase account today at https://coinbase.yt.link/rZPgDpF Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
+   "summary": "Create your Coinbase account today at https://coinbase.onelink.me/2ysS/jubilee1225 Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
    "thumb": "https://i3.ytimg.com/vi/ReIGTMQjfD0/hqdefault.jpg",
    "id": "3d33cb149911",
    "score": 1,
@@ -866,32 +927,11 @@
    "summary": "„Der Wanderer über dem Nebelmeer“ gehört zu den bekanntesten Kunstwerken der Hamburger Kunsthalle. Nun gibt es eine neue Debatte um Hamburgs weltbekanntes Bild. Der Deutschlandfunk formuliert in seinem Podcast „Tatort Kunst“ erhebliche Zweifel daran, dass wirklich Caspar David…",
    "thumb": "https://i4.ytimg.com/vi/S1z8vyPeOOw/hqdefault.jpg",
    "id": "18b764efa1b0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 203,
    "duration": "3:23"
-  },
-  {
-   "title": "„Krisen und Kriege angesprochen“ — ARD-Korrespondent zur Friedensbotschaft von Papst Leo XIV.",
-   "url": "https://www.youtube.com/watch?v=qLqJzlbGofE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-25T12:25:25.000Z",
-   "summary": "Papst Leo XIV. hat zu Weihnachten eine Botschaft der Hoffnung ausgesendet: Auch in schwierigen Zeiten sei Frieden möglich. Jeder Einzelne könne mit Liebe dazu beitragen, sagte er in seiner Predigt während der Christmette. Mehr zum Thema:…",
-   "thumb": "https://i2.ytimg.com/vi/qLqJzlbGofE/hqdefault.jpg",
-   "id": "2b8f9062d9c1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 109,
-   "duration": "1:49"
   },
   {
    "title": "PoliticsJOE Christmas Special 2026",
@@ -906,9 +946,9 @@
    "summary": "Happy Holidays. Ava and Seán grace your screens for a long conversation about nothing in particular. Wondering what to eat? Outraged by ticket prices? Don't have a kettle? Sit back and enjoy an hour of PoliticsJOE at Christmas. Like PoliticsJOE? We need your support:…",
    "thumb": "https://i3.ytimg.com/vi/fFntvZ34K3A/hqdefault.jpg",
    "id": "c014371607f1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2997,
    "duration": "49:57"
   },
@@ -926,9 +966,9 @@
    "summary": "Celebrate Christmas with Nick Ferrari and his panel of guests. Nick looks back at the year in politics with appearances from Angela Rayner, Sir James Cleverley and Sir Ed Davey. LBC’s Washington correspondent Simon Marks also pops in to round off the year in US politics. …and…",
    "thumb": "https://i3.ytimg.com/vi/26F-PlKkh-I/hqdefault.jpg",
    "id": "fd362181161d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 4454,
    "duration": "1:14:14"
   },
@@ -945,9 +985,9 @@
    "summary": "We have reacted to a fair bunch of The Desirable Truth's video before but we wanted to see the positive side of them and give credit where credit is due. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
    "thumb": "https://i2.ytimg.com/vi/9l4ZI4knHPo/hqdefault.jpg",
    "id": "692dc0a8b271",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1113,
    "duration": "18:33"
   },
@@ -964,9 +1004,9 @@
    "summary": "Martha Stewart had her Netflix documentary released back in 2024 but a little snippet of her interview made the rounds in the internet for a particular hypocritical moment of her life. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
    "thumb": "https://i2.ytimg.com/vi/m0QOTTJm7Ho/hqdefault.jpg",
    "id": "84a810580fdb",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 599,
    "duration": "9:59"
   },
@@ -1171,26 +1211,6 @@
    "duration": "8:55"
   },
   {
-   "title": "OpenAI boss makes urgent call for action on advanced AI | Simon Marks",
-   "url": "https://www.youtube.com/watch?v=1aiFYHiADNo",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-24T13:36:34.000Z",
-   "summary": "Simon Marks reacts as OpenAI boss Sam Altman urgently calls for government action on advanced AI. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #simonmarks #artificialintelligence #ai #samaltman #openai #billgates #LBC LBC is the…",
-   "thumb": "https://i2.ytimg.com/vi/1aiFYHiADNo/hqdefault.jpg",
-   "id": "2dc02586376a",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 453,
-   "duration": "7:33"
-  },
-  {
    "title": "The Top 1% 'WAS' Keeping Consumerism Alive",
    "url": "https://www.youtube.com/watch?v=H6As3MoXuII",
    "source": "How Money Works",
@@ -1232,26 +1252,6 @@
    "duration": "31:46"
   },
   {
-   "title": "Oh no, it’s happening",
-   "url": "https://www.youtube.com/watch?v=AN3X_8f9rWU",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-23T21:30:09.000Z",
-   "summary": "Luke discusses Karoline Leavitt's recent Fox New appearance. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/AN3X_8f9rWU/hqdefault.jpg",
-   "id": "5366cc53f448",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 589,
-   "duration": "9:49"
-  },
-  {
    "title": "Inside the $6.3 Billion Heist That Shook Crypto",
    "url": "https://www.youtube.com/watch?v=31-bhwAcNe0",
    "source": "ColdFusion",
@@ -1263,7 +1263,7 @@
     "listen"
    ],
    "published": "2026-12-23T20:24:38.000Z",
-   "summary": "Try Wispr Flow for free: https://ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@coldfusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
+   "summary": "Try Wispr Flow for free: https://ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! ColdFusion Music: https://www.youtube.com/@ColdFusionmusic http://burnwater.bandcamp.com ColdFusion Socials: https://discord.gg/coldfusion…",
    "thumb": "https://i4.ytimg.com/vi/31-bhwAcNe0/hqdefault.jpg",
    "id": "1a50f9496485",
    "score": 0,
@@ -2613,5 +2613,5 @@
    "duration": "1:03:03"
   }
  ],
- "contentHash": "ad29126755aa"
+ "contentHash": "d5aab015e3da"
 }
