@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T01:18:10.348Z",
+ "generated": "2026-12-26T10:15:29.209Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 95,
+  "items": 94,
   "duplicatesMerged": 0,
-  "lengthsKnown": 95,
-  "lengthLookups": 3,
+  "lengthsKnown": 94,
+  "lengthLookups": 1,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -421,7 +421,7 @@
    "name": "Kill Tony",
    "type": "youtube",
    "status": "ok",
-   "count": 5,
+   "count": 4,
    "resolved": {
     "channelId": "UCwzCMiicL-hBUzyjWiJaseg",
     "title": "Kill Tony",
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,16 +676,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-germany",
@@ -696,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,31 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Tonnenweise Essen im Müll: Dieser Verein rettet Lebensmittel",
+   "url": "https://www.youtube.com/watch?v=SNnA6Osd2es",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-26T06:00:19.000Z",
+   "summary": "Seit 2019 landen Jahr für Jahr etwa elf Millionen Tonnen Lebensmittelabfälle im Müll. Davon entfallen 58 Prozent auf private Haushalte, knapp 6,3 Millionen Tonnen. Die Gastronomie verursacht 16 Prozent, die Lebensmittelverarbeitung 17, der Handel sieben und die Landwirtschaft…",
+   "thumb": "https://i4.ytimg.com/vi/SNnA6Osd2es/hqdefault.jpg",
+   "id": "3ebf7df7f042",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 579,
+   "duration": "9:39"
+  },
   {
    "title": "Visibly Annoyed MAGA Star SNAPS at His Wife in Awkward Podcast",
    "url": "https://www.youtube.com/watch?v=9XeOGzm0Lvg",
@@ -723,9 +744,9 @@
    "summary": "Luke discusses Benny Johnson's recent podcast with his wife. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i2.ytimg.com/vi/9XeOGzm0Lvg/hqdefault.jpg",
    "id": "004007ac3fe5",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 701,
    "duration": "11:41"
   },
@@ -744,9 +765,9 @@
    "summary": "tagesschau 20:00 Uhr 0:00 Guten Abend 0:20 Waffenruhe zwischen Ukraine und Russland weitgehend eingehalten 2:31 Finnland wirft Russland Luftraumverletzung vor 3:16 Papst Leo XIV. ruft in Weihnachtsbotschaft zu mehr Menschlichkeit auf 5:33 Viele Tote bei Überschwemmungen und…",
    "thumb": "https://i4.ytimg.com/vi/3yvjNJ-Gxx0/hqdefault.jpg",
    "id": "4b8906ea79a9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 534,
    "duration": "8:54"
   },
@@ -764,9 +785,9 @@
    "summary": "Donald Trump took phone calls from children and members of the US military as part of an annual Christmas tradition. In lieu of an edition of his American Week, Simon Marks indulged himself by playing out a selection of highlights from the event, including the President being…",
    "thumb": "https://i1.ytimg.com/vi/LLCHgUtrGN0/hqdefault.jpg",
    "id": "2fe61a3ade7c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 484,
    "duration": "8:04"
   },
@@ -784,9 +805,9 @@
    "summary": "The holiday spirit has arrived in the Tank! The Sharks celebrate Christmas with festive surprises, seasonal cheer, and a special look at the entrepreneurs bringing their big ideas to the table. 00:00 - Tipsy Elves 09:23 - Hoppy Paws 19:56 - Sealed by Santa 30:54 - Hire Santa…",
    "thumb": "https://i3.ytimg.com/vi/z8aczYZK6f8/hqdefault.jpg",
    "id": "e8fcc6c1eb9e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 3522,
    "duration": "58:42"
   },
@@ -804,9 +825,9 @@
    "summary": "Create your Coinbase account today at https://coinbase.onelink.me/2ysS/jubilee1225 Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram:…",
    "thumb": "https://i3.ytimg.com/vi/ReIGTMQjfD0/hqdefault.jpg",
    "id": "3d33cb149911",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 5886,
    "duration": "1:38:06"
   },
@@ -823,9 +844,9 @@
    "summary": "Gameplay revealed for a long awaited survival game sequel, insane Star Wars game mods, Mass Effect leaks, and the Zelda movie trailer round out a week full of gaming news. ~~SOURCES~~ The Long Dark sequel gameplay revealed https://www.youtube.com/watch?v=KdKa-Pw_rzM Star Wars…",
    "thumb": "https://i2.ytimg.com/vi/EscdXEM9VaQ/hqdefault.jpg",
    "id": "1f1bfbe2932c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 910,
    "duration": "15:10"
   },
@@ -843,9 +864,9 @@
    "summary": "The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, but warned against allowing the “white heat of technology” to eclipse the “light of humanity”. 00:00 Simon Marks' immediate reaction to the…",
    "thumb": "https://i4.ytimg.com/vi/ssV4K7wIlk4/hqdefault.jpg",
    "id": "ca1dcee9c5e9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1751,
    "duration": "29:11"
   },
@@ -864,9 +885,9 @@
    "summary": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft zu mehr Menschlichkeit aufgerufen. Er verwies auf Leid, Kälte und Hunger der Menschen in Kriegs- und Krisengebieten wie der Ukraine, dem Gazastreifen und dem Sudan. Zudem warnte das Oberhaupt der katholischen Kirche vor den…",
    "thumb": "https://i2.ytimg.com/vi/ibrNnKPkfqQ/hqdefault.jpg",
    "id": "2531ced809bc",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 122,
    "duration": "2:02"
   },
@@ -885,9 +906,9 @@
    "summary": "Spektakuläre Bilder, atemberaubende Aussichten und jede Menge Likes: Auf TikTok wird das Bergsteigen gerade zum Trend. Immer mehr junge Menschen zieht es in die Höhe – und vor die Kamera. Doch zwischen Abenteuerlust und Selbstdarstellung liegt im Gebirge ein schmaler Grat. Und…",
    "thumb": "https://i1.ytimg.com/vi/pscKEQWF-4c/hqdefault.jpg",
    "id": "bc7869e0eca1",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 186,
    "duration": "3:06"
   },
@@ -906,32 +927,11 @@
    "summary": "Es ist der zweite und damit letzte Tag der zwischen Russland und der Ukraine anlässlich des Weihnachtsfestes vereinbarten Waffenruhe. Doch die gegenseitige Zusicherung, die Kämpfe ruhen zu lassen, ist brüchig. Beide Seiten melden Hunderte Verstöße. In der teils von Russland…",
    "thumb": "https://i2.ytimg.com/vi/92N0gRRvaLU/hqdefault.jpg",
    "id": "8ca88b18f920",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 103,
-   "duration": "1:43"
-  },
-  {
-   "title": "Caspar David Friedrich: Malte er wirklich den berühmten Wanderer?",
-   "url": "https://www.youtube.com/watch?v=S1z8vyPeOOw",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-25T13:00:14.000Z",
-   "summary": "„Der Wanderer über dem Nebelmeer“ gehört zu den bekanntesten Kunstwerken der Hamburger Kunsthalle. Nun gibt es eine neue Debatte um Hamburgs weltbekanntes Bild. Der Deutschlandfunk formuliert in seinem Podcast „Tatort Kunst“ erhebliche Zweifel daran, dass wirklich Caspar David…",
-   "thumb": "https://i4.ytimg.com/vi/S1z8vyPeOOw/hqdefault.jpg",
-   "id": "18b764efa1b0",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 203,
-   "duration": "3:23"
+   "durationSec": 103,
+   "duration": "1:43"
   },
   {
    "title": "PoliticsJOE Christmas Special 2026",
@@ -2590,28 +2590,7 @@
    "why": "0",
    "durationSec": 2236,
    "duration": "37:16"
-  },
-  {
-   "title": "KT: Behind the Tape (Ep: 797 Joe Derosa + Heidi)",
-   "url": "https://www.youtube.com/watch?v=4JvaqhSSNmU",
-   "source": "Kill Tony",
-   "feedId": "yt-kill-tony",
-   "type": "video",
-   "tags": [
-    "comedy",
-    "standup",
-    "listen"
-   ],
-   "published": "2026-12-12T02:51:32.000Z",
-   "summary": "An exclusive, behind-the-scenes look from KT Episode 797 Joe Derosa + Heidi Joe Derosa, Heidi, Tim Butterly, Pat O'Neill, Myles Johnson, Martin Phillips, D Madness, Michael A. Gonzales, Jon Deas, Matthew Muehling, Grooveline Horns, Joe White, Troy Conrad, Monica Parciak, Colt…",
-   "thumb": "https://i1.ytimg.com/vi/4JvaqhSSNmU/hqdefault.jpg",
-   "id": "d4ec791de1a5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 3783,
-   "duration": "1:03:03"
   }
  ],
- "contentHash": "d5aab015e3da"
+ "contentHash": "28ddfb255c42"
 }
