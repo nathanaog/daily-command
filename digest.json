@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T05:57:41.278Z",
+ "generated": "2026-12-27T13:34:51.309Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
-  "ok": 0,
-  "items": 0,
+  "ok": 47,
+  "items": 90,
   "duplicatesMerged": 0,
-  "lengthsKnown": 0,
-  "lengthLookups": 0,
+  "lengthsKnown": 90,
+  "lengthLookups": 90,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -17,659 +17,612 @@
    "id": "yt-map-men",
    "name": "Map Men",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCbbQalJ4OaC0oQ0AqRaOJ9g",
     "title": "Map Men",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFbbQalJ4OaC0oQ0AqRaOJ9g"
   },
   {
    "id": "yt-jubilee",
    "name": "Jubilee",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCJjSDX-jUChzOEyok9XYRJQ",
     "title": "Jubilee",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFJjSDX-jUChzOEyok9XYRJQ"
   },
   {
    "id": "yt-lbc",
    "name": "LBC",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCb1Ti1WKPauPpXkYKVHNpsw",
     "title": "LBC",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFb1Ti1WKPauPpXkYKVHNpsw"
   },
   {
    "id": "yt-chris-spargo",
    "name": "Chris Spargo",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCTzkxNEnbdvbBlgYl_W9daw",
     "title": "Chris Spargo",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFTzkxNEnbdvbBlgYl_W9daw"
   },
   {
    "id": "yt-flashgitz",
    "name": "Flashgitz",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCNnKprAG-MWLsk-GsbsC2BA",
     "title": "Flashgitz",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNnKprAG-MWLsk-GsbsC2BA"
   },
   {
    "id": "yt-the-good-liars",
    "name": "The Good Liars",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 3,
    "resolved": {
     "channelId": "UCUNOwz9KTDIhhTTN3_ptUDA",
     "title": "The Good Liars",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFUNOwz9KTDIhhTTN3_ptUDA"
   },
   {
    "id": "yt-easy-german",
    "name": "Easy German",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 3,
    "resolved": {
     "channelId": "UCbxb2fqe9oNgglAoYqsYOtQ",
     "title": "Easy German",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFbxb2fqe9oNgglAoYqsYOtQ"
   },
   {
    "id": "yt-pleasant-green",
    "name": "Pleasant Green",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCAPrhJwVweWZA8GEPoClSdw",
     "title": "Pleasant Green",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFAPrhJwVweWZA8GEPoClSdw"
   },
   {
    "id": "yt-patrick-boyle",
    "name": "Patrick Boyle",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCASM0cgfkJxQ1ICmRilfHLw",
     "title": "Patrick Boyle",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFASM0cgfkJxQ1ICmRilfHLw"
   },
   {
    "id": "yt-last-week-tonight",
    "name": "Last Week Tonight",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UC3XTzVzaHQEd30rQbuvCtTQ",
     "title": "LastWeekTonight",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF3XTzVzaHQEd30rQbuvCtTQ"
   },
   {
    "id": "yt-billy-on-the-street",
    "name": "Billy on the Street",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCc81WI54KgJoei06f_3mWgQ",
     "title": "billyonthestreettv",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFc81WI54KgJoei06f_3mWgQ"
   },
   {
    "id": "yt-politicsjoe",
    "name": "PoliticsJOE",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCyzkxMLeZDcd_Qhzh6uMgbg",
     "title": "PoliticsJOE",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFyzkxMLeZDcd_Qhzh6uMgbg"
   },
   {
    "id": "yt-half-as-interesting",
    "name": "Half as Interesting",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UCuCkxoKLYO_EQ2GeFtbM_bw",
     "title": "Half as Interesting",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFuCkxoKLYO_EQ2GeFtbM_bw"
   },
   {
    "id": "yt-coldfusion",
    "name": "ColdFusion",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UC4QZ_LsYcvcq7qOsOhpAX4A",
     "title": "ColdFusion",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF4QZ_LsYcvcq7qOsOhpAX4A"
   },
   {
    "id": "yt-levi-hildebrand",
    "name": "Levi Hildebrand",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UC-OJ-24roEfQ_-PCnLJSckg",
     "title": "Levi Hildebrand",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF-OJ-24roEfQ_-PCnLJSckg"
   },
   {
    "id": "yt-tldr-news",
    "name": "TLDR News",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 3,
    "resolved": {
     "channelId": "UCSMqateX8OA2s1wsOR2EgJA",
     "title": "TLDR News",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFSMqateX8OA2s1wsOR2EgJA"
   },
   {
    "id": "yt-simplicissimus",
    "name": "Simplicissimus",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 3,
    "resolved": {
     "channelId": "UCKGMHVipEvuZudhHD05FOYA",
     "title": "Simplicissimus",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFKGMHVipEvuZudhHD05FOYA"
   },
   {
    "id": "yt-aberrant-preach",
    "name": "Aberrant preach",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCaiVt4r6YLPzJVgr7pOmD6w",
     "title": "Aba N Preach",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFaiVt4r6YLPzJVgr7pOmD6w"
   },
   {
    "id": "yt-channel-5-with-andrew-callaghan",
    "name": "Channel 5 with Andrew Callaghan",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UC-AQKm7HUNMmxjdS371MSwg",
     "title": "Channel 5 with Andrew Callaghan",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF-AQKm7HUNMmxjdS371MSwg"
   },
   {
    "id": "yt-prozd",
    "name": "ProZD",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UC6MFZAOHXlKK1FI7V0XQVeA",
     "title": "ProZD",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF6MFZAOHXlKK1FI7V0XQVeA"
   },
   {
    "id": "yt-luke-beasley",
    "name": "Luke Beasley",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCM05jgFNwoeXvWfO9GuExzA",
     "title": "Luke Beasley",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFM05jgFNwoeXvWfO9GuExzA"
   },
   {
    "id": "yt-finlay-christie",
    "name": "Finlay Christie",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCPap5skbnRGd6k90OZFmS7A",
     "title": "Finlay Christie",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFPap5skbnRGd6k90OZFmS7A"
   },
   {
    "id": "yt-bald-and-bankrupt",
    "name": "Bald and Bankrupt",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCxDZs_ltFFvn0FDHT6kmoXA",
     "title": "bald and bankrupt",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxDZs_ltFFvn0FDHT6kmoXA"
   },
   {
    "id": "yt-tagesschau",
    "name": "Tagesschau",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UC5NOEUbkLheQcaaRldYW5GA",
     "title": "tagesschau",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF5NOEUbkLheQcaaRldYW5GA"
   },
   {
    "id": "yt-the-nk-guys",
    "name": "The NK guys",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCTi5i5m-Xm-o7sALcVKiKjg",
     "title": "The NK Guys",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFTi5i5m-Xm-o7sALcVKiKjg"
   },
   {
    "id": "yt-gameranx",
    "name": "GameRanx",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCNvzD7Z-g64bPXxGzaQaa4g",
     "title": "gameranx",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNvzD7Z-g64bPXxGzaQaa4g"
   },
   {
    "id": "yt-modern-day-debate",
    "name": "Modern-Day Debate",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UC_cd4oF2phaIBD3WsU3f7Xg",
     "title": "Modern-Day Debate",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF_cd4oF2phaIBD3WsU3f7Xg"
   },
   {
    "id": "yt-dropout",
    "name": "Dropout",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 4,
    "resolved": {
     "channelId": "UCPDXXXJj9nax0fr0Wfc048g",
     "title": "Dropout",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFPDXXXJj9nax0fr0Wfc048g"
   },
   {
    "id": "yt-the-onion",
    "name": "The Onion",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCfAOh2t5DpxVrgS9NQKjC7A",
     "title": "The Onion",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFfAOh2t5DpxVrgS9NQKjC7A"
   },
   {
    "id": "yt-the-economist",
    "name": "The Economist",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 3,
    "resolved": {
     "channelId": "UC0p5jTq6Xx_DosDFxVXnWaQ",
     "title": "The Economist",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF0p5jTq6Xx_DosDFxVXnWaQ"
   },
   {
    "id": "yt-shark-tank-global",
    "name": "Shark Tank Global",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 5,
    "resolved": {
     "channelId": "UCREgA-BmOocJ9Is_bZV6aJQ",
     "title": "Shark Tank Global",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFREgA-BmOocJ9Is_bZV6aJQ"
   },
   {
    "id": "yt-kill-tony",
    "name": "Kill Tony",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 4,
    "resolved": {
     "channelId": "UCwzCMiicL-hBUzyjWiJaseg",
     "title": "Kill Tony",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFwzCMiicL-hBUzyjWiJaseg"
   },
   {
    "id": "yt-coffeezilla",
    "name": "Coffeezilla",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCFQMnBA3CS502aghlcr0_aw",
     "title": "Coffeezilla",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFFQMnBA3CS502aghlcr0_aw"
   },
   {
    "id": "yt-tom-scott",
    "name": "Tom Scott",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UCBa659QWEk1AI4Tg--mrJ2A",
     "title": "Tom Scott",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFBa659QWEk1AI4Tg--mrJ2A"
   },
   {
    "id": "yt-lenny-s-podcast",
    "name": "Lenny's Podcast",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UC6t1O76G0jYXOAoYCm153dA",
     "title": "Lenny's Podcast",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF6t1O76G0jYXOAoYCm153dA"
   },
   {
    "id": "yt-the-hustle",
    "name": "The Hustle",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFkWVA1_vkY9GLyuLAre97AQ"
   },
   {
    "id": "yt-history-marche",
    "name": "History Marche",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UC8MX9ECowgDMTOnFTE8EUJw",
     "title": "HistoryMarche",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF8MX9ECowgDMTOnFTE8EUJw"
   },
   {
    "id": "yt-radicalsoda",
    "name": "RadicalSoda",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCK045mDx8Pf9DpPG-kX8YUg",
     "title": "RadicalSoda",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFK045mDx8Pf9DpPG-kX8YUg"
   },
   {
    "id": "yt-how-money-works",
    "name": "How Money Works",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UCkCGANrihzExmu9QiqZpPlQ",
     "title": "How Money Works",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFkCGANrihzExmu9QiqZpPlQ"
   },
   {
    "id": "yt-joel-haver",
    "name": "Joel Haver",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCVIFCOJwv3emlVmBbPCZrvw",
     "title": "Joel Haver",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFVIFCOJwv3emlVmBbPCZrvw"
   },
   {
    "id": "yt-bluejay",
    "name": "Bluejay",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCvQ4C0f9_OWRf1uyobwqOwA",
     "title": "BlueJay",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFvQ4C0f9_OWRf1uyobwqOwA"
   },
   {
    "id": "yt-oversimplified",
    "name": "OverSimplified",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCNIuvl7V8zACPpTmmNIqP2A",
     "title": "OverSimplified",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNIuvl7V8zACPpTmmNIqP2A"
   },
   {
    "id": "yt-ordinary-things",
    "name": "Ordinary Things",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCxLYtICsUCWdr1YPrj5DtwA",
     "title": "Ordinary Things",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxLYtICsUCWdr1YPrj5DtwA"
   },
   {
    "id": "yt-bacon",
    "name": "Bacon_",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCcybVOrBgpzUxm-mlBT0WTA",
     "title": "Bacon_",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFcybVOrBgpzUxm-mlBT0WTA"
   },
   {
    "id": "yt-economics-explained",
    "name": "Economics Explained",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 2,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFZ4AMrDcNrfy3X6nsU8-rPg"
   },
   {
    "id": "yt-j-j-mccullough",
    "name": "J.J. McCullough",
    "type": "youtube",
-   "status": "error",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "resolved": {
     "channelId": "UCyhOl6uRlxryALlT5yifldw",
     "title": "J.J. McCullough",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFyhOl6uRlxryALlT5yifldw"
   },
   {
    "id": "yt-adam-neely",
    "name": "Adam Neely",
    "type": "youtube",
-   "status": "error",
+   "status": "ok",
    "count": 0,
    "resolved": {
     "channelId": "UCnkp4xDOwqqJD7sSM3xdUiQ",
     "title": "Adam Neely",
     "via": "name search"
    },
-   "error": "HTTP 503",
-   "http": 503
+   "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFnkp4xDOwqqJD7sSM3xdUiQ"
   },
   {
    "id": "rd-productmanagement",
@@ -678,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -696,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -729,12 +684,10 @@
    "id": "rd-geopolitics",
    "name": "r/geopolitics",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
@@ -743,7 +696,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -752,10 +705,133 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Burnham urges European allies to unfreeze Russian assets to help Ukraine win the war",
+   "url": "https://www.youtube.com/watch?v=kSDtVR6jhDI",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-27T13:04:29.000Z",
+   "summary": "Andy Burnham has said he is “determined” to go further to unlock frozen Russian assets to help Ukraine win the war, saying the funds could be “game-changing” for the country. In an article for the Sunday Times, the Prime Minister said the money could help lead to the end of the…",
+   "thumb": "https://i4.ytimg.com/vi/kSDtVR6jhDI/hqdefault.jpg",
+   "id": "0af5886722d2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 738,
+   "duration": "12:18"
+  },
+  {
+   "title": "Präsidentschaftswahl in Serbien: Kandidat der Studentenbewegung ist klarer Favorit",
+   "url": "https://www.youtube.com/watch?v=I3l33kY-Gvk",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-27T12:56:58.000Z",
+   "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land einen neuen Staatspräsidenten. Die Umfragen sehen den Chemieprofessor Radomir Saicic, den Kandidaten der Studentischen Liste, weit in Führung. Im Schnitt werden ihm gut 75…",
+   "thumb": "https://i2.ytimg.com/vi/I3l33kY-Gvk/hqdefault.jpg",
+   "id": "a0d9e62f3bac",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 117,
+   "duration": "1:57"
+  },
+  {
+   "title": "Rechtsgerichtete Demos: Proteste gegen neue Regierung in Israel",
+   "url": "https://www.youtube.com/watch?v=_9V_FGZLtMw",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-27T12:30:57.000Z",
+   "summary": "Seit dem Machtwechsel in Israel ist der langjährige Premierminister Netanjahu nicht mehr im Amt. Damit abfinden will der sich aber nicht und ruft zum Sturz der neuen Regierung auf. Gestern Abend gingen Netanjahus Anhänger erneut auf die Straße und wieder kam es in Tel Aviv zu…",
+   "thumb": "https://i4.ytimg.com/vi/_9V_FGZLtMw/hqdefault.jpg",
+   "id": "0193a9312cbb",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 108,
+   "duration": "1:48"
+  },
+  {
+   "title": "Trotz UN-Forderung: Syrerin und Tochter abgeschoben",
+   "url": "https://www.youtube.com/watch?v=aqlQLzjoQFc",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-27T10:38:24.000Z",
+   "summary": "Trotz der Forderung des UN-Kinderrechtsausschusses hat die deutsche Regierung offenbar eine Syrerin und ihre vierjährige Tochter nach Damaskus abgeschoben. Mutter und Kind waren am 14. November per Linienflug nach München gekommen, um Asyl zu beantragen und zum Ehemann und…",
+   "thumb": "https://i2.ytimg.com/vi/aqlQLzjoQFc/hqdefault.jpg",
+   "id": "0d2536a57f61",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 117,
+   "duration": "1:57"
+  },
+  {
+   "title": "Russia-Ukraine: What does Burnham need to do now?",
+   "url": "https://www.youtube.com/watch?v=WTeRp4rIsnA",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-27T09:01:53.000Z",
+   "summary": "Andy Burnham has said he is “determined” to go further to unlock frozen Russian assets to help Ukraine win the war, saying the funds could be “game-changing” for the country. Henry Riley discusses the subject with his guests and callers, opening up the question of what lengths…",
+   "thumb": "https://i4.ytimg.com/vi/WTeRp4rIsnA/hqdefault.jpg",
+   "id": "765c2a337ef0",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1039,
+   "duration": "17:19"
+  },
+  {
+   "title": "DAMN: Trump Accidentally POSTS THIS VIDEO, Then EDITS FOOTAGE OUT!",
+   "url": "https://www.youtube.com/watch?v=ViPGcZD2BQk",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-27T00:30:03.000Z",
+   "summary": "Luke discusses Trump's recent Truth Social post. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
+   "thumb": "https://i3.ytimg.com/vi/ViPGcZD2BQk/hqdefault.jpg",
+   "id": "e6536b5a8207",
+   "score": 0,
+   "matched": [],
+   "why": "0",
+   "durationSec": 694,
+   "duration": "11:34"
+  },
   {
    "title": "I couldn’t believe this was real",
    "url": "https://www.youtube.com/watch?v=4tzRrkI_iyA",
@@ -770,9 +846,9 @@
    "summary": "Luke discusses Jimmy Dore on Danny Jones' podcast. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i1.ytimg.com/vi/4tzRrkI_iyA/hqdefault.jpg",
    "id": "306e3e40af45",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 738,
    "duration": "12:18"
   },
@@ -791,9 +867,9 @@
    "summary": "tagesschau 20:00 Uhr Extremwetterereignisse in Südamerika durch Phänomen El Niño, Bilanz des Wetterdienstes zum Jahresende, Rückführung einer Syrerin und ihrer vierjährigen Tochter nach wochenlangem Aufenthalt am Münchner Flughafen, Unmittelbar nach Ende der Waffenruhe…",
    "thumb": "https://i3.ytimg.com/vi/NZJw2W6egdI/hqdefault.jpg",
    "id": "03ced83bb957",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 879,
    "duration": "14:39"
   },
@@ -811,9 +887,9 @@
    "summary": "Luke discusses Tucker Carlson's interview with News Talk. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i4.ytimg.com/vi/wCMbT8NZBdQ/hqdefault.jpg",
    "id": "16b85addaee6",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 601,
    "duration": "10:01"
   },
@@ -831,9 +907,9 @@
    "summary": "00:00 | US President says if Cuba 'doesn't behave it won't be around very long' 00:13 | In light of a US warship being spotted off the coast of Cuba, Simon Marks opens up the subject to his guests and audience. He looks in to what the likelihood of Trump invading Cuba is, as…",
    "thumb": "https://i2.ytimg.com/vi/I3iNjlK4Uc0/hqdefault.jpg",
    "id": "0c801108bbf3",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1452,
    "duration": "24:12"
   },
@@ -851,9 +927,9 @@
    "summary": "Dawn Myers enters the Tank seeking $150,000 for 10% of Richualist, showcasing The Mint, a 3-in-1 styling tool designed for textured hair. With Mark Cuban and Emma Grede interested, will Dawn land a deal to take her invention to the next level? From Season 15, Episode 19 Watch…",
    "thumb": "https://i3.ytimg.com/vi/v5X7y35A25c/hqdefault.jpg",
    "id": "f382f8e38c6c",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 709,
    "duration": "11:49"
   },
@@ -872,9 +948,9 @@
    "summary": "Rund 26.200 Unternehmen mussten 2026 in Deutschland bislang Insolvenz anmelden. Das bedeutet im Vergleich zum Vorjahr einen Anstieg um rund 9 Prozent. Dies sei der höchste Stand seit 14 Jahren. „Auch gesunde Unternehmen müssen teilweise aufgeben, weil die Rahmenbedingungen eben…",
    "thumb": "https://i3.ytimg.com/vi/6Oeyh8pQYbM/hqdefault.jpg",
    "id": "e81b8dd664b2",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 180,
    "duration": "3:00"
   },
@@ -891,53 +967,11 @@
    "summary": "Rockstar went too far with this stuff. Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 0:48 Number 30 1:16 Number 29 1:44 Number 28 2:31 Number 27 3:06 Number 26 4:07 Number 25 4:31 Number 24 4:55 Number 23 5:23 Number 22 6:12 Number 21 6:50…",
    "thumb": "https://i1.ytimg.com/vi/HFQ-nVgok_s/hqdefault.jpg",
    "id": "d6297c247900",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1397,
    "duration": "23:17"
-  },
-  {
-   "title": "Russland greift Ukraine wieder an und verletzt finnischen Luftraum",
-   "url": "https://www.youtube.com/watch?v=Q7SeWHKY2rw",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-26T12:19:14.000Z",
-   "summary": "Über Weihnachten herrschte in der Ukraine zwei Tage lang eine Waffenruhe. Schon eine Stunde, nachdem sie endete, schlugen in dem Land wieder russische Raketen ein. Neben Wohngebäuden wurde nach ukrainischen Angaben vor allem das Energiesystem getroffen. Es ist von schweren…",
-   "thumb": "https://i2.ytimg.com/vi/Q7SeWHKY2rw/hqdefault.jpg",
-   "id": "b8d4fe5cf99a",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 148,
-   "duration": "2:28"
-  },
-  {
-   "title": "Studie: Es gibt „zwei Mietmärkte“ in Deutschland – mit unterschiedlicher Bezahlbarkeit",
-   "url": "https://www.youtube.com/watch?v=nOTOhpROxNc",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-26T12:00:21.000Z",
-   "summary": "Mieter:innen und Immobilienkäufer:innen können in den kommenden Jahren mit milderen Preisanstiegen in Deutschland rechnen. Das Deutsche Institut für Wirtschaftsforschung (DIW) erwartet bis Ende 2029 einen Anstieg der Mieten und der Preise für Einfamilienhäuser um jeweils knapp…",
-   "thumb": "https://i3.ytimg.com/vi/nOTOhpROxNc/hqdefault.jpg",
-   "id": "d2013bbf66d1",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 163,
-   "duration": "2:43"
   },
   {
    "title": "The year according to Donald Trump",
@@ -953,32 +987,11 @@
    "summary": "2026 has been busier than anyone could have predicted - and with so much going on, it's easy to have missed some of the madness. LBC's Henry Riley takes you through a rollercoaster year in 12 hectic minutes. How many of these moments do you remember...? 00:25 From Venezuela to…",
    "thumb": "https://i2.ytimg.com/vi/1v7r_iZsGLc/hqdefault.jpg",
    "id": "21775ed34cc5",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 769,
-   "duration": "12:49"
-  },
-  {
-   "title": "Tonnenweise Essen im Müll: Dieser Verein rettet Lebensmittel",
-   "url": "https://www.youtube.com/watch?v=SNnA6Osd2es",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-26T06:00:19.000Z",
-   "summary": "Seit 2019 landen Jahr für Jahr etwa elf Millionen Tonnen Lebensmittelabfälle im Müll. Davon entfallen 58 Prozent auf private Haushalte, knapp 6,3 Millionen Tonnen. Die Gastronomie verursacht 16 Prozent, die Lebensmittelverarbeitung 17, der Handel sieben und die Landwirtschaft…",
-   "thumb": "https://i4.ytimg.com/vi/SNnA6Osd2es/hqdefault.jpg",
-   "id": "3ebf7df7f042",
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 579,
-   "duration": "9:39"
+   "durationSec": 769,
+   "duration": "12:49"
   },
   {
    "title": "Visibly Annoyed MAGA Star SNAPS at His Wife in Awkward Podcast",
@@ -1080,26 +1093,6 @@
    "duration": "15:10"
   },
   {
-   "title": "LBC callers react to the King’s AI warning",
-   "url": "https://www.youtube.com/watch?v=ssV4K7wIlk4",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-25T16:35:07.000Z",
-   "summary": "The King has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, but warned against allowing the “white heat of technology” to eclipse the “light of humanity”. 00:00 Simon Marks' immediate reaction to the…",
-   "thumb": "https://i4.ytimg.com/vi/ssV4K7wIlk4/hqdefault.jpg",
-   "id": "ca1dcee9c5e9",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1751,
-   "duration": "29:11"
-  },
-  {
    "title": "PoliticsJOE Christmas Special 2026",
    "url": "https://www.youtube.com/watch?v=fFntvZ34K3A",
    "source": "PoliticsJOE",
@@ -1117,26 +1110,6 @@
    "why": "0",
    "durationSec": 2997,
    "duration": "49:57"
-  },
-  {
-   "title": "Nick Ferrari's Christmas special",
-   "url": "https://www.youtube.com/watch?v=26F-PlKkh-I",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-25T12:00:08.000Z",
-   "summary": "Celebrate Christmas with Nick Ferrari and his panel of guests. Nick looks back at the year in politics with appearances from Angela Rayner, Sir James Cleverley and Sir Ed Davey. LBC’s Washington correspondent Simon Marks also pops in to round off the year in US politics. …and…",
-   "thumb": "https://i3.ytimg.com/vi/26F-PlKkh-I/hqdefault.jpg",
-   "id": "fd362181161d",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 4454,
-   "duration": "1:14:14"
   },
   {
    "title": "The Only Redpiller Still Left",
@@ -1195,26 +1168,6 @@
    "why": "0",
    "durationSec": 775,
    "duration": "12:55"
-  },
-  {
-   "title": "Mitch McConnell, PLEASE WATCH THIS!",
-   "url": "https://www.youtube.com/watch?v=Ve6D9AKR1B4",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-24T21:30:28.000Z",
-   "summary": "Luke discusses Chris Murphy's recovery updates. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
-   "thumb": "https://i3.ytimg.com/vi/Ve6D9AKR1B4/hqdefault.jpg",
-   "id": "1b47a14fa39a",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 357,
-   "duration": "5:57"
   },
   {
    "title": "Three Cousins Turned Christmas Decorations Into a Big Business | Shark Tank US | Shark Tank Global",
@@ -1974,7 +1927,7 @@
    "duration": "15:11"
   },
   {
-   "title": "China Makes Everything and Buys Nothing",
+   "title": "China's Economy Is Struggling. So Why Are Exports Booming?",
    "url": "https://www.youtube.com/watch?v=jwArGSpUHZk",
    "source": "Patrick Boyle",
    "feedId": "yt-patrick-boyle",
@@ -2111,8 +2064,8 @@
    "score": 0,
    "matched": [],
    "why": "0",
-   "durationSec": 2949,
-   "duration": "49:09"
+   "durationSec": 2943,
+   "duration": "49:03"
   },
   {
    "title": "10 Years of Map Men Mistakes",
@@ -2555,29 +2508,7 @@
    "why": "0",
    "durationSec": 2281,
    "duration": "38:01"
-  },
-  {
-   "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
-   "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
-   "source": "Lenny's Podcast",
-   "feedId": "yt-lenny-s-podcast",
-   "type": "video",
-   "tags": [
-    "product",
-    "business",
-    "listen"
-   ],
-   "published": "2026-12-13T13:30:32.000Z",
-   "summary": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance…",
-   "thumb": "https://i2.ytimg.com/vi/asPA1ke_c8c/hqdefault.jpg",
-   "id": "2856668e4a5e",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 4648,
-   "duration": "1:17:28"
   }
  ],
- "contentHash": "40d32ccf3e51",
- "stale": true
+ "contentHash": "23f7770c9b98"
 }
