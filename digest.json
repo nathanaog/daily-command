@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:19:02.780Z",
+ "generated": "2026-12-28T11:49:08.558Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 92,
   "duplicatesMerged": 0,
   "lengthsKnown": 92,
-  "lengthLookups": 2,
+  "lengthLookups": 9,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,16 +631,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-gaming",
@@ -649,7 +651,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -685,18 +687,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,196 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   }
  ],
  "items": [
+  {
+   "title": "Trump strikes Cuba: Should Burnham intervene?",
+   "url": "https://www.youtube.com/watch?v=55ES_db8F9Q",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-28T11:35:28.000Z",
+   "summary": "The United States struck military facilities in Cuba, President Donald Trump announced on Monday after long threatening its communist leadership. Henry Riley covers the subject with top British politicians to get a sense of what the reaction is like in the UK. 00:19 | Dame…",
+   "thumb": "https://i2.ytimg.com/vi/55ES_db8F9Q/hqdefault.jpg",
+   "id": "32f803819fe4",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 675,
+   "duration": "11:15"
+  },
+  {
+   "title": "MOMA-Reporter: Im Netz bestellt oder geschmuggelt - Illegale Böller I ARD Morgenmagazin",
+   "url": "https://www.youtube.com/watch?v=UlFmTJoQqR8",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-28T11:18:07.000Z",
+   "summary": "Traditionell startet der Verkauf von Feuerwerkskörpern am 29.12. Wer vorher schon an Böller und Raketen kommen will, kann die ohne Probleme online bestellen oder reist über die Grenze z.B. nach Tschechien. Dabei kommen auch gefährliche und hochexplosive Materialien ins Land,…",
+   "thumb": "https://i2.ytimg.com/vi/UlFmTJoQqR8/hqdefault.jpg",
+   "id": "d740fb2da79b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 291,
+   "duration": "4:51"
+  },
+  {
+   "title": "Trump strikes Cuba: Why?",
+   "url": "https://www.youtube.com/watch?v=fYpPYPPb5oM",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-28T11:03:29.000Z",
+   "summary": "Simon Marks joins Paul Brand with the latest from Cuba, where Donald Trump has finally followed through with his threats. The United States struck military facilities in Cuba, President Donald Trump announced on Monday after long threatening its communist leadership. Trump…",
+   "thumb": "https://i3.ytimg.com/vi/fYpPYPPb5oM/hqdefault.jpg",
+   "id": "7a7dd702de2f",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 783,
+   "duration": "13:03"
+  },
+  {
+   "title": "USA greifen Kuba an: Was bislang bekannt ist",
+   "url": "https://www.youtube.com/watch?v=x8SlU7DpyXI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-28T10:01:44.000Z",
+   "summary": "Erst Venezuela, dann Iran - und jetzt Kuba: Die USA haben laut Präsident Donald Trump Ziele in Kuba angegriffen. Im Hafen der Hauptstadt Havanna seien militärische Anlagen getroffen worden. Eine offizielle Bestätigung Kubas steht noch aus. Kuba habe dort Drohnen für den Einsatz…",
+   "thumb": "https://i1.ytimg.com/vi/x8SlU7DpyXI/hqdefault.jpg",
+   "id": "a4b57614692a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 154,
+   "duration": "2:34"
+  },
+  {
+   "title": "Why 2026 Was Surprisingly Good for the UK",
+   "url": "https://www.youtube.com/watch?v=VkRUXFNQvZo",
+   "source": "TLDR News",
+   "feedId": "yt-tldr-news",
+   "type": "video",
+   "tags": [
+    "news",
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-28T10:00:13.000Z",
+   "summary": "Order Too Long: Winter 2026: https://toolong.news/TL010 We go through why 2026 might have actually been a good year for the UK, and go through the specific areas in which the UK seems to have been — if not thriving — then at the very least finally improving. 📰 Too Long:…",
+   "thumb": "https://i3.ytimg.com/vi/VkRUXFNQvZo/hqdefault.jpg",
+   "id": "745c80ec9b69",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 483,
+   "duration": "8:03"
+  },
+  {
+   "title": "Leverkusen: Was über den Einsturz des Mehrfamilienhauses bekannt ist",
+   "url": "https://www.youtube.com/watch?v=nkrUeBuOdpI",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-28T09:25:39.000Z",
+   "summary": "Ein Mehrfamilienhaus im Leverkusener Stadtteil Alkenrath ist am frühen Morgen eingestürzt. Ein Mensch wurde tot in den Trümmern gefunden, vier Menschen konnten nach Angaben von NRW-Innenminister Herbert Reul gerettet werden. Feuerwehr und das Technische Hilfswerk sind vor Ort…",
+   "thumb": "https://i3.ytimg.com/vi/nkrUeBuOdpI/hqdefault.jpg",
+   "id": "84d4da556d97",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 130,
+   "duration": "2:10"
+  },
+  {
+   "title": "Trump strikes Cuba: What's his plan? | Simon Marks",
+   "url": "https://www.youtube.com/watch?v=cV2wNYOdLZk",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-28T09:13:25.000Z",
+   "summary": "The United States struck military facilities in Cuba, President Donald Trump announced on Monday after long threatening its communist leadership. Trump added in his Truth Social post that the strike destroyed a military facility and naval shipyard in the capital Havana, was…",
+   "thumb": "https://i4.ytimg.com/vi/cV2wNYOdLZk/hqdefault.jpg",
+   "id": "8d08bbab8ce1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 666,
+   "duration": "11:06"
+  },
+  {
+   "title": "US-Militär greift Kuba an – Trump: \"Erfolgreicher Präzisionsschlag\"",
+   "url": "https://www.youtube.com/watch?v=3OdUYFbzl8g",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-28T09:00:26.000Z",
+   "summary": "Die USA haben nach Angaben von Präsident Donald Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm des Staats, schrieb Trump auf seiner Plattform Truth Social. Im Hafen der kubanischen Hauptstadt Havanna seien eine…",
+   "thumb": "https://i4.ytimg.com/vi/3OdUYFbzl8g/hqdefault.jpg",
+   "id": "3f424a2ce656",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 232,
+   "duration": "3:52"
+  },
+  {
+   "title": "Neue Neonazi-Generation: Wenn Jugendliche zu Terroristen werden (11KM Classic)",
+   "url": "https://www.youtube.com/watch?v=IV49V4b5Qvg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-28T05:09:09.000Z",
+   "summary": "Sie radikalisieren sich über Social Media und sind zum Teil fast noch Kinder: eine neue Generation gewaltbereiter Neonazis. Anfang August fällt am Hanseatischen Oberlandesgericht in Hamburg ein bedeutendes Urteil: In einem Terrorprozess werden acht Jugendliche als Mitglieder…",
+   "thumb": "https://i2.ytimg.com/vi/IV49V4b5Qvg/hqdefault.jpg",
+   "id": "485ddee9e44e",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1961,
+   "duration": "32:41"
+  },
   {
    "title": "Watch Fox News Liberal EXPOSES MAGA Co-Hosts as They CUT TO COMMERCIAL!",
    "url": "https://www.youtube.com/watch?v=nTR0Cnf2kBc",
@@ -723,32 +909,11 @@
    "summary": "Luke discusses a recent moment from Fox News' The Five. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
    "thumb": "https://i3.ytimg.com/vi/nTR0Cnf2kBc/hqdefault.jpg",
    "id": "ef1496819d8a",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1013,
    "duration": "16:53"
-  },
-  {
-   "title": "tagesthemen 23:15 Uhr, 27.12.2026",
-   "url": "https://www.youtube.com/watch?v=Twxz0dj3ZPE",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T23:00:40.000Z",
-   "summary": "tagesthemen 23:15 Uhr Sieg des Kandidaten der Studentenbewegung bei Präsidentschaftswahlen in Serbien, Sorge vor Invasion des US-Militärs in Kuba, Ausschreitungen bei Protesten gegen die neue Regierung in Israel, Alltag in Nepal nach der Flutkatastrophe, Das Wetter…",
-   "thumb": "https://i1.ytimg.com/vi/Twxz0dj3ZPE/hqdefault.jpg",
-   "id": "030e880c0306",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1217,
-   "duration": "20:17"
   },
   {
    "title": "Yes, Trump actually just f***ing posted THIS VIDEO!",
@@ -764,32 +929,11 @@
    "summary": "Luke discusses Trump's recent Truth Social post. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley Instagram -…",
    "thumb": "https://i4.ytimg.com/vi/SlGda1n9pl0/hqdefault.jpg",
    "id": "1b6c25f4ba2e",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 512,
    "duration": "8:32"
-  },
-  {
-   "title": "tagesschau 20:00 Uhr, 27.12.2026",
-   "url": "https://www.youtube.com/watch?v=Bi-tHMKReRQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T19:27:37.000Z",
-   "summary": "tagesschau 20:00 Uhr Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der Flutkatastrophe,…",
-   "thumb": "https://i3.ytimg.com/vi/Bi-tHMKReRQ/hqdefault.jpg",
-   "id": "edba6face920",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 923,
-   "duration": "15:23"
   },
   {
    "title": "Does the 10-year plan really help Britain hope?",
@@ -805,9 +949,9 @@
    "summary": "Andy Burnham has promised to “give the country what it is crying out for more than anything else, a clear direction” with his 10-year plan for Britain. Among the Prime Minister’s proposals are replacing the House of Lords with an elected upper chamber, removing foreign…",
    "thumb": "https://i1.ytimg.com/vi/tudPHw7s5BM/hqdefault.jpg",
    "id": "3156cece7f03",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1451,
    "duration": "24:11"
   },
@@ -822,17 +966,17 @@
     "business"
    ],
    "published": "2026-12-27T18:00:21.000Z",
-   "summary": "What are the biggest stories that will shape 2027? Don’t count on a lame-duck Donald Trump to bring about global stability. Unpredictable presidents, weather and rogue artificial intelligence already look set to cause chaos. From France potentially electing Marine Le Pen, to…",
+   "summary": "What are the biggest stories that will shape 2027? Don’t count on a lame-duck Donald Trump to bring about global stability, he has his eye on Cuba. Unpredictable presidents, weather and rogue artificial intelligence already look set to cause chaos. From France potentially…",
    "thumb": "https://i4.ytimg.com/vi/WSLotUrr9bU/hqdefault.jpg",
    "id": "10d6633e1016",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 827,
    "duration": "13:47"
   },
   {
-   "title": "Learn German in 2027: 7 Tips from the Easy German Team",
+   "title": "7 Tips to Learn German in 2027",
    "url": "https://www.youtube.com/watch?v=35ZuF9uAorg",
    "source": "Easy German",
    "feedId": "yt-easy-german",
@@ -845,14 +989,14 @@
    "summary": "Join our community now to participate in our goal setting workshop, our New Years challenge and other community activities in 2027! Register until January 9th to save 10% on all our membership levels! ➡️ https://easygerman.link/membership_eg693 --- LEARN MORE GERMAN WITH US: 🎧…",
    "thumb": "https://i4.ytimg.com/vi/35ZuF9uAorg/hqdefault.jpg",
    "id": "e1afb4e55abc",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1092,
    "duration": "18:12"
   },
   {
-   "title": "'He has nothing to lose' | Why has Trump set his sights Cuba?",
+   "title": "'He has nothing to lose' | Why has Trump set his sights on Cuba?",
    "url": "https://www.youtube.com/watch?v=jfcP2qsmgOg",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -865,9 +1009,9 @@
    "summary": "David Lammy and his callers react as a US warship is spotted off the coast of Cuba. 00:14 | David Lammy on the prospect of US military action 05:20 | Trump's justification for targeting Cuba 07:08 | Lammy defends Obama's diplomatic approach 11:30 | Alicia describes the…",
    "thumb": "https://i3.ytimg.com/vi/jfcP2qsmgOg/hqdefault.jpg",
    "id": "4bbb5c2febb9",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2543,
    "duration": "42:23"
   },
@@ -885,32 +1029,11 @@
    "summary": "Landon McKinnis enters the Tank seeking $100,000 for 15% of Go Nutz, a patented spherical groomer designed for safe, easy body grooming. From Season 16, Episode 17 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia Now:…",
    "thumb": "https://i3.ytimg.com/vi/Rlv6kHbzups/hqdefault.jpg",
    "id": "423e88b6d2e0",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 603,
    "duration": "10:03"
-  },
-  {
-   "title": "Kuba: Trump droht mit möglichem Militäreinsatz",
-   "url": "https://www.youtube.com/watch?v=WUmDBxYD5xw",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T17:06:37.000Z",
-   "summary": "Die Sorge vor einem möglichen Militäreinsatz der USA in Kuba wächst. Die Armee hat Tankflugzeuge nach Florida verlegt, außerdem wurde ein US-Kriegsschiff vor Kuba gesichtet. Der äußerste Süden des US-Bundesstaats ist nur 145 Kilometer von der Karibikinsel entfernt. Die Stimmung…",
-   "thumb": "https://i4.ytimg.com/vi/WUmDBxYD5xw/hqdefault.jpg",
-   "id": "2fa6c62a3d16",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 117,
-   "duration": "1:57"
   },
   {
    "title": "Greatest Debates of 2026 Compilation | Surrounded",
@@ -926,52 +1049,11 @@
    "summary": "Think this conversation is important? Support our mission on Patreon 👉 https://bit.ly/4BBsOUy Hey you 👈 Wanna be in a Jubilee video? https://bit.ly/be-in-a-video LET’S BE FRIENDS Instagram: https://www.instagram.com/jubileemedia/ TikTok:…",
    "thumb": "https://i4.ytimg.com/vi/CsfppMuLekc/hqdefault.jpg",
    "id": "729b40b79549",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 5164,
    "duration": "1:26:04"
-  },
-  {
-   "title": "Neuer Spritpreisdeckel: Werden Benzin und Diesel jetzt billiger?",
-   "url": "https://www.youtube.com/watch?v=zM2518O03rY",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T16:33:37.000Z",
-   "summary": "Wer sparen will, sollte bald noch einmal volltanken. Dazu rät der Automobilclub ADAC. Denn es droht womöglich ein Preissprung an deutschen Tankstellen - aus ganz verschiedenen Gründen. Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue…",
-   "thumb": "https://i3.ytimg.com/vi/zM2518O03rY/hqdefault.jpg",
-   "id": "c4a8e7f37dff",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 110,
-   "duration": "1:50"
-  },
-  {
-   "title": "LBC's Best Callers of 2026",
-   "url": "https://www.youtube.com/watch?v=GpzSxN_YeoI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-27T15:00:32.000Z",
-   "summary": "LBC callers took to the phones this year to share their thoughts on all things Trump, AI, and England’s (devastating) World Cup exit. Here are just a few of the best: 00:12 | After our World Cup defeat at the hands of Argentina, caller Andrew wants drastic measures 01:53 |…",
-   "thumb": "https://i4.ytimg.com/vi/GpzSxN_YeoI/hqdefault.jpg",
-   "id": "2decb9c311e6",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 1676,
-   "duration": "27:56"
   },
   {
    "title": "Die größte Flucht der Geschichte",
@@ -987,9 +1069,9 @@
    "summary": "Incogni hilft dir dabei, die Kontrolle über deine persönlichen Daten zurückzugewinnen. Der Dienst spürt deine Daten im Netz auf und sorgt für deren Löschung. Unter https://incogni.com/simplicissimus sparst du 60% auf den Ein-Jahres-Plan. (Werbung) Das hier ist die Geschichte…",
    "thumb": "https://i2.ytimg.com/vi/QQ--MOktW_U/hqdefault.jpg",
    "id": "a54fc4607993",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 848,
    "duration": "14:08"
   },
@@ -1008,9 +1090,9 @@
    "summary": "Download the FREE Upside App here https://yt.link/y6aCrsV and use code PB25 to get an extra 25 cents back per gallon on your first tank of gas! Thank you Upside for sponsoring this video! Why does everything feel like gambling now? In this video, Patrick Boyle looks at the…",
    "thumb": "https://i3.ytimg.com/vi/F--eCydir4E/hqdefault.jpg",
    "id": "4edd1e3d123b",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 2141,
    "duration": "35:41"
   },
@@ -1027,72 +1109,11 @@
    "summary": "Subscribe for more: https://www.youtube.com/gameranxTV?sub_confirmation=1 0:00 Intro 1:08 Number 10 4:06 Number 9 5:33 Number 8 6:30 Number 7 8:14 Number 6 9:15 Number 5 10:20 Number 4 11:33 Number 3 12:36 Number 2 13:56 Number 1",
    "thumb": "https://i4.ytimg.com/vi/OexXkgZF8oE/hqdefault.jpg",
    "id": "13d4a0c22bda",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 1138,
    "duration": "18:58"
-  },
-  {
-   "title": "Does Trump see Cuba as a 'vote-winner'?",
-   "url": "https://www.youtube.com/watch?v=X2lJfMIWUkM",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-27T14:00:17.000Z",
-   "summary": "Paul Brand is joined by Latin America specialist Dr William Booth to discuss the prospect of Trump invading Cuba. This comes as a US warship was spotted off the Cuban coast amid mounting fears of a military strike. Dominican Republic authorities have confiscated 70,000 gallons…",
-   "thumb": "https://i1.ytimg.com/vi/X2lJfMIWUkM/hqdefault.jpg",
-   "id": "a18ba7f10459",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 592,
-   "duration": "9:52"
-  },
-  {
-   "title": "Burnham urges European allies to unfreeze Russian assets to help Ukraine win the war",
-   "url": "https://www.youtube.com/watch?v=kSDtVR6jhDI",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-27T13:04:29.000Z",
-   "summary": "Andy Burnham has said he is “determined” to go further to unlock frozen Russian assets to help Ukraine win the war, saying the funds could be “game-changing” for the country. In an article for the Sunday Times, the Prime Minister said the money could help lead to the end of the…",
-   "thumb": "https://i4.ytimg.com/vi/kSDtVR6jhDI/hqdefault.jpg",
-   "id": "0af5886722d2",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 738,
-   "duration": "12:18"
-  },
-  {
-   "title": "Präsidentschaftswahl: Steht Serbien vor einem historischen Machtwechsel?",
-   "url": "https://www.youtube.com/watch?v=I3l33kY-Gvk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T12:56:58.000Z",
-   "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land einen neuen Staatspräsidenten. Die Umfragen sehen den Chemieprofessor Radomir Saicic, den Kandidaten der Studentischen Liste, weit in Führung. Im Schnitt werden ihm gut 75…",
-   "thumb": "https://i2.ytimg.com/vi/I3l33kY-Gvk/hqdefault.jpg",
-   "id": "a0d9e62f3bac",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 117,
-   "duration": "1:57"
   },
   {
    "title": "DAMN: Trump Accidentally POSTS THIS VIDEO, Then EDITS FOOTAGE OUT!",
@@ -2528,28 +2549,7 @@
    "why": "0",
    "durationSec": 3143,
    "duration": "52:23"
-  },
-  {
-   "title": "House Prices Finally Fall: But Why?",
-   "url": "https://www.youtube.com/watch?v=T69_ZxoHqtU",
-   "source": "TLDR News",
-   "feedId": "yt-tldr-news",
-   "type": "video",
-   "tags": [
-    "news",
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-14T09:30:06.000Z",
-   "summary": "Compare news coverage. Spot media bias. Avoid algorithms. Try Ground News today and get 40% off your subscription by going to https://ground.news/tldr Order Too Long: Winter 2026: https://toolong.news/TL010 Why, despite being in the midst of a housing crisis, are house prices…",
-   "thumb": "https://i1.ytimg.com/vi/T69_ZxoHqtU/hqdefault.jpg",
-   "id": "14a577c30322",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 482,
-   "duration": "8:02"
   }
  ],
- "contentHash": "8aa5a8da2400"
+ "contentHash": "d12adbe6a250"
 }
