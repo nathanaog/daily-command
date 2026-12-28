@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:51:43.733Z",
+ "generated": "2026-12-28T01:19:02.780Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 92,
   "duplicatesMerged": 0,
   "lengthsKnown": 92,
-  "lengthLookups": 15,
+  "lengthLookups": 2,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -658,18 +658,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +676,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-geopolitics",
@@ -687,16 +685,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T03:58:17.859Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-germany",
    "name": "r/germany",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-12T02:17:58.406Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-unitedkingdom",
@@ -705,10 +705,51 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   }
  ],
  "items": [
+  {
+   "title": "Watch Fox News Liberal EXPOSES MAGA Co-Hosts as They CUT TO COMMERCIAL!",
+   "url": "https://www.youtube.com/watch?v=nTR0Cnf2kBc",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-27T23:30:20.000Z",
+   "summary": "Luke discusses a recent moment from Fox News' The Five. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i3.ytimg.com/vi/nTR0Cnf2kBc/hqdefault.jpg",
+   "id": "ef1496819d8a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1013,
+   "duration": "16:53"
+  },
+  {
+   "title": "tagesthemen 23:15 Uhr, 27.12.2026",
+   "url": "https://www.youtube.com/watch?v=Twxz0dj3ZPE",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-27T23:00:40.000Z",
+   "summary": "tagesthemen 23:15 Uhr Sieg des Kandidaten der Studentenbewegung bei Präsidentschaftswahlen in Serbien, Sorge vor Invasion des US-Militärs in Kuba, Ausschreitungen bei Protesten gegen die neue Regierung in Israel, Alltag in Nepal nach der Flutkatastrophe, Das Wetter…",
+   "thumb": "https://i1.ytimg.com/vi/Twxz0dj3ZPE/hqdefault.jpg",
+   "id": "030e880c0306",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1217,
+   "duration": "20:17"
+  },
   {
    "title": "Yes, Trump actually just f***ing posted THIS VIDEO!",
    "url": "https://www.youtube.com/watch?v=SlGda1n9pl0",
@@ -741,7 +782,7 @@
     "listen"
    ],
    "published": "2026-12-27T19:27:37.000Z",
-   "summary": "tagesschau 20:00 Uhr Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal sechs Monate nach…",
+   "summary": "tagesschau 20:00 Uhr Sorge vor möglichem US-Militäreinsatz in Kuba, Anhänger von ehemaligem Premier Netanjahu protestieren erneut gegen neue Regierung in Israel, Präsidentschaftswahlen in Serbien, Vor Inkrafttreten des Spritpreis-Deckels, Nepal nach der Flutkatastrophe,…",
    "thumb": "https://i3.ytimg.com/vi/Bi-tHMKReRQ/hqdefault.jpg",
    "id": "edba6face920",
    "score": 1,
@@ -1026,9 +1067,9 @@
    "summary": "Andy Burnham has said he is “determined” to go further to unlock frozen Russian assets to help Ukraine win the war, saying the funds could be “game-changing” for the country. In an article for the Sunday Times, the Prime Minister said the money could help lead to the end of the…",
    "thumb": "https://i4.ytimg.com/vi/kSDtVR6jhDI/hqdefault.jpg",
    "id": "0af5886722d2",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 738,
    "duration": "12:18"
   },
@@ -1047,32 +1088,11 @@
    "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land einen neuen Staatspräsidenten. Die Umfragen sehen den Chemieprofessor Radomir Saicic, den Kandidaten der Studentischen Liste, weit in Führung. Im Schnitt werden ihm gut 75…",
    "thumb": "https://i2.ytimg.com/vi/I3l33kY-Gvk/hqdefault.jpg",
    "id": "a0d9e62f3bac",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 117,
    "duration": "1:57"
-  },
-  {
-   "title": "Ausschreitungen in Tel Aviv: Netanjahu ruft zum Sturz der neuen Regierung auf",
-   "url": "https://www.youtube.com/watch?v=_9V_FGZLtMw",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-27T12:30:57.000Z",
-   "summary": "Seit dem Machtwechsel in Israel ist der langjährige Premierminister Netanjahu nicht mehr im Amt. Damit abfinden will der sich aber nicht und ruft zum Sturz der neuen Regierung auf. Gestern Abend gingen Netanjahus Anhänger erneut auf die Straße und wieder kam es in Tel Aviv zu…",
-   "thumb": "https://i4.ytimg.com/vi/_9V_FGZLtMw/hqdefault.jpg",
-   "id": "0193a9312cbb",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 108,
-   "duration": "1:48"
   },
   {
    "title": "DAMN: Trump Accidentally POSTS THIS VIDEO, Then EDITS FOOTAGE OUT!",
@@ -1172,26 +1192,6 @@
    "why": "0",
    "durationSec": 1397,
    "duration": "23:17"
-  },
-  {
-   "title": "Visibly Annoyed MAGA Star SNAPS at His Wife in Awkward Podcast",
-   "url": "https://www.youtube.com/watch?v=9XeOGzm0Lvg",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-25T20:30:03.000Z",
-   "summary": "Luke discusses Benny Johnson's recent podcast with his wife. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i2.ytimg.com/vi/9XeOGzm0Lvg/hqdefault.jpg",
-   "id": "004007ac3fe5",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 701,
-   "duration": "11:41"
   },
   {
    "title": "A Christmas Special | Shark Tank US | Shark Tank Global",
@@ -2551,5 +2551,5 @@
    "duration": "8:02"
   }
  ],
- "contentHash": "eb9b70cd3e0b"
+ "contentHash": "8aa5a8da2400"
 }
