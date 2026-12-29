@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T17:22:40.759Z",
+ "generated": "2026-12-29T23:45:24.214Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 94,
+  "items": 93,
   "duplicatesMerged": 0,
-  "lengthsKnown": 94,
-  "lengthLookups": 84,
+  "lengthsKnown": 93,
+  "lengthLookups": 6,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -369,7 +369,7 @@
    "name": "Dropout",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCPDXXXJj9nax0fr0Wfc048g",
     "title": "Dropout",
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,7 +710,129 @@
  ],
  "items": [
   {
-   "title": "Trump claims Cuba was a threat to America: Is he right?",
+   "title": "tagesthemen 23:05 Uhr, 29.12.2026",
+   "url": "https://www.youtube.com/watch?v=rKRW2-tUXh4",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-29T23:24:16.000Z",
+   "summary": "tagesthemen 23:05 Uhr Böllerverbot und Grenzkontrollen: Wie die Niederlande gegen Einsatz und Einfuhr von Silvester-Feuerwerk vorgeht, Druck wächst auf US-Präsident Trump nach Angriff auf Kuba, Ermittlungen gegen Bewohner nach Hauseinsturz in Leverkusen: Suche nach…",
+   "thumb": "https://i3.ytimg.com/vi/rKRW2-tUXh4/hqdefault.jpg",
+   "id": "05d65f477c0b",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1259,
+   "duration": "20:59"
+  },
+  {
+   "title": "He went MISSING",
+   "url": "https://www.youtube.com/watch?v=S-HZq_Yac2U",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-29T22:15:30.000Z",
+   "summary": "Luke discusses JD Vance's lack of public appearances recently. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i4.ytimg.com/vi/S-HZq_Yac2U/hqdefault.jpg",
+   "id": "01ed89ee018c",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 723,
+   "duration": "12:03"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 29.12.2026",
+   "url": "https://www.youtube.com/watch?v=qXwjFRhwGIY",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-29T19:28:29.000Z",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:20 Nach US-Angriff erhebliche Zweifel an Bedrohung der USA durch Kuba 04:17 Nach Einsturz eines Hauses in Leverkusen…",
+   "thumb": "https://i2.ytimg.com/vi/qXwjFRhwGIY/hqdefault.jpg",
+   "id": "e5449e746d51",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 944,
+   "duration": "15:44"
+  },
+  {
+   "title": "Ansturm auf Feuerwerk vor Silvester",
+   "url": "https://www.youtube.com/watch?v=VQPeNZeMz08",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-29T19:04:58.000Z",
+   "summary": "In Deutschland gibt es zum Jahresende eines immer wieder: die Diskussion über die Böllerei an Silvester. Da sind die, die es kaum erwarten können und die für viel Geld Knaller und Raketen kaufen. Auf der anderen Seite kritisieren viele die Tradition: zu gefährlich, zu…",
+   "thumb": "https://i3.ytimg.com/vi/VQPeNZeMz08/hqdefault.jpg",
+   "id": "893364417b83",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 115,
+   "duration": "1:55"
+  },
+  {
+   "title": "Morgan Freeman Accused By His Daughter In Law???",
+   "url": "https://www.youtube.com/watch?v=ISMOBtGaaNQ",
+   "source": "Aberrant preach",
+   "feedId": "yt-aberrant-preach",
+   "type": "video",
+   "tags": [
+    "trash"
+   ],
+   "published": "2026-12-29T18:50:25.000Z",
+   "summary": "It seems like Morgan Freeman's FORMER daughter-in-law is coming to leach way too late but it sparked a convenient conversation about financial responsability amongst family. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise ---…",
+   "thumb": "https://i2.ytimg.com/vi/ISMOBtGaaNQ/hqdefault.jpg",
+   "id": "f956bf52a88a",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 884,
+   "duration": "14:44"
+  },
+  {
+   "title": "Drones used by Trump to justify Cuba strike 'sold on Amazon for £50'",
+   "url": "https://www.youtube.com/watch?v=XkNvEspFKfU",
+   "source": "LBC",
+   "feedId": "yt-lbc",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-29T18:00:08.000Z",
+   "summary": "Ben Kentish is joined by former UK ambassador to Cuba Antony Stokes and Brigadier General Mark Kimmitt to discuss the fallout from Trump's military action in Cuba. This conversation comes as the drones used by Trump to justify his strike have been found on 'Amazon for £50'.…",
+   "thumb": "https://i1.ytimg.com/vi/XkNvEspFKfU/hqdefault.jpg",
+   "id": "06ad7b4e8b96",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 902,
+   "duration": "15:02"
+  },
+  {
+   "title": "Trump's third 'illegal' war | Is this the death of international law?",
    "url": "https://www.youtube.com/watch?v=hgc2KRPs4B0",
    "source": "LBC",
    "feedId": "yt-lbc",
@@ -730,7 +852,7 @@
    "duration": "8:01"
   },
   {
-   "title": "Nach Hauseinsturz in Leverkusen: Ermittlungen wegen Sprengstoffexplosion",
+   "title": "Hauseinsturz in Leverkusen: Ermittlungen gegen 56-Jährigen",
    "url": "https://www.youtube.com/watch?v=xAyF3cl-ZR0",
    "source": "Tagesschau",
    "feedId": "yt-tagesschau",
@@ -741,7 +863,7 @@
     "listen"
    ],
    "published": "2026-12-29T16:41:04.000Z",
-   "summary": "Nach dem Einsturz eines Hauses in Leverkusen mit zwei Toten geht die Polizei jetzt einem Anfangsverdacht nach: Sie ermittelt gegen einen deutschen Hausbewohner. Er ist bislang nicht vernehmungsfähig. Die Rettungskräfte suchen seit der Nacht zum Montag ununterbrochen nach…",
+   "summary": "Nach dem Einsturz eines Hauses in Leverkusen mit mindestens vier Toten geht die Polizei jetzt einem Anfangsverdacht nach: Sie ermittelt gegen einen deutschen Hausbewohner. Er ist bislang nicht vernehmungsfähig. Die Rettungskräfte suchen seit der Nacht zum Montag ununterbrochen…",
    "thumb": "https://i1.ytimg.com/vi/xAyF3cl-ZR0/hqdefault.jpg",
    "id": "cadf621b8287",
    "score": 1,
@@ -790,27 +912,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 720,
    "duration": "12:00"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 29.12.2026",
-   "url": "https://www.youtube.com/watch?v=uFQLD4EQks4",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-29T15:54:43.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Kuba: Proteste nach US-Angriff, UNICEF: Millionen Kinder brauchen Hilfe, Hauseinsturz: Suche nach Vermissten, Silvester: Feuerwerksverkauf beginnt, Das Wetter https://www.tagesschau.de",
-   "thumb": "https://i2.ytimg.com/vi/uFQLD4EQks4/hqdefault.jpg",
-   "id": "c7ae586950bb",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 351,
-   "duration": "5:51"
   },
   {
    "title": "10 Hardest Games of 2026 That MADE US CRY",
@@ -892,26 +993,6 @@
    "duration": "8:48"
   },
   {
-   "title": "Elon Musk's 'cult-like vision' of the future",
-   "url": "https://www.youtube.com/watch?v=JwNnklOSYlg",
-   "source": "LBC",
-   "feedId": "yt-lbc",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-29T12:30:02.000Z",
-   "summary": "Simon Marks is joined by Dex Hunter-Torricke, former communications executive for SpaceX, Google Deepmind, and Meta, to react to Elon Musk's claim that we're 'entering an era of great abundance'. The trillionaire predicts that AI, humanoid robots, and cheap energy will drive…",
-   "thumb": "https://i3.ytimg.com/vi/JwNnklOSYlg/hqdefault.jpg",
-   "id": "483253388546",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 624,
-   "duration": "10:24"
-  },
-  {
    "title": "Tech Bros and Apartheid",
    "url": "https://www.youtube.com/watch?v=txScm6wFj1Y",
    "source": "PoliticsJOE",
@@ -929,27 +1010,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 752,
    "duration": "12:32"
-  },
-  {
-   "title": "MOMA-Reporter: Die besten Reportereinsätze 2026 I ARD Morgenmagazin",
-   "url": "https://www.youtube.com/watch?v=rHsuktrFAX8",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-29T08:19:57.000Z",
-   "summary": "Unser Rückblick steht dieses Jahr ganz im Zeichen von MOMA-Reportern, die an ihre Grenzen gegangen sind. Sie haben unter anderem ihre eigene Beerdigung geplant, sind als tanzende Kleindarstellerin im Musical “König der Löwen” aufgetreten und haben an der…",
-   "thumb": "https://i3.ytimg.com/vi/rHsuktrFAX8/hqdefault.jpg",
-   "id": "babc6f4f0401",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 319,
-   "duration": "5:19"
   },
   {
    "title": "She just f***ing exposed her co-hosts",
@@ -1069,47 +1129,6 @@
    "why": "0",
    "durationSec": 633,
    "duration": "10:33"
-  },
-  {
-   "title": "tagesthemen 23:38 Uhr, 28.12.2026",
-   "url": "https://www.youtube.com/watch?v=pFj_e76Wx5g",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-28T23:40:09.000Z",
-   "summary": "tagesthemen 23:38 Uhr US-Angriff: Was will die Trump-Regierung in Kuba erreichen?, Reaktionen in den USA nach Angriff auf Kuba, Feuerwehrleute und Helfer suchen nach Hauseinsturz in Leverkusen nach Überlebenden, Norwegerin Eirin Maria Kvandal holt Sieg bei Auftakt der ersten…",
-   "thumb": "https://i1.ytimg.com/vi/pFj_e76Wx5g/hqdefault.jpg",
-   "id": "7d557641bdbe",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1259,
-   "duration": "20:59"
-  },
-  {
-   "title": "Yes, it ACTUALLY JUST HAPPENED",
-   "url": "https://www.youtube.com/watch?v=h6BWjn44sow",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-28T22:30:25.000Z",
-   "summary": "Luke discusses Trump launching military action against Cuba. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
-   "thumb": "https://i1.ytimg.com/vi/h6BWjn44sow/hqdefault.jpg",
-   "id": "f0269a02cabf",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1177,
-   "duration": "19:37"
   },
   {
    "title": "WORST YouTuber predictions about 2026",
@@ -2108,25 +2127,6 @@
    "duration": "20:04"
   },
   {
-   "title": "The \"I Cant Read\" Epidemic Is Getting WORSE!",
-   "url": "https://www.youtube.com/watch?v=wrRHSBzPUW4",
-   "source": "Aberrant preach",
-   "feedId": "yt-aberrant-preach",
-   "type": "video",
-   "tags": [
-    "trash"
-   ],
-   "published": "2026-12-20T21:20:07.000Z",
-   "summary": "This video encapsulates why it is so important to know how to read. ———————————— Spotify: https://open.spotify.com/artist/6QJIJ6AugqPEFASp1V6zgH Merchandise --- https://www.enkreprinte.com/collections/aba-and-preach INSTAGRAM @aba.atlas @abanpreach Discord:…",
-   "thumb": "https://i4.ytimg.com/vi/wrRHSBzPUW4/hqdefault.jpg",
-   "id": "511312c38e22",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 1234,
-   "duration": "20:34"
-  },
-  {
    "title": "The biggest dangers to the world economy in 2027",
    "url": "https://www.youtube.com/watch?v=LKDKReGdDeo",
    "source": "The Economist",
@@ -2569,26 +2569,7 @@
    "why": "0",
    "durationSec": 1166,
    "duration": "19:26"
-  },
-  {
-   "title": "A Special Message From Dropout",
-   "url": "https://www.youtube.com/watch?v=FjmzFnl9im4",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-15T18:30:36.000Z",
-   "summary": "From all of us here at Dropout, thanks for a great 2026 - and see you in 2027! Welcome to the Dropout channel! You can support us by signing up for Dropout.tv, our subscription video platform that features a ton of exclusive content and series for only $7/month (that's less…",
-   "thumb": "https://i3.ytimg.com/vi/FjmzFnl9im4/hqdefault.jpg",
-   "id": "cd8664d4d11c",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 137,
-   "duration": "2:17"
   }
  ],
- "contentHash": "6a620adac726"
+ "contentHash": "de30d0a7ef73"
 }
