@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T19:49:52.083Z",
+ "generated": "2026-12-30T23:44:25.722Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 96,
+  "items": 98,
   "duplicatesMerged": 0,
-  "lengthsKnown": 96,
-  "lengthLookups": 90,
+  "lengthsKnown": 98,
+  "lengthLookups": 3,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -473,7 +473,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -564,7 +564,7 @@
    "name": "Ordinary Things",
    "type": "youtube",
    "status": "ok",
-   "count": 0,
+   "count": 1,
    "resolved": {
     "channelId": "UCxLYtICsUCWdr1YPrj5DtwA",
     "title": "Ordinary Things",
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,16 +649,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
    "name": "r/ukpolitics",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "rate-limited by Reddit (sent a web page, not a feed)",
+   "error": "rate-limited by Reddit (sent a web page, not a feed)",
+   "http": 404
   },
   {
    "id": "rd-xbox",
@@ -669,7 +669,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -710,6 +710,65 @@
  ],
  "items": [
   {
+   "title": "2026: Year of the Idiot",
+   "url": "https://www.youtube.com/watch?v=Q6wnG9ejOTQ",
+   "source": "Ordinary Things",
+   "feedId": "yt-ordinary-things",
+   "type": "video",
+   "tags": [
+    "education"
+   ],
+   "published": "2026-12-30T20:45:50.000Z",
+   "summary": "Play World of Warships for free: https://wo.ws/4DnY8YV New players on PC can use code IMPACTFORCE for 30 days of Premium, a Tier IV ship and more. Subscribe to my new channel: https://www.youtube.com/@UCMBiKB8ug7Ja_SP-gNkTM3Q",
+   "thumb": "https://i2.ytimg.com/vi/Q6wnG9ejOTQ/hqdefault.jpg",
+   "id": "59c6a384f9e5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 6304,
+   "duration": "1:45:04"
+  },
+  {
+   "title": "Ukraine: Wie die Menschen mit den Stromausfällen kämpfen",
+   "url": "https://www.youtube.com/watch?v=7d93zT17a4s",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-30T20:27:06.000Z",
+   "summary": "Es sind Stunden zwischen Hoffen und Bangen in der Ukraine: Im Rahmen eines Gefangenenaustauschs mit Russland haben heute beide Seiten jeweils 350 Soldaten freigelassen, weitere sollen morgen folgen. Und am Abend tritt ein Waffenstillstand über den Jahreswechsel in Kraft. Doch…",
+   "thumb": "https://i4.ytimg.com/vi/7d93zT17a4s/hqdefault.jpg",
+   "id": "22bfae621234",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 109,
+   "duration": "1:49"
+  },
+  {
+   "title": "She Solved The Problem Big Steel Couldn't",
+   "url": "https://www.youtube.com/watch?v=U_foGTrxJLE",
+   "source": "The Hustle",
+   "feedId": "yt-the-hustle",
+   "type": "video",
+   "tags": [
+    "business"
+   ],
+   "published": "2026-12-30T20:00:06.000Z",
+   "summary": "Most American steel is made by melting scrap, which sounds efficient until the scrap runs short and the country has to import fresh iron to fill the gap. A startup in Texas thinks there's a better way. Hertha's bet is a single furnace that turns low-grade iron ore, and even the…",
+   "thumb": "https://i2.ytimg.com/vi/U_foGTrxJLE/hqdefault.jpg",
+   "id": "f41be479f822",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 871,
+   "duration": "14:31"
+  },
+  {
    "title": "tagesschau 20:00 Uhr, 30.12.2026",
    "url": "https://www.youtube.com/watch?v=0ykoOQrwShE",
    "source": "Tagesschau",
@@ -721,7 +780,7 @@
     "listen"
    ],
    "published": "2026-12-30T19:28:33.000Z",
-   "summary": "tagesschau 20:00 Uhr Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen, Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba, Gefangenenaustausch und massive russische Angriffe auf die Ukraine unmittelbar vor Waffenstillstand,…",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 00:00 Guten Abend 00:21 Rettungskräfte bergen insgesamt acht Tote nach Hauseinsturz in Leverkusen 02:38 Bundesregierung distanziert sich…",
    "thumb": "https://i1.ytimg.com/vi/0ykoOQrwShE/hqdefault.jpg",
    "id": "dc9d57d1c37b",
    "score": 1,
@@ -851,27 +910,6 @@
    "why": "fresh (<12 h) +1 = 1",
    "durationSec": 862,
    "duration": "14:22"
-  },
-  {
-   "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 30.12.2026",
-   "url": "https://www.youtube.com/watch?v=r6wkqB4TRoo",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-30T15:33:24.000Z",
-   "summary": "tagesschau in Einfacher Sprache 19:00 Uhr Haus eingestürzt: Acht Tote gefunden, US-Angriff auf Kuba: Weiterhin viel Kritik, Ukraine und Russland: Pause vom Krieg, Neues Jahr: Tanken wird teurer, Das Wetter https://www.tagesschau.de",
-   "thumb": "https://i3.ytimg.com/vi/r6wkqB4TRoo/hqdefault.jpg",
-   "id": "e1e8d63885dd",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 457,
-   "duration": "7:37"
   },
   {
    "title": "The Weird, One Way To Get Freight Trains to Long Island",
@@ -1046,9 +1084,9 @@
    "summary": "Simon Marks reacts as Meta's AI chief comes under fire for using a slur to describe 'stupid' humans whom AI will supplant. Listen to the full show on the all-new LBC App: https://app.af.lbc.co.uk/btnc/thenewlbcapp #simonmarks #ai #artificialintelligence #politics #news #LBC LBC…",
    "thumb": "https://i4.ytimg.com/vi/wYvoYBKuQ9Y/hqdefault.jpg",
    "id": "c1feb3c46d2f",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 821,
    "duration": "13:41"
   },
@@ -2629,5 +2667,5 @@
    "duration": "18:27"
   }
  ],
- "contentHash": "5925468ca160"
+ "contentHash": "332558a3f2f5"
 }
