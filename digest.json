@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T17:19:32.473Z",
+ "generated": "2026-12-31T23:42:35.938Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
   "ok": 47,
-  "items": 100,
+  "items": 99,
   "duplicatesMerged": 0,
-  "lengthsKnown": 100,
-  "lengthLookups": 98,
+  "lengthsKnown": 99,
+  "lengthLookups": 4,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -369,7 +369,7 @@
    "name": "Dropout",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 3,
    "resolved": {
     "channelId": "UCPDXXXJj9nax0fr0Wfc048g",
     "title": "Dropout",
@@ -473,7 +473,7 @@
    "name": "The Hustle",
    "type": "youtube",
    "status": "ok",
-   "count": 3,
+   "count": 2,
    "resolved": {
     "channelId": "UCkWVA1_vkY9GLyuLAre97AQ",
     "title": "The Hustle ",
@@ -590,7 +590,7 @@
    "name": "Economics Explained",
    "type": "youtube",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "resolved": {
     "channelId": "UCZ4AMrDcNrfy3X6nsU8-rPg",
     "title": "Economics Explained",
@@ -628,12 +628,10 @@
    "id": "rd-productmanagement",
    "name": "r/productmanagement",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "rate-limited by Reddit (sent a web page, not a feed)",
-   "error": "rate-limited by Reddit (sent a web page, not a feed)",
-   "http": 404
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
@@ -642,7 +640,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +709,87 @@
   }
  ],
  "items": [
+  {
+   "title": "Katie Miller POSTS THIS… INSTANTLY REGRETS IT!",
+   "url": "https://www.youtube.com/watch?v=88M4cdMqpaU",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2026-12-31T23:40:36.000Z",
+   "summary": "Luke discusses Katie Miller's recent post about Pete Hegseth. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) - https://twitter.com/lukepbeasley…",
+   "thumb": "https://i1.ytimg.com/vi/88M4cdMqpaU/hqdefault.jpg",
+   "id": "57e60bf72599",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 401,
+   "duration": "6:41"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 31.12.2026",
+   "url": "https://www.youtube.com/watch?v=UxpZjk6-3iM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2026-12-31T19:17:02.000Z",
+   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 0:00 Guten Abend 0:20 Tausende Menschen zu Silvesterfeier vor Brandenburger Tor erwartet 2:17 Gedenken an Opfer der Brandkatastrophe in Crans…",
+   "thumb": "https://i2.ytimg.com/vi/UxpZjk6-3iM/hqdefault.jpg",
+   "id": "f397065eb776",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 454,
+   "duration": "7:34"
+  },
+  {
+   "title": "China Built the Physical Silicon Valley",
+   "url": "https://www.youtube.com/watch?v=m3RxzUEGr-U",
+   "source": "Economics Explained",
+   "feedId": "yt-economics-explained",
+   "type": "video",
+   "tags": [
+    "finance",
+    "listen"
+   ],
+   "published": "2026-12-31T18:03:25.000Z",
+   "summary": "Read Shopify's latest data on the rising global impact of entrepreneurship: https://www.shopify.com/entrepreneur 📫 95,000+ read our free newsletter that has weekly original stories Sign up: → https://economicsexplained.substack.com/subscribe This video was made possible by our…",
+   "thumb": "https://i2.ytimg.com/vi/m3RxzUEGr-U/hqdefault.jpg",
+   "id": "7d8c1b1bfaa2",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1211,
+   "duration": "20:11"
+  },
+  {
+   "title": "This App Lets Anyone Create Their Own Video Games | Shark Tank US | Shark Tank Global",
+   "url": "https://www.youtube.com/watch?v=Kd6iu6P-T9s",
+   "source": "Shark Tank Global",
+   "feedId": "yt-shark-tank-global",
+   "type": "video",
+   "tags": [
+    "trash",
+    "business"
+   ],
+   "published": "2026-12-31T17:29:48.000Z",
+   "summary": "Dan Projansky and Caroline Strzalka enter the Tank seeking $500,000 for 2.5% of Overplay, a platform that turns everyday videos into playable mini-games. From Season 15, Episode 18 Watch Shark Tank US Now: http://AAN.SonyPictures.com/SharkTankUSHulu Watch Shark Tank Australia…",
+   "thumb": "https://i4.ytimg.com/vi/Kd6iu6P-T9s/hqdefault.jpg",
+   "id": "a95f4ad3f2f1",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 562,
+   "duration": "9:22"
+  },
   {
    "title": "Neujahrsansprache des Bundeskanzlers: Merz bittet um Geduld und Zusammenhalt",
    "url": "https://www.youtube.com/watch?v=2mRTgZNn7aI",
@@ -984,9 +1065,9 @@
    "summary": "Luca de Meo, the boss of Gucci owner Kering, has apologised and admitted he “went too far” after describing the Italian fashion brand’s wealthiest customers as “crazies” who are “cows” to be milked. In a video posted on LinkedIn, Luca de Meo said the remarks were “wrong” and…",
    "thumb": "https://i2.ytimg.com/vi/iTJCttbiATM/hqdefault.jpg",
    "id": "51920221e86d",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 574,
    "duration": "9:34"
   },
@@ -1209,27 +1290,6 @@
    "duration": "3:04"
   },
   {
-   "title": "Militärschlag gegen Kuba: Was Trump nach den Angriffen vorhat",
-   "url": "https://www.youtube.com/watch?v=POi3djXwUlc",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-30T17:45:00.000Z",
-   "summary": "Die Bundesregierung hat sich zum ersten Mal deutlich von dem US-Angriff auf Kuba distanziert. Ein Sprecher sagte, auf Grundlage des bisher Präsentierten komme die Regierung nicht zu dem Schluss, dass der Militärschlag im Einklang mit dem Völkerrecht erfolgt sei. Man rufe alle…",
-   "thumb": "https://i1.ytimg.com/vi/POi3djXwUlc/hqdefault.jpg",
-   "id": "9b115888c037",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 207,
-   "duration": "3:27"
-  },
-  {
    "title": "I'm doing an AUTOGRAPH SIGNING in BURBANK this SUNDAY",
    "url": "https://www.youtube.com/watch?v=WYsLPJgkAGw",
    "source": "ProZD",
@@ -1307,26 +1367,6 @@
    "why": "0",
    "durationSec": 1037,
    "duration": "17:17"
-  },
-  {
-   "title": "Trump is going to f***ing lose it when he sees this",
-   "url": "https://www.youtube.com/watch?v=cuaYzwfkuMs",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-30T14:00:14.000Z",
-   "summary": "Luke discusses Marjorie Taylor Greene's latest take on the state of the Republican Party. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i4.ytimg.com/vi/cuaYzwfkuMs/hqdefault.jpg",
-   "id": "45a95ee5f1b7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 511,
-   "duration": "8:31"
   },
   {
    "title": "WTF Is Happening To Oracle?",
@@ -1900,26 +1940,6 @@
    "why": "0",
    "durationSec": 599,
    "duration": "9:59"
-  },
-  {
-   "title": "Three Cousins Turned Christmas Decorations Into a Big Business | Shark Tank US | Shark Tank Global",
-   "url": "https://www.youtube.com/watch?v=3GEnTtH_OUU",
-   "source": "Shark Tank Global",
-   "feedId": "yt-shark-tank-global",
-   "type": "video",
-   "tags": [
-    "trash",
-    "business"
-   ],
-   "published": "2026-12-24T17:29:51.000Z",
-   "summary": "Three Texas cousins, Jennifer Couch, Amberly Hall and Kristy Moore, bring The Holiball to the Tank, oversized inflatable Christmas ornaments designed to bring big holiday cheer without taking up all the storage space. After generating $171,000 in sales, they're seeking $150,000…",
-   "thumb": "https://i4.ytimg.com/vi/3GEnTtH_OUU/hqdefault.jpg",
-   "id": "a36e4183f5c6",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 528,
-   "duration": "8:48"
   },
   {
    "title": "Top 10 Kill Tony NYE Moments",
@@ -2667,45 +2687,7 @@
    "why": "0",
    "durationSec": 544,
    "duration": "9:04"
-  },
-  {
-   "title": "Why Toys “R” Us Is Suddenly Everywhere Again",
-   "url": "https://www.youtube.com/watch?v=YpyiU-hpA_Q",
-   "source": "The Hustle",
-   "feedId": "yt-the-hustle",
-   "type": "video",
-   "tags": [
-    "business"
-   ],
-   "published": "2026-12-17T20:00:14.000Z",
-   "summary": "Toys \"R\" Us went bankrupt, shut down 800+ stores, and vanished from American malls. Now it's opening 120 new ones. The Toys \"R\" Us comeback has less to do with toys than with who's actually running the stores. Tory takes a deep dive into the retail strategies behind the Toys…",
-   "thumb": "https://i2.ytimg.com/vi/YpyiU-hpA_Q/hqdefault.jpg",
-   "id": "8dfab88dc797",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 924,
-   "duration": "15:24"
-  },
-  {
-   "title": "Heaven | Toonout [Animated Shorts]",
-   "url": "https://www.youtube.com/watch?v=RB9xrr64xoc",
-   "source": "Dropout",
-   "feedId": "yt-dropout",
-   "type": "video",
-   "tags": [
-    "comedy"
-   ],
-   "published": "2026-12-17T18:30:17.000Z",
-   "summary": "After flatlining in the hospital, young April learns paradise is a LOT wilder than she'd thought. To watch more episode of Toonout and other animated series, sign up for Dropout: https://www.dropout.tv/plans Welcome to the Dropout channel! You can support us by signing up for…",
-   "thumb": "https://i3.ytimg.com/vi/RB9xrr64xoc/hqdefault.jpg",
-   "id": "dd2e25606efb",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 271,
-   "duration": "4:31"
   }
  ],
- "contentHash": "eddf07f3fbf8"
+ "contentHash": "f744fde05457"
 }
