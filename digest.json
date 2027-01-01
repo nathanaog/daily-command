@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:34:37.214Z",
+ "generated": "2027-01-01T23:49:40.978Z",
  "watchlistUpdatedAt": "2026-10-14T17:00:00Z",
  "stats": {
   "feeds": 56,
@@ -7,7 +7,7 @@
   "items": 96,
   "duplicatesMerged": 0,
   "lengthsKnown": 96,
-  "lengthLookups": 96,
+  "lengthLookups": 6,
   "lengthFailures": 0,
   "lengthVia": "YouTube Data API",
   "lengthFailReasons": {}
@@ -631,18 +631,16 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-17T16:12:01.447Z",
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-tech",
    "name": "r/tech",
    "type": "reddit",
-   "status": "error",
+   "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-07T19:04:52.310Z",
-   "note": "rate-limited (429)",
-   "error": "rate-limited (429)",
-   "http": 429
+   "note": "not its turn this run"
   },
   {
    "id": "rd-gaming",
@@ -651,7 +649,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "Reddit rate-limited earlier in this run"
+   "note": "not its turn this run"
   },
   {
    "id": "rd-ukpolitics",
@@ -660,16 +658,18 @@
    "status": "waiting",
    "count": 0,
    "lastOk": "2026-11-16T19:40:46.781Z",
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-xbox",
    "name": "r/xbox",
    "type": "reddit",
-   "status": "waiting",
+   "status": "error",
    "count": 0,
    "lastOk": "2026-11-07T21:52:57.028Z",
-   "note": "not its turn this run"
+   "note": "rate-limited (429)",
+   "error": "rate-limited (429)",
+   "http": 429
   },
   {
    "id": "rd-slaythespire",
@@ -678,7 +678,7 @@
    "status": "waiting",
    "count": 0,
    "lastOk": null,
-   "note": "not its turn this run"
+   "note": "Reddit rate-limited earlier in this run"
   },
   {
    "id": "rd-geopolitics",
@@ -709,6 +709,130 @@
   }
  ],
  "items": [
+  {
+   "title": "tagesthemen 23:15 Uhr, 01.01.2027",
+   "url": "https://www.youtube.com/watch?v=P9ov-KVKPgM",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2027-01-01T23:01:30.000Z",
+   "summary": "tagesthemen 23:15 Uhr Jahreswechsel in Deutschland überwiegend friedlich verlaufen, Gedenken an die Opfer der Brandkatastrophe im Schweizer Ort Crans-Montana, Tote im Gazastreifen durch israelische Angriffe, Europäische Kulturhauptstadt 2027 sind Évora in Portugal und Liepāja…",
+   "thumb": "https://i1.ytimg.com/vi/P9ov-KVKPgM/hqdefault.jpg",
+   "id": "f32f7645ce71",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 1199,
+   "duration": "19:59"
+  },
+  {
+   "title": "She finally admitted it",
+   "url": "https://www.youtube.com/watch?v=lidPQRbAOjM",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2027-01-01T21:30:15.000Z",
+   "summary": "Luke discusses Batya Ungar-Sargon admitting she got a lot wrong in the last year. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i1.ytimg.com/vi/lidPQRbAOjM/hqdefault.jpg",
+   "id": "80e7992e4577",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 625,
+   "duration": "10:25"
+  },
+  {
+   "title": "tagesschau 20:00 Uhr, 01.01.2027",
+   "url": "https://www.youtube.com/watch?v=7N4OcxE1Wao",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2027-01-01T19:31:00.000Z",
+   "summary": "Themen der tagesschau-Sendung: 00:00 Guten Abend 00:21: Mehr als 400 Festnahmen an Silvester in Berlin 02:57: Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana 05:16: Tote bei israelischen Angriffen im Gazastreifen 07:24: Papst Leo XIV. ruft zum neuen…",
+   "thumb": "https://i4.ytimg.com/vi/7N4OcxE1Wao/hqdefault.jpg",
+   "id": "e44ecf86f887",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 938,
+   "duration": "15:38"
+  },
+  {
+   "title": "If this is real, I’m speechless",
+   "url": "https://www.youtube.com/watch?v=W5SPjNC-h5U",
+   "source": "Luke Beasley",
+   "feedId": "yt-luke-beasley",
+   "type": "video",
+   "tags": [
+    "politics",
+    "listen"
+   ],
+   "published": "2027-01-01T18:30:11.000Z",
+   "summary": "Luke discusses a jaw-dropping anecdote from Obama's 2020 memoir. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
+   "thumb": "https://i4.ytimg.com/vi/W5SPjNC-h5U/hqdefault.jpg",
+   "id": "0335eb40f4ae",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 315,
+   "duration": "5:15"
+  },
+  {
+   "title": "Riester-Ablösung: Experte über das neue Altersvorsorgedepot",
+   "url": "https://www.youtube.com/watch?v=AbccgOW3T0o",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2027-01-01T18:19:23.000Z",
+   "summary": "Konkret bedeutet das neue Altersvorsorgedepot: Man legt eine gewisse Summe monatlich in einen Fonds- oder ETF-Sparplan an und bekommt dafür Zuschüsse vom Staat. Die Idee dahinter lautet: Sein Geld am Kapitalmarkt für sich arbeiten lassen. Wer Geld fürs Alter beispielsweise in…",
+   "thumb": "https://i2.ytimg.com/vi/AbccgOW3T0o/hqdefault.jpg",
+   "id": "e1774ea3c5f5",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 535,
+   "duration": "8:55"
+  },
+  {
+   "title": "Bis zu 540 Euro vom Staat: So funktioniert das Altersvorsorgedepot",
+   "url": "https://www.youtube.com/watch?v=GNB3Alx5Lfg",
+   "source": "Tagesschau",
+   "feedId": "yt-tagesschau",
+   "type": "video",
+   "tags": [
+    "german",
+    "news",
+    "listen"
+   ],
+   "published": "2027-01-01T18:17:25.000Z",
+   "summary": "Ab 2027 gibt es eine Neuerung, die die Rente betrifft. Ab Januar fördert der Staat Wertpapier-Sparpläne. Für wen ist das Altersvorsorgedepot sinnvoll? Mehr zum Thema:…",
+   "thumb": "https://i4.ytimg.com/vi/GNB3Alx5Lfg/hqdefault.jpg",
+   "id": "781d56fc2c21",
+   "score": 1,
+   "matched": [],
+   "why": "fresh (<12 h) +1 = 1",
+   "durationSec": 101,
+   "duration": "1:41"
+  },
   {
    "title": "Make Your New Year's Resolutions Come True With These Products | Shark Tank US | Shark Tank Global",
    "url": "https://www.youtube.com/watch?v=9LrC-pUIBc4",
@@ -770,69 +894,6 @@
    "duration": "19:05"
   },
   {
-   "title": "Frohes neues Jahr!",
-   "url": "https://www.youtube.com/watch?v=wluoTUzPJNk",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2027-01-01T12:34:56.000Z",
-   "summary": "Am 4. Januar kommt unsere erste reguläre Folge in 2027. Wir wünschen euch einen guten Start in das Jahr 2027.",
-   "thumb": "https://i4.ytimg.com/vi/wluoTUzPJNk/hqdefault.jpg",
-   "id": "397cee086dd2",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 91,
-   "duration": "1:31"
-  },
-  {
-   "title": "Zwischenfälle, Festnahmen und zwei Todesfälle — ARD-Korrespondentin zur Bilanz der Silvesternacht",
-   "url": "https://www.youtube.com/watch?v=MGI5EGpkCUs",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2027-01-01T11:54:43.000Z",
-   "summary": "Deutschland ist ins neue Jahr gestartet. Vielerorts zog es Feiernde auf Straßen und Plätze. Die größte Silvesterfeier gab es in Berlin, aber auch in anderen Großstädten wie München und Hamburg wurde gefeiert. Der Jahreswechsel verlief überwiegend friedlich — es gab aber auch…",
-   "thumb": "https://i2.ytimg.com/vi/MGI5EGpkCUs/hqdefault.jpg",
-   "id": "d1142f58119e",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 101,
-   "duration": "1:41"
-  },
-  {
-   "title": "„Leben für die lieben, die es nicht mehr können“ — ARD-Korrespondentin bei Gedenken in Crans-Montana",
-   "url": "https://www.youtube.com/watch?v=l8dXXkuIOnQ",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2027-01-01T11:26:52.000Z",
-   "summary": "Es sollte eine fröhliche Silvesterparty werden, doch daraus wurde eine verheerende Brandkatastrophe in einer Kellerbar. Vor einem Jahr starben im schweizerischen Crans-Montana 41 Menschen. In der Silvesternacht haben Hinterbliebene und Überlebende vor Ort der Opfer gedacht. Sie…",
-   "thumb": "https://i1.ytimg.com/vi/l8dXXkuIOnQ/hqdefault.jpg",
-   "id": "0a1055e4b868",
-   "score": 1,
-   "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
-   "durationSec": 346,
-   "duration": "5:46"
-  },
-  {
    "title": "Are we in a public health epidemic? | Ofgem energy cap",
    "url": "https://www.youtube.com/watch?v=8PTELyXLtLQ",
    "source": "LBC",
@@ -846,9 +907,9 @@
    "summary": "Ofgem’s energy price cap has risen by £443 to £2,166 for the average household in England, Scotland and Wales still on a standard variable tariff. A 26% rise to Ofgem’s energy price cap has come into effect, with households warned to expect just a 1% drop – or £18 a year – from…",
    "thumb": "https://i1.ytimg.com/vi/8PTELyXLtLQ/hqdefault.jpg",
    "id": "c473f463c0eb",
-   "score": 1,
+   "score": 0,
    "matched": [],
-   "why": "fresh (<12 h) +1 = 1",
+   "why": "0",
    "durationSec": 578,
    "duration": "9:38"
   },
@@ -912,27 +973,6 @@
    "duration": "6:41"
   },
   {
-   "title": "tagesschau 20:00 Uhr, 31.12.2026",
-   "url": "https://www.youtube.com/watch?v=UxpZjk6-3iM",
-   "source": "Tagesschau",
-   "feedId": "yt-tagesschau",
-   "type": "video",
-   "tags": [
-    "german",
-    "news",
-    "listen"
-   ],
-   "published": "2026-12-31T19:17:02.000Z",
-   "summary": "Die 20-Uhr-Ausgabe im Livestream und früher auf Abruf: https://ardmediathek.de/tagesschau und https://tagesschau.de Themen der Sendung: 0:00 Guten Abend 0:20 Tausende Menschen zu Silvesterfeier vor Brandenburger Tor erwartet 2:17 Gedenken an Opfer der Brandkatastrophe in Crans…",
-   "thumb": "https://i2.ytimg.com/vi/UxpZjk6-3iM/hqdefault.jpg",
-   "id": "f397065eb776",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 454,
-   "duration": "7:34"
-  },
-  {
    "title": "China Built the Physical Silicon Valley",
    "url": "https://www.youtube.com/watch?v=m3RxzUEGr-U",
    "source": "Economics Explained",
@@ -993,7 +1033,7 @@
    "duration": "16:02"
   },
   {
-   "title": "Why the “No Buy Year” Never Works",
+   "title": "The TRUTH about the \"Buy Nothing\" Movement",
    "url": "https://www.youtube.com/watch?v=EDqPAPJ7KfM",
    "source": "Levi Hildebrand",
    "feedId": "yt-levi-hildebrand",
@@ -1211,46 +1251,6 @@
    "why": "0",
    "durationSec": 772,
    "duration": "12:52"
-  },
-  {
-   "title": "OH SH*T: Netanyahu WON’T LEAVE THE BUILDING!!!",
-   "url": "https://www.youtube.com/watch?v=Infx6V8QCyE",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-31T04:00:30.000Z",
-   "summary": "Luke discusses Benjamin Netanyahu's goings-on following his election loss. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i2.ytimg.com/vi/Infx6V8QCyE/hqdefault.jpg",
-   "id": "4324ce3bbcd7",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 762,
-   "duration": "12:42"
-  },
-  {
-   "title": "WTF?! Boebert Posts “Pervert” Video",
-   "url": "https://www.youtube.com/watch?v=tFfg20WZtWY",
-   "source": "Luke Beasley",
-   "feedId": "yt-luke-beasley",
-   "type": "video",
-   "tags": [
-    "politics",
-    "listen"
-   ],
-   "published": "2026-12-31T02:00:16.000Z",
-   "summary": "Luke discusses Lauren Boebert's recent video addressing her Cameo. Want to support the show and gain access to a daily bonus show? Become a member here: https://www.youtube.com/channel/UCM05jgFNwoeXvWfO9GuExzA/join Get connected below! Twitter(X) -…",
-   "thumb": "https://i1.ytimg.com/vi/tFfg20WZtWY/hqdefault.jpg",
-   "id": "304fc0dcb0f3",
-   "score": 0,
-   "matched": [],
-   "why": "0",
-   "durationSec": 697,
-   "duration": "11:37"
   },
   {
    "title": "Le$bian Redpill Is Here & Its Hilarious",
@@ -2628,5 +2628,5 @@
    "duration": "49:03"
   }
  ],
- "contentHash": "9dbdc0cf8842"
+ "contentHash": "c9b12c1b82aa"
 }
